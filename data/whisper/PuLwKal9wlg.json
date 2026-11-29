@@ -1,0 +1,880 @@
+{
+ "model": "mlx-community/whisper-large-v3-turbo",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 6.7,
+   "text": "Có sự tương hại giữa âm và dương thì sao? Chúng ta sẽ bàn dần, toàn bộ cuốn Hoàng Đế Nội Kinh này đều thảo luận về âm dương."
+  },
+  {
+   "start": 10.04,
+   "end": 12.8,
+   "text": "Về thanh dương, quý vị cần hình dung thế này, ví dụ như khi đun nước."
+  },
+  {
+   "start": 18.1,
+   "end": 20.78,
+   "text": "Khi muốn uống nước sạch mà nước lại bẩn, quý vị sẽ đun sôi lên."
+  },
+  {
+   "start": 23.96,
+   "end": 26.52,
+   "text": "Khi đun sôi, hơi nước bốc lên trên chính là thanh dương bốc lên."
+  },
+  {
+   "start": 26.52,
+   "end": 35.42,
+   "text": "Thanh dương ở trên, chọc âm ở dưới là trạng thái bình thường của người khỏe mạnh. Giống như chúng ta vừa nói về cơ thể người."
+  },
+  {
+   "start": 41.54,
+   "end": 49.82,
+   "text": "Trong cơ thể người, lấy cơ hoành là mốc thì phía trên là Thượng Tiêu. Phía trên cơ hoành chính là phế và tâm."
+  },
+  {
+   "start": 53.52,
+   "end": 55.02,
+   "text": "Hai tạng này thuộc vị trí của thanh dương."
+  },
+  {
+   "start": 56.52,
+   "end": 60.52,
+   "text": "Thanh dương bốc lên, cơ hoành giúp phân chia thanh dương và chọc âm."
+  },
+  {
+   "start": 64.44,
+   "end": 67.98,
+   "text": "Chức năng chính của cơ hoành là ngăn cách thanh và chọc, chọc khí tối đa chỉ tới đây."
+  },
+  {
+   "start": 70.9,
+   "end": 73.58,
+   "text": "Đó là chức năng của cơ hoành, phía dưới chính là nơi thuộc về chọc âm."
+  },
+  {
+   "start": 77.38,
+   "end": 79.08,
+   "text": "Còn phía trên là vị trí của thanh dương."
+  },
+  {
+   "start": 80.3,
+   "end": 83.68,
+   "text": "Nếu bị đảo ngược lại, chọc âm ở trên, thanh dương ở dưới thì đó là trạng thái bệnh lý."
+  },
+  {
+   "start": 86.52,
+   "end": 89.06,
+   "text": "Đó chính là trạng thái bệnh lý, sau này quý vị sẽ gặp."
+  },
+  {
+   "start": 91.94,
+   "end": 97.22,
+   "text": "Rất nhiều trạng thái bệnh lý khác nhau. Nhưng nếu nền tảng lý luận cơ sở vững vàng, dù bệnh tật biến hóa ra sao?"
+  },
+  {
+   "start": 99.88,
+   "end": 108.74,
+   "text": "Hay gặp căn bệnh kỳ lạ chưa từng thấy trong sách vở, quý vị vẫn giải quyết được. Bởi vì nguyên lý của quý vị là không đổi. Trên đời này, người kỳ quái nào cũng có, bệnh kỳ lạ nào cũng tồn tại."
+  },
+  {
+   "start": 110.06,
+   "end": 111.5,
+   "text": "Vậy trạng thái bình thường là thế nào?"
+  },
+  {
+   "start": 111.5,
+   "end": 133.96,
+   "text": "Tích dương thành thiên, tích âm thành địa, âm tĩnh dương táo, dương sinh âm trưởng, dương sát âm tàn. Đây là mối quan hệ tương tác giữa âm và dương, dương hóa khí, âm thành hình. Điều này cho thấy âm dương phải đạt được sự cân bằng. Nếu như, một bên mất cân bằng thì bên kia sẽ lập tức bị ảnh hưởng. Nói một cách đơn giản là như vậy."
+  },
+  {
+   "start": 133.96,
+   "end": 138.26,
+   "text": "Bây giờ đến dòng thứ 3, bắt đầu từ phía dưới."
+  },
+  {
+   "start": 140.94,
+   "end": 142.52,
+   "text": "Hàn cực sinh nhiệt, nhiệt cực sinh hàn."
+  },
+  {
+   "start": 147.66,
+   "end": 149.36,
+   "text": "Hàn khí sinh chọc, nhiệt khí sinh thanh."
+  },
+  {
+   "start": 152.18,
+   "end": 154.2,
+   "text": "Nếu ngược lại, thanh khí ở dưới thì sẽ sinh ra."
+  },
+  {
+   "start": 155.6,
+   "end": 157.16,
+   "text": "Tiêu chảy phân sống còn chọc khí ở trên."
+  },
+  {
+   "start": 161.7,
+   "end": 163.58,
+   "text": "Thì sẽ sinh ra trứng trường bĩ, đầy trướng."
+  },
+  {
+   "start": 163.96,
+   "end": 170.14,
+   "text": "Tôi lấy một ví dụ đơn giản để quý vị dễ hiểu."
+  },
+  {
+   "start": 173.82,
+   "end": 175.14,
+   "text": "Âm cực"
+  },
+  {
+   "start": 175.14,
+   "end": 178.18,
+   "text": "Sinh dương"
+  },
+  {
+   "start": 178.18,
+   "end": 186.96,
+   "text": "Dương cực sinh âm nhìn vào cơ thể con người"
+  },
+  {
+   "start": 186.96,
+   "end": 190.74,
+   "text": "Con người chúng ta"
+  },
+  {
+   "start": 193.96,
+   "end": 206.56,
+   "text": "Chân"
+  },
+  {
+   "start": 206.56,
+   "end": 214.06,
+   "text": "Gót chân"
+  },
+  {
+   "start": 214.06,
+   "end": 217.84,
+   "text": "Tim"
+  },
+  {
+   "start": 217.84,
+   "end": 221.58,
+   "text": "Tim nằm ở phía trên"
+  },
+  {
+   "start": 221.58,
+   "end": 226.24,
+   "text": "Nơi xa tâm dương nhất chính là gót chân, tim bơm máu liên tục xuống tận gót chân."
+  },
+  {
+   "start": 229.46,
+   "end": 232.18,
+   "text": "Gót chân và các đầu mút tứ chi là giao điểm của Kinh âm và Kinh dương."
+  },
+  {
+   "start": 234.88,
+   "end": 238.18,
+   "text": "Cho nên các tỉnh huyệt của Kinh âm và Kinh dương đều nằm ở các đầu mút tứ chi."
+  },
+  {
+   "start": 240.5,
+   "end": 242.62,
+   "text": "Kinh dương đi ở mặt ngoài, còn Kinh âm đi ở mặt trong."
+  },
+  {
+   "start": 245.62,
+   "end": 249.26,
+   "text": "Khi Kinh dương đi đến tận cùng sẽ chuyển thành Kinh âm, âm đạt đến cực điểm lại sinh dương."
+  },
+  {
+   "start": 251.58,
+   "end": 264.2,
+   "text": "Như thủ thái âm phế kinh đi đến ngư tế, thiếu thương, từ thiếu thương chuyển sang kinh dương. Đó là khi âm đạt đến cực điểm, không thể đi tiếp được nữa thì sẽ sinh dương. Đó chính là bản tính của âm dương."
+  },
+  {
+   "start": 270.74,
+   "end": 279.52,
+   "text": "Con người cũng vậy hàn. Đến cực điểm cũng sẽ sinh nhiệt. Bây giờ quý vị đã hiểu rồi có âm dương lại có hàn nhiệt."
+  },
+  {
+   "start": 281.58,
+   "end": 285.96,
+   "text": "Về hàn nhiệt, ví dụ như"
+  },
+  {
+   "start": 285.96,
+   "end": 295.98,
+   "text": "Mùa hè ở Đài Bắc rất nóng, tại sao lại nóng? Vì quý vị ở dưới mặt đất, nếu đi dần lên cao, nhiệt cực sẽ sinh hàn, vì trên cao vốn rất lạnh."
+  },
+  {
+   "start": 299.08,
+   "end": 301.82,
+   "text": "Hiện tượng hàn nhiệt khi đến cực điểm sẽ đảo chiều, nhiệt cực sinh hàn."
+  },
+  {
+   "start": 305.98,
+   "end": 306.92,
+   "text": "Hàn cực sinh nhiệt"
+  },
+  {
+   "start": 311.58,
+   "end": 317.78,
+   "text": "Khi bệnh ở đỉnh điểm, lúc chúng ta điều trị, chúng ta phải dám áp dụng nguyên lý này. Tôi lấy một ví dụ."
+  },
+  {
+   "start": 322.08,
+   "end": 328.58,
+   "text": "Nguyên tắc đông y thông thường là thấy bệnh nhiệt dùng thuốc hàn, thấy trứng hàn dùng thuốc nhiệt. Điều này rất bình thường, ai cũng biết."
+  },
+  {
+   "start": 333.52,
+   "end": 337.7,
+   "text": "Nhưng có người mắc bệnh nhiệt, càng dùng thuốc hàn lại càng nóng, bởi vì nhiệt đã đến cực điểm rồi."
+  },
+  {
+   "start": 341.58,
+   "end": 349.88,
+   "text": "Lúc này phải mạnh tay dùng thuốc nhiệt. Bệnh nhân đang sốt nóng, dùng thuốc nhiệt vào lập tức xuất hiện chứng hàn. Trên lâm sàng ở Mỹ, tôi từng trị cho một bệnh nhân nữ rất to lớn."
+  },
+  {
+   "start": 353.16,
+   "end": 359.32,
+   "text": "Nặng gần 400 lb rất béo, lúc nào cũng đòi uống nước đá. Sức ăn rất khỏe, tiêu hóa cực mạnh."
+  },
+  {
+   "start": 359.32,
+   "end": 375.36,
+   "text": "Ăn thế nào cũng không thể giảm cân. Tôi dùng thạch cao 8 lạng, 10 lạng, rồi 12 lạng 1 cân, nhưng càng dùng bà ấy lại càng thèm ăn. Càng thấy khát."
+  },
+  {
+   "start": 379.0,
+   "end": 387.36,
+   "text": "Tôi kê một liều sinh phụ tử, hôm sau bà ấy gọi tới. Sau đó ăn hòa hè, mọi người bật điều hòa. Riêng bà ấy phải trùm chân, mặc áo khoác dày vì quá lạnh. Thế thì ai dám dùng?"
+  },
+  {
+   "start": 389.32,
+   "end": 396.6,
+   "text": "Chỉ có tôi mới dám dùng bởi vì đó là nhiệt cực, sinh hàn."
+  },
+  {
+   "start": 402.78,
+   "end": 405.76,
+   "text": "Đông y ghi rõ nguyên tắc này, nhưng nhiều thầy thuốc không dám dùng vì quá sợ hãi."
+  },
+  {
+   "start": 411.1,
+   "end": 415.02,
+   "text": "Phương Dược không đáng sợ. Đáng sợ là thầy thuốc không dám dùng."
+  },
+  {
+   "start": 415.02,
+   "end": 431.4,
+   "text": "Mục đích ban đầu là giảm cân. Nếu liên tục dùng thuốc hàn lương thì người càng béo. Sức ăn càng lớn, kê sinh phụ tử vào, uống xong là thấy lạnh ngay. Từ đó sức ăn giảm hẳn, người gây dần, người thể hàn thường gây."
+  },
+  {
+   "start": 435.14,
+   "end": 443.54,
+   "text": "Người thể nhiệt vóc dáng béo hơn. Thực chất bên trong bà ấy là chân hàn, bên ngoài biểu hiện giả nhiệt. Đó chính là hiện tượng chân hàn giả nhiệt."
+  },
+  {
+   "start": 445.02,
+   "end": 473.72,
+   "text": "Những trường hợp như thế này đều có thể xảy ra. Sau này tôi sẽ đưa ra nhiều ví dụ, hàn cực sinh nhiệt, nhiệt cực sinh hàn. Hàn khí tích tụ lâu ngày sẽ sinh ra chọc. Cho nên trong cơ thể con người, khi có hàn khí xuất hiện, mới sinh ra chọc và sự tích tụ. Hàn sinh chọc nên các khối u và ung thư đều thuộc về hàn. Bởi vì nhiệt có tính động, như nồi nước chưa đun thì nước đứng yên một chỗ. Khi đun sôi lên nước bắt đầu."
+  },
+  {
+   "start": 475.02,
+   "end": 483.78,
+   "text": "Tuần Hoàng, nhiệt vận động chứ không tích tụ, chỉ có hàn mới gây tích tụ."
+  },
+  {
+   "start": 487.0,
+   "end": 491.3,
+   "text": "Đó là hàn khí sinh chọc, nhiệt khí sinh thanh. Nếu khám cho bệnh nhân mắc khối u hay ung thư,"
+  },
+  {
+   "start": 496.16,
+   "end": 498.72,
+   "text": "mà lại kê nhiều thuốc hàn lương, bệnh nhân sẽ suy sụp rất nhanh."
+  },
+  {
+   "start": 498.72,
+   "end": 505.56,
+   "text": "Vì lạnh làm khối u càng tích tụ to hơn, sắc mặt xám xịt dùng uy cấp."
+  },
+  {
+   "start": 508.7,
+   "end": 511.84,
+   "text": "Còn nếu điều trị đúng, sắc mặt tươi nhuận trở lại, bệnh nhân sẽ bình phục."
+  },
+  {
+   "start": 514.44,
+   "end": 516.12,
+   "text": "Đó đều là các nguyên tắc chữa bệnh cốt lõi."
+  },
+  {
+   "start": 520.62,
+   "end": 522.8,
+   "text": "Nguyên tắc trị bệnh của y học cổ truyền đều nằm ở đây."
+  },
+  {
+   "start": 522.8,
+   "end": 529.32,
+   "text": "Bình thường thanh khí phải ở trên, tức là"
+  },
+  {
+   "start": 529.32,
+   "end": 534.52,
+   "text": "Từ cơ hoành trở lên"
+  },
+  {
+   "start": 534.52,
+   "end": 541.14,
+   "text": "Nếu thanh khí ở dưới thì sinh tiêu chảy phân sống, chọc khí ở trên thì sinh trướng bĩ"
+  },
+  {
+   "start": 541.14,
+   "end": 545.92,
+   "text": "Đó là do âm dương bị đảo ngược mà sinh bệnh"
+  },
+  {
+   "start": 547.18,
+   "end": 549.8,
+   "text": "Vì vậy, thanh dương tượng cho thiên, chọc âm tượng cho điện"
+  },
+  {
+   "start": 552.8,
+   "end": 556.24,
+   "text": "Địa khí bốc lên thành mây, thiên khí ráng xuống."
+  },
+  {
+   "start": 558.34,
+   "end": 560.56,
+   "text": "Thành mưa mưa sinh từ địa khí, mây sinh từ thiên khí."
+  },
+  {
+   "start": 564.48,
+   "end": 566.02,
+   "text": "Ví dụ như cơ thể chúng ta tiết mồ hôi."
+  },
+  {
+   "start": 571.0,
+   "end": 572.98,
+   "text": "Mồ hôi cũng tương tự như mưa trong tự nhiên vậy."
+  },
+  {
+   "start": 577.78,
+   "end": 581.16,
+   "text": "Ở người bình thường, thanh dương xuất ở thượng khiếu, chọc âm xuất ở hạ khiếu."
+  },
+  {
+   "start": 582.8,
+   "end": 586.64,
+   "text": "Cho nên ở Thượng Khiếu, ngước mắt chảy ra là dịch trong suốt."
+  },
+  {
+   "start": 590.06,
+   "end": 591.64,
+   "text": "Bởi vì thanh dương suốt ở Thượng Khiếu,"
+  },
+  {
+   "start": 596.08,
+   "end": 598.74,
+   "text": "chọc âm suốt ở Hạ Khiếu, phân và nước tiểu đều là chất chọc ế."
+  },
+  {
+   "start": 601.86,
+   "end": 604.64,
+   "text": "Thanh dương phát ở Tàu Lý, chọc âm đi vào ngũ tạng."
+  },
+  {
+   "start": 609.22,
+   "end": 609.96,
+   "text": "Bản tính của âm là"
+  },
+  {
+   "start": 612.8,
+   "end": 617.8,
+   "text": "Đi vào ngũ tạng tấu lý ở đây chính là phần cơ thịt."
+  },
+  {
+   "start": 619.14,
+   "end": 621.04,
+   "text": "Thanh dương thực tứ chi, chọc âm quy lục phủ."
+  },
+  {
+   "start": 622.26,
+   "end": 622.98,
+   "text": "Bốn chi thuộc dương."
+  },
+  {
+   "start": 625.92,
+   "end": 627.8,
+   "text": "Lục phủ và thân thể thuộc âm tứ chi là dương."
+  },
+  {
+   "start": 630.2,
+   "end": 633.1,
+   "text": "Thân thể là âm, phân chia theo tạng phủ thì phủ là dương, tạng là âm."
+  },
+  {
+   "start": 636.66,
+   "end": 638.74,
+   "text": "Vì vậy âm dương có thể phân chia linh hoạt bất kỳ lúc nào."
+  },
+  {
+   "start": 642.8,
+   "end": 644.8,
+   "text": "Thủy vi âm hỏa vi dương dương vi khí âm vi vị."
+  },
+  {
+   "start": 648.16,
+   "end": 649.8,
+   "text": "Ví dụ khi nướng thịt."
+  },
+  {
+   "start": 653.88,
+   "end": 656.38,
+   "text": "Mùi thơm ngửi thấy thuộc dương, vị ngon nếm được thuộc âm."
+  },
+  {
+   "start": 660.56,
+   "end": 661.52,
+   "text": "Vị quy về hình."
+  },
+  {
+   "start": 666.24,
+   "end": 669.86,
+   "text": "Hình quy về khí, khí quy về tinh, tinh hóa thành khí. Giải thích điều này thế nào?"
+  },
+  {
+   "start": 671.42,
+   "end": 672.04,
+   "text": "Chẳng hạn như"
+  },
+  {
+   "start": 672.8,
+   "end": 677.8,
+   "text": "Rau củ và các loại thịt."
+  },
+  {
+   "start": 682.44,
+   "end": 686.52,
+   "text": "Rau củ vị thanh đạm giúp nuôi dưỡng khí. Thịt vị đậm đà giúp bổ dưỡng hình."
+  },
+  {
+   "start": 688.16,
+   "end": 689.3,
+   "text": "Muốn tinh thần mẫn tuệ."
+  },
+  {
+   "start": 692.92,
+   "end": 695.06,
+   "text": "Thì nên ăn đồ thanh đạm, muốn hình thể lực lưỡng."
+  },
+  {
+   "start": 696.68,
+   "end": 700.62,
+   "text": "Thì ăn đồ vị đậm đà như các võ sĩ sumo ăn lầu đậm vị. Họ ăn rất nhiều để phát triển phần hình."
+  },
+  {
+   "start": 702.8,
+   "end": 709.88,
+   "text": "Âm vị xuất hạ khiếu, dương khí xuất thượng khiếu, vị nồng là âm, vị nhạt là âm trong dương."
+  },
+  {
+   "start": 712.58,
+   "end": 714.54,
+   "text": "Khí nồng là dương, khí nhạt là dương trong âm."
+  },
+  {
+   "start": 718.84,
+   "end": 720.54,
+   "text": "Những điều này là căn cứ chọn thuốc trong dược học."
+  },
+  {
+   "start": 725.12,
+   "end": 727.54,
+   "text": "Khi học thảo dược, có vị khí rất nồng, có vị khí lại nhạt."
+  },
+  {
+   "start": 727.54,
+   "end": 732.96,
+   "text": "Có vị vị rất đậm, có vị vị lại nhạt."
+  },
+  {
+   "start": 740.62,
+   "end": 742.64,
+   "text": "Khí nhạt thì phát tiết, khí nồng thì phát nhiệt."
+  },
+  {
+   "start": 746.6,
+   "end": 747.72,
+   "text": "Thông thường các vị thuốc"
+  },
+  {
+   "start": 753.72,
+   "end": 755.7,
+   "text": "Dùng để giải biểu phát hãn thường có khí nhạt."
+  },
+  {
+   "start": 757.54,
+   "end": 760.54,
+   "text": "Trắng hỏa làm khí suy, thiểu hỏa làm khí vượng."
+  },
+  {
+   "start": 762.54,
+   "end": 766.54,
+   "text": "Trong cơ thể nếu nhiệt quá thịnh sẽ làm tổn thương khí."
+  },
+  {
+   "start": 768.54,
+   "end": 772.54,
+   "text": "Nhiệt làm thương khí, hàn làm thương huyết."
+  },
+  {
+   "start": 772.54,
+   "end": 775.54,
+   "text": "Nhiệt quá thịnh"
+  },
+  {
+   "start": 779.54,
+   "end": 782.54,
+   "text": "sẽ tổn thương đến khí."
+  },
+  {
+   "start": 782.54,
+   "end": 784.54,
+   "text": "Còn Hàn"
+  },
+  {
+   "start": 784.54,
+   "end": 793.4,
+   "text": "Sẽ tổn thương đến huyết. Tất nhiên phải sống lâu trong môi trường đó mới bị tổn thương. Còn sông hơi 20 phút thì không tổn hại khí."
+  },
+  {
+   "start": 795.3,
+   "end": 797.52,
+   "text": "Chỉ khi làm việc quanh 5 bên bếp lửa nóng mới gây thương khí."
+  },
+  {
+   "start": 801.46,
+   "end": 803.68,
+   "text": "Thỉnh thoảng sông hơi rồi ngâm nước lạnh thì không sao cả."
+  },
+  {
+   "start": 807.4,
+   "end": 809.16,
+   "text": "Sự thay đổi đó rất tốt, khác với việc quanh năm."
+  },
+  {
+   "start": 812.54,
+   "end": 814.12,
+   "text": "Làm việc liên tục trong kho đông lạnh."
+  },
+  {
+   "start": 818.7,
+   "end": 821.7,
+   "text": "Quanh năm như vậy mới tích tụ thành bệnh vì cơ thể con người rất tinh vi."
+  },
+  {
+   "start": 824.86,
+   "end": 827.64,
+   "text": "Cơ thể tinh vi nên không phát bệnh ngay khiến tay y thừa cơ hội."
+  },
+  {
+   "start": 830.94,
+   "end": 832.56,
+   "text": "Thuốc tay ngấm từ từ làm quý vị khó nhận ra."
+  },
+  {
+   "start": 836.78,
+   "end": 838.58,
+   "text": "Điều này không lừa được Đông y bởi vì"
+  },
+  {
+   "start": 842.54,
+   "end": 846.18,
+   "text": "Đông y biết rõ thế nào là người khỏe mạnh bình thường."
+  },
+  {
+   "start": 848.48,
+   "end": 851.1,
+   "text": "Nếu uống thuốc vào mà chân tay lạnh đi, tức là dùng sai thuốc."
+  },
+  {
+   "start": 853.8,
+   "end": 857.24,
+   "text": "Hoặc đang ngủ ngon, uống xong lại mất ngủ. Có thể nhận biết được ngay."
+  },
+  {
+   "start": 862.64,
+   "end": 863.72,
+   "text": "Thiểu hỏa làm khí tráng."
+  },
+  {
+   "start": 866.52,
+   "end": 868.0,
+   "text": "Hỏa ở đây chính là nhiệt khí cơ thể."
+  },
+  {
+   "start": 868.0,
+   "end": 873.72,
+   "text": "Tráng hỏa làm suy khí, người khí suy cần dùng thiểu hỏa."
+  },
+  {
+   "start": 875.16,
+   "end": 877.24,
+   "text": "Người thể tráng nhiệt nên ăn thanh đạm, người khí suy thì."
+  },
+  {
+   "start": 886.54,
+   "end": 887.9,
+   "text": "Nên bổ sung thức ăn vị đậm đà."
+  },
+  {
+   "start": 892.52,
+   "end": 893.7,
+   "text": "Đây là một nguyên tắc lớn."
+  },
+  {
+   "start": 898.0,
+   "end": 906.46,
+   "text": "Vừa rồi tôi đã dùng hệ kinh lạc để giải thích, ngoài ra, chúng ta còn có thể dùng khí."
+  },
+  {
+   "start": 919.1,
+   "end": 920.18,
+   "text": "Để giải thích nhiệt khí."
+  },
+  {
+   "start": 920.18,
+   "end": 932.1,
+   "text": "Giải thích về nhiệt khí. Ví dụ đây là phế. Đây là tâm."
+  },
+  {
+   "start": 939.68,
+   "end": 945.52,
+   "text": "Ở tâm. Tâm là dương trung chi dương, phế là dương trung chi âm."
+  },
+  {
+   "start": 945.52,
+   "end": 954.82,
+   "text": "Lòng ngực thuộc dương, phế ứng với thiên giống vòm trời phía trên. Tim có bóp tạo sức nóng, sức nóng đó chính là hỏa. Phía trên vốn lạnh sẽ đẩy sức nóng xuống."
+  },
+  {
+   "start": 959.16,
+   "end": 959.84,
+   "text": "Đi vào tiểu tràng."
+  },
+  {
+   "start": 965.1,
+   "end": 965.42,
+   "text": "Khi"
+  },
+  {
+   "start": 971.42,
+   "end": 972.36,
+   "text": "Nước tích ở bảng quang."
+  },
+  {
+   "start": 975.52,
+   "end": 978.82,
+   "text": "Là phần dưới cùng của thân thể."
+  },
+  {
+   "start": 982.2,
+   "end": 986.56,
+   "text": "Không tính tứ chi, nơi âm cực nhất chính là đây."
+  },
+  {
+   "start": 988.08,
+   "end": 992.6,
+   "text": "Nhờ âm cực sinh dương mà sinh ra dương khí. Nam là tuyến tiền liệt, nữ là âm hộ, phía trước là bảng quang."
+  },
+  {
+   "start": 995.06,
+   "end": 1000.7,
+   "text": "Khi nước trong bảng quang, tích tụ đến mức nhất định."
+  },
+  {
+   "start": 1000.7,
+   "end": 1006.18,
+   "text": "Tiếp xúc với hỏa của tiểu tràng"
+  },
+  {
+   "start": 1006.18,
+   "end": 1010.5,
+   "text": "sẽ được khí hóa rồi đi lên can."
+  },
+  {
+   "start": 1016.02,
+   "end": 1016.9,
+   "text": "Cho nên thủy"
+  },
+  {
+   "start": 1016.9,
+   "end": 1020.12,
+   "text": "sẽ sinh mộc."
+  },
+  {
+   "start": 1021.8,
+   "end": 1023.5,
+   "text": "Nước làm sạch can tạng như rửa dọn nhà cửa."
+  },
+  {
+   "start": 1025.98,
+   "end": 1027.38,
+   "text": "Cạn bã dọn xong đi ra từ phía mộc."
+  },
+  {
+   "start": 1030.7,
+   "end": 1039.04,
+   "text": "Đây là hiện tượng âm cực sinh dương, dương chính là khí. Về tân dịch và thức ăn trong đại tràng, khi qua đại tràng sẽ thông ngược lên phế, nên phế và đại tràng có quan hệ biểu lý."
+  },
+  {
+   "start": 1042.04,
+   "end": 1042.9,
+   "text": "Đó là quan hệ biểu lý."
+  },
+  {
+   "start": 1046.52,
+   "end": 1048.18,
+   "text": "Tôi xin giải thích thêm về điều này."
+  },
+  {
+   "start": 1049.28,
+   "end": 1050.36,
+   "text": "Về quy luật âm cực sinh dương."
+  },
+  {
+   "start": 1053.4,
+   "end": 1055.56,
+   "text": "Trang 33 giảng về nguồn gốc tính vị thuốc."
+  },
+  {
+   "start": 1055.56,
+   "end": 1062.02,
+   "text": "Tính vị của thuốc Đông y bắt nguồn từ đây."
+  },
+  {
+   "start": 1066.76,
+   "end": 1068.28,
+   "text": "Quế trang 33 bàn về khí vị."
+  },
+  {
+   "start": 1069.3,
+   "end": 1070.1,
+   "text": "Khi luận về thảo dược."
+  },
+  {
+   "start": 1073.08,
+   "end": 1074.14,
+   "text": "Khí vị và hình sắc."
+  },
+  {
+   "start": 1075.42,
+   "end": 1076.7,
+   "text": "Đều lấy hình sắc khí vị làm chủ."
+  },
+  {
+   "start": 1080.38,
+   "end": 1081.62,
+   "text": "Ở đây đang bàn về khí vị."
+  },
+  {
+   "start": 1081.62,
+   "end": 1085.68,
+   "text": "Tân cam phát tán vi dương"
+  },
+  {
+   "start": 1085.68,
+   "end": 1090.0,
+   "text": "Thuộc dương"
+  },
+  {
+   "start": 1090.0,
+   "end": 1095.8,
+   "text": "Vị cay và vị ngọt phát tán thuộc dương"
+  },
+  {
+   "start": 1095.8,
+   "end": 1098.64,
+   "text": "Vị chua và đắng dũng tiết thuộc âm"
+  },
+  {
+   "start": 1098.64,
+   "end": 1102.84,
+   "text": "Tân cam phát tán vi dương, toàn khổ dũng tiết vi âm"
+  },
+  {
+   "start": 1104.06,
+   "end": 1108.84,
+   "text": "Dựa vào khí vị để xác định tính âm dương của dược liệu, âm dương cần phải đạt sự cân bằng, âm thịnh thì dương bệnh."
+  },
+  {
+   "start": 1108.84,
+   "end": 1112.08,
+   "text": "Như vừa nói, toan khổ dũng tiết vi âm."
+  },
+  {
+   "start": 1115.38,
+   "end": 1118.24,
+   "text": "Nếu không ăn cay ngọt mà chỉ ăn chua đắng sẽ gây hại do âm quá thịnh."
+  },
+  {
+   "start": 1121.38,
+   "end": 1122.56,
+   "text": "Âm quá thịnh sẽ sinh bệnh."
+  },
+  {
+   "start": 1127.5,
+   "end": 1129.66,
+   "text": "Ngược lại, chỉ ăn cay ngọt mà không ăn chua đắng cũng làm tổn thương cơ thể."
+  },
+  {
+   "start": 1129.78,
+   "end": 1132.04,
+   "text": "Cho nên âm thắng tắc dương bệnh, dương thắng tắc âm bệnh."
+  },
+  {
+   "start": 1135.58,
+   "end": 1136.82,
+   "text": "Bài học hôm nay dừng ở đây."
+  },
+  {
+   "start": 1138.84,
+   "end": 1141.28,
+   "text": "Mời quý vị nghỉ giải lao."
+  },
+  {
+   "start": 1145.78,
+   "end": 1149.0,
+   "text": "Nếu không ăn đồ ngọt, không ăn đồ cay, chỉ ăn chua đắng thì âm sẽ quá thịnh."
+  },
+  {
+   "start": 1152.14,
+   "end": 1152.88,
+   "text": "Âm quá thịnh."
+  },
+  {
+   "start": 1154.36,
+   "end": 1157.04,
+   "text": "Nếu không ăn chua đắng mà chỉ ăn cay ngọt thì cũng bị tổn thương."
+  },
+  {
+   "start": 1160.58,
+   "end": 1162.8,
+   "text": "Cho nên âm thắng tắc dương bệnh, dương thắng tắc âm bệnh."
+  },
+  {
+   "start": 1166.34,
+   "end": 1168.8,
+   "text": "Bài học của chúng ta kết thúc tại đây. Xin nghỉ giải lao."
+  },
+  {
+   "start": 1168.84,
+   "end": 1198.82,
+   "text": "Hãy subscribe cho kênh La La School Để không bỏ lỡ những video hấp dẫn"
+  }
+ ]
+}

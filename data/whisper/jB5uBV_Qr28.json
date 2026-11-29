@@ -1,0 +1,1410 @@
+{
+ "model": "mlx-community/whisper-large-v3-turbo",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.76,
+   "text": "Bậc đắc đạo cao sâu, khi thật sự bế quan, họ không cần ăn uống gì mà vẫn sống bình thường."
+  },
+  {
+   "start": 6.36,
+   "end": 9.84,
+   "text": "Người đắc đạo chân chính là như vậy, còn ai vẫn ăn uống phàm tục thì chưa đạt được đạo."
+  },
+  {
+   "start": 14.3,
+   "end": 15.82,
+   "text": "Ở đoạn này, ngài nói dù mặc y phục."
+  },
+  {
+   "start": 20.18,
+   "end": 21.42,
+   "text": "Khoác lên mình gấm vóc lụa là"
+  },
+  {
+   "start": 21.42,
+   "end": 27.1,
+   "text": "Nhưng họ không bị ảnh hưởng bởi lễ nghi phàm tục thế gian."
+  },
+  {
+   "start": 30.0,
+   "end": 33.32,
+   "text": "Họ không quá lao lực, chẳng lo nghĩ thái quá, không u sầu hay sợ hãi."
+  },
+  {
+   "start": 36.36,
+   "end": 39.48,
+   "text": "Đối với vạn vật luôn giữ sự an vui tự nhiên, hôm nay có chiếc bánh nướng."
+  },
+  {
+   "start": 42.54,
+   "end": 45.46,
+   "text": "Mai có chiếc bánh màn thầu đã thấy hoan hỉ, biết đủ chính là bậc thánh nhân."
+  },
+  {
+   "start": 48.6,
+   "end": 51.12,
+   "text": "Nhờ vậy họ đều sống thọ, trăm tuổi tiếp theo là bậc hiền nhân."
+  },
+  {
+   "start": 56.28,
+   "end": 57.86,
+   "text": "Ba nhóm người này, chân nhân, thánh nhân."
+  },
+  {
+   "start": 60.0,
+   "end": 64.84,
+   "text": "Và hiền nhân đều đạt đến cảnh giới dưỡng sinh trường thọ."
+  },
+  {
+   "start": 68.02,
+   "end": 71.0,
+   "text": "Tuy khó đạt ngay tới tầm chân nhân hay thành nhân, nhưng ta nên cố gắng."
+  },
+  {
+   "start": 74.42,
+   "end": 78.06,
+   "text": "Từ thiên thượng cổ thiên chân luận, rút ra phương pháp dưỡng sinh bảo vệ sức khỏe."
+  },
+  {
+   "start": 81.26,
+   "end": 84.3,
+   "text": "Tổng kết lại trường này, chìa khóa cốt lõi chính là giữ tâm thái vui vẻ."
+  },
+  {
+   "start": 84.3,
+   "end": 90.84,
+   "text": "Cứ ăn vui là tốt nhất, đừng hơn thua tính toán, con người ai rồi cũng tới hạn kỳ."
+  },
+  {
+   "start": 93.1,
+   "end": 94.64,
+   "text": "Nhưng sống một đời hoan hỷ, an nhiên."
+  },
+  {
+   "start": 97.3,
+   "end": 100.6,
+   "text": "Đã là điều vô cùng chân quý, dù không thể thành chân nhân thọ ngang trời đất."
+  },
+  {
+   "start": 103.74,
+   "end": 106.46,
+   "text": "Nhưng trong thực tế hành y, tôi từng gặp những trường hợp rất kỳ lạ."
+  },
+  {
+   "start": 110.52,
+   "end": 113.92,
+   "text": "Có người nhìn thấy chân nhân ở không gian khác và nghe thấy họ trò chuyện bên tai."
+  },
+  {
+   "start": 114.3,
+   "end": 124.88,
+   "text": "Hiện tượng đó rốt cuộc là thế nào, tôi cũng không dám khẳng định. Nhưng ngay tại phòng khám của tôi, từng có bệnh nhân."
+  },
+  {
+   "start": 128.92,
+   "end": 132.72,
+   "text": "Là người nước ngoài, chưa từng học Đông y, chưa đọc Hoàng Đế Nội Kinh hay sách y học nào."
+  },
+  {
+   "start": 135.28,
+   "end": 139.16,
+   "text": "Anh nói tiếng Anh, nhưng miêu tả những cảnh tượng tại phòng khám, làm tôi rất kinh ngạc."
+  },
+  {
+   "start": 139.16,
+   "end": 144.16,
+   "text": "Có chân nhân hiện diện hay không tôi không dám chắc, chỉ muốn nói rằng."
+  },
+  {
+   "start": 147.26,
+   "end": 150.02,
+   "text": "Những chuyện kỳ diệu ấy chúng ta cứ rộng mở tâm trí để đón nhận."
+  },
+  {
+   "start": 153.02,
+   "end": 155.86,
+   "text": "Dù sao đi nữa giữ tinh thần lạc quan, an vui vẫn là điều cốt lõi."
+  },
+  {
+   "start": 158.6,
+   "end": 159.86,
+   "text": "Đó chính là bí quyết trường thọ."
+  },
+  {
+   "start": 161.18,
+   "end": 164.56,
+   "text": "Bây giờ chúng ta sang trang thứ 9, thiên thứ 2, Tứ Khí Điều Thần Đại Luận."
+  },
+  {
+   "start": 164.56,
+   "end": 170.2,
+   "text": "Tứ khí ở đây chính là 4 mùa xuân hạ thu đông."
+  },
+  {
+   "start": 194.56,
+   "end": 205.72,
+   "text": "Bốn mùa thay đổi. Vận hành nhịp nhàng với việc gieo trồng, thu hoạch ngũ cốc của người nông dân."
+  },
+  {
+   "start": 210.34,
+   "end": 215.74,
+   "text": "Mùa xuân là lúc sinh phát. Mùa hạ là trưởng dưỡng, mùa thu là thu hoạch, mùa đông là tàng trữ."
+  },
+  {
+   "start": 215.74,
+   "end": 219.66,
+   "text": "Chúng ta phải thấu hiểu tính chất của từng mùa."
+  },
+  {
+   "start": 223.32,
+   "end": 224.84,
+   "text": "Nắm rõ quy luật vận hành của tự nhiên."
+  },
+  {
+   "start": 228.22,
+   "end": 231.68,
+   "text": "Trong Thiên Tứ Khí Điều Thần Đại Luận viết, 3 tháng mùa xuân gọi là Phát Trần."
+  },
+  {
+   "start": 234.26,
+   "end": 235.86,
+   "text": "Thiên địa cùng sinh vạn vật tươi tốt."
+  },
+  {
+   "start": 237.8,
+   "end": 238.7,
+   "text": "Hai chữ Phát Trần này."
+  },
+  {
+   "start": 238.7,
+   "end": 247.56,
+   "text": "Vạn vật bắt đầu đơm trồi nảy lọc, vươn mình phát triển."
+  },
+  {
+   "start": 250.66,
+   "end": 253.0,
+   "text": "Vạn vật bắt đầu đơm trồi nảy lọc, vươn mình phát triển."
+  },
+  {
+   "start": 255.5,
+   "end": 257.62,
+   "text": "Vậy vào mùa xuân, làm sao để dưỡng sinh đúng cách?"
+  },
+  {
+   "start": 261.7,
+   "end": 263.98,
+   "text": "Làm sao để thân thể nương theo sự chuyển biến của thiết khí?"
+  },
+  {
+   "start": 263.98,
+   "end": 269.7,
+   "text": "Khi thời tiết thay đổi, cơ thể phải điều chỉnh tương ứng."
+  },
+  {
+   "start": 272.76,
+   "end": 278.86,
+   "text": "Hòa hợp với tiết khí thì tà khí không thể xâm nhập, cơ thể không sinh bệnh. Đây chính là khởi nguồn của y học phòng bệnh vào 3 tháng mùa xuân."
+  },
+  {
+   "start": 281.38,
+   "end": 282.98,
+   "text": "Nguyên tắc cơ bản là dạng họa tạo khởi."
+  },
+  {
+   "start": 285.38,
+   "end": 286.7,
+   "text": "Tức là ngủ muộn một chút."
+  },
+  {
+   "start": 290.8,
+   "end": 291.92,
+   "text": "Và thức dậy sớm hơn."
+  },
+  {
+   "start": 291.92,
+   "end": 308.08,
+   "text": "Thời gian ngủ vào mùa xuân, tương đối ngắn hơn. Sau khi thức dậy, ta nên quảng bố ưu đình đi dạo thong thả ngoài sân, tránh vận động mạnh."
+  },
+  {
+   "start": 310.48,
+   "end": 318.84,
+   "text": "Nói phi phát hoãn hình là vì thời xưa người ta để tóc dài, buổi sáng xóa tóc. Nới lỏng quần áo không gò bó, đi lại nhẹ nhàng trong sân vườn."
+  },
+  {
+   "start": 321.92,
+   "end": 337.9,
+   "text": "Vừa đi dạo vừa giữ tâm trí thư thái bình an. Tuyệt đối không nổi giận, gạt bỏ lo âu để giữ tâm tĩnh lặng. Lúc này cần thực hành, sinh nghi vật sát, giữ nghi vật đoạt, thưởng nghi vật phạt."
+  },
+  {
+   "start": 341.1,
+   "end": 350.42,
+   "text": "Nghĩa là nuôi dưỡng chứ không sát hại, ban cho chứ không tranh đoạt, ai xin gì cũng hoan hỷ đồng ý. Khen thưởng chứ không trách phạt, vì mùa xuân là mùa muôn loài đơm trồi phát triển."
+  },
+  {
+   "start": 351.92,
+   "end": 361.12,
+   "text": "Đừng triệt hạ sinh khí, ví như khi đang thong rong dạo sân mà con nhỏ xin tiền. Bạn liền gắt gỏng từ chối, đó là đi ngược lại đạo dưỡng sinh mùa xuân."
+  },
+  {
+   "start": 365.32,
+   "end": 368.22,
+   "text": "Vì tiếc chút tiền mà nổi giận làm tổn hại sức khỏe thì thật không đáng."
+  },
+  {
+   "start": 372.12,
+   "end": 374.94,
+   "text": "Thế nên hãy cứ hoan hỉ chấp thuận để thuận theo tiết khí mùa xuân."
+  },
+  {
+   "start": 374.94,
+   "end": 383.4,
+   "text": "ứng hợp với sự sinh phát của vạn vật. Đó chính là đạo dưỡng sinh, tinh hoa của y học phòng bệnh."
+  },
+  {
+   "start": 386.46,
+   "end": 392.3,
+   "text": "Vì vậy vào mùa xuân tuyệt đối không nên nổi giận, rộng nộ, hãy khen thưởng chứ đừng trừng phạt. Nếu làm trái quy luật này,"
+  },
+  {
+   "start": 395.52,
+   "end": 404.7,
+   "text": "vì mùa xuân ứng với tạng can, sẽ làm tổn thương can khí, tạng can bị hại. Vì chuyện nhỏ mà hại can thì thật là thất sách."
+  },
+  {
+   "start": 404.94,
+   "end": 410.88,
+   "text": "Đó là cách bảo vệ sức khỏe trong 3 tháng mùa xuân."
+  },
+  {
+   "start": 413.2,
+   "end": 414.88,
+   "text": "Nếu can khí bị tổn thương vào mùa xuân,"
+  },
+  {
+   "start": 417.38,
+   "end": 418.7,
+   "text": "thì tới mùa hạ sẽ bộc phát bệnh tật."
+  },
+  {
+   "start": 424.08,
+   "end": 427.28,
+   "text": "Mùa hạ khí nóng phát tán nếu mùa xuân không tuân theo quy luật phát trần,"
+  },
+  {
+   "start": 430.12,
+   "end": 431.4,
+   "text": "không nương theo đặc tính sinh phát,"
+  },
+  {
+   "start": 433.38,
+   "end": 434.8,
+   "text": "để dưỡng sinh làm can khí suy tổn."
+  },
+  {
+   "start": 434.94,
+   "end": 442.02,
+   "text": "Thì sang mùa hạ cơ thể sẽ sinh các chứng bệnh thuộc Hàn."
+  },
+  {
+   "start": 444.04,
+   "end": 445.4,
+   "text": "Dễ mắc các bệnh do Hàn tà gây ra."
+  },
+  {
+   "start": 449.38,
+   "end": 450.96,
+   "text": "Đến 3 tháng mùa hạ gọi là thời kỳ phồn tú."
+  },
+  {
+   "start": 458.88,
+   "end": 461.96,
+   "text": "Phồn tú chính là sự phát triển tốt tươi, quy luật trưởng dưỡng của vạn vật."
+  },
+  {
+   "start": 464.94,
+   "end": 490.94,
+   "text": "Lúc này thiên khí và địa khí giao thoa, thời tiết nóng bức. Vạn vật kết nụ đâm hoa mùa này cũng nên dạng ngoạ tảo khởi. Ngủ muộn dậy sớm, cả Xuân và Hạ đều duy trì nếp sinh hoạt này. Đừng chán ghét ánh nắng gây gắt mà thu mình trốn tránh. Dù trời rất nóng, mồ hôi toát ra nhiều, cũng hãy xem đó là điều tự nhiên."
+  },
+  {
+   "start": 490.94,
+   "end": 495.22,
+   "text": "Đổ mồ hôi giúp cơ thể giải nhiệt, giữ tâm không nổi giận."
+  },
+  {
+   "start": 498.8,
+   "end": 501.98,
+   "text": "Mùa hạ nhất định phải để mồ hôi toát ra vì bên trong cơ thể sinh nhiệt lớn."
+  },
+  {
+   "start": 505.18,
+   "end": 507.32,
+   "text": "Sự tuần hoàn của âm dương, khí huyết trong cơ thể."
+  },
+  {
+   "start": 510.62,
+   "end": 513.92,
+   "text": "Luôn ăn khớp với bốn mùa, mùa hạ cơ thể tự điều chỉnh theo trạng thái mùa hạ."
+  },
+  {
+   "start": 516.96,
+   "end": 518.58,
+   "text": "Mùa hôi cần được bài tiết thông thoáng."
+  },
+  {
+   "start": 518.58,
+   "end": 523.66,
+   "text": "Đường vừa đổ mồ hôi đã vội vào phòng điều hòa, đó không phải cách dưỡng sinh."
+  },
+  {
+   "start": 526.12,
+   "end": 528.72,
+   "text": "Điều hòa có thể dùng, nhưng khi vận động cứ để mồ hôi ra tự nhiên."
+  },
+  {
+   "start": 532.04,
+   "end": 535.12,
+   "text": "Khi mồ hôi ra hết mới vào phòng lạnh, chứ đừng ngắt dòng mồ hôi giữa chừng."
+  },
+  {
+   "start": 537.74,
+   "end": 540.8,
+   "text": "Mà chui ngay vào máy lạnh dễ tổn hại kinh mạch, mùa hạ nên để xuất mồ hôi."
+  },
+  {
+   "start": 545.84,
+   "end": 548.46,
+   "text": "Để chọc khí trong người được giải trừ, khi thời tiết oi nóng,"
+  },
+  {
+   "start": 548.58,
+   "end": 560.32,
+   "text": "Nội nhiệt tích tụ sinh táo nhiệt, suốt mồ hôi sẽ tiêu tan lượng nhiệt dư thừa. Đó là nguyên tắc dưỡng sinh mùa hạ, nhưng nếu"
+  },
+  {
+   "start": 564.58,
+   "end": 569.66,
+   "text": "Bạn không tuân thủ quy luật, sợ nắng, trốn trong phòng lạnh không kết mồ hôi sẽ tổn thương tạng tâm."
+  },
+  {
+   "start": 569.66,
+   "end": 579.78,
+   "text": "Một khi tâm khí hư tổn, bệnh chưa phát ngay mà đến mùa thu sẽ nảy sinh chứng khái ngược, ho sốt rét."
+  },
+  {
+   "start": 582.38,
+   "end": 584.54,
+   "text": "Biểu hiện là lúc nóng lúc lạnh kèm theo ho kéo dài."
+  },
+  {
+   "start": 587.22,
+   "end": 588.98,
+   "text": "Đến mùa đông, tạng thận thuộc thủy nắm quyền."
+  },
+  {
+   "start": 593.84,
+   "end": 596.36,
+   "text": "Thủy khắc hỏa của tạng tâm làm bệnh tình càng chầm trọng."
+  },
+  {
+   "start": 596.36,
+   "end": 600.0,
+   "text": "Đó là lý do y học."
+  },
+  {
+   "start": 607.0,
+   "end": 608.82,
+   "text": "Bây giờ chúng ta chuyển sang trang thứ 10."
+  },
+  {
+   "start": 610.62,
+   "end": 611.44,
+   "text": "3 tháng mùa thu."
+  },
+  {
+   "start": 612.94,
+   "end": 614.08,
+   "text": "Gọi là thời kỳ dung bình."
+  },
+  {
+   "start": 619.42,
+   "end": 620.22,
+   "text": "Đây chính là"
+  },
+  {
+   "start": 620.22,
+   "end": 623.18,
+   "text": "mùa của thu hoạch và tàng trữ."
+  },
+  {
+   "start": 623.18,
+   "end": 628.14,
+   "text": "Thời tiết lúc này hành khô, thiên cấp tức khí mùa thu."
+  },
+  {
+   "start": 631.36,
+   "end": 632.08,
+   "text": "Thuộc hành kim."
+  },
+  {
+   "start": 633.7,
+   "end": 635.58,
+   "text": "Kim khí chủ về túc sát, khô khốc và xe lạnh."
+  },
+  {
+   "start": 639.2,
+   "end": 641.1,
+   "text": "Cảnh vật ngưng động, nghiêm cẩn, vì vậy con người."
+  },
+  {
+   "start": 643.34,
+   "end": 645.6,
+   "text": "Phải tảo ngoạ tảo khởi đi ngủ sớm và thức dậy sớm."
+  },
+  {
+   "start": 649.22,
+   "end": 651.0,
+   "text": "Giữ nhịp sinh hoạt đồng điệu với loài gà."
+  },
+  {
+   "start": 653.18,
+   "end": 655.8,
+   "text": "Đồng thời bất kể mùa nào trong năm."
+  },
+  {
+   "start": 660.22,
+   "end": 662.44,
+   "text": "Con người cũng cần giữ tinh thần an yên, tĩnh lặng."
+  },
+  {
+   "start": 667.84,
+   "end": 670.18,
+   "text": "Như vậy mới xoa dịu được sự túc sát của kim khí mùa thu."
+  },
+  {
+   "start": 674.34,
+   "end": 676.0,
+   "text": "Giúp cơ thể không bị tả khí xâm phạm."
+  },
+  {
+   "start": 677.4,
+   "end": 679.3,
+   "text": "Nội kinh dạng thu liễm thần khí sự thu khí bình."
+  },
+  {
+   "start": 683.18,
+   "end": 686.98,
+   "text": "Đó chính là đạo của mùa thu, đạo Dung Bình lấy thu tàng làm góc."
+  },
+  {
+   "start": 690.08,
+   "end": 695.54,
+   "text": "Nếu vào mùa thu, bạn làm ngược lại, không thu dưỡng năng lượng, thức khuya dậy sớm."
+  },
+  {
+   "start": 699.6,
+   "end": 701.88,
+   "text": "Tâm trạng thất thường, thường xuyên nổi giận hay ưu ủ."
+  },
+  {
+   "start": 705.94,
+   "end": 707.88,
+   "text": "Mừng vui quá đã hay lo sợ thái quá đều có hạ."
+  },
+  {
+   "start": 710.52,
+   "end": 712.4,
+   "text": "Không giữ được tinh thần thu liễm của mùa thu."
+  },
+  {
+   "start": 713.18,
+   "end": 723.52,
+   "text": "Thì tạng phế sẽ bị tổn thương. Mùa thu chưa phát bệnh ngay, nhưng sang mùa đông dễ mắc chứng tiêu chảy, kiết lị hạ lị."
+  },
+  {
+   "start": 726.18,
+   "end": 739.88,
+   "text": "Đó là hậu quả của việc làm trái quy luật mùa thu. Đến 3 tháng mùa đông, nguyên tắc dưỡng sinh là bế tàng, tức là khép kín."
+  },
+  {
+   "start": 743.18,
+   "end": 745.68,
+   "text": "Và cất giữ vệ bế tàng như thế nào?"
+  },
+  {
+   "start": 749.6,
+   "end": 752.3,
+   "text": "Theo Hoàng Đế Nội Kinh, mùa đông phương Bắc tuyết phủ băng giá."
+  },
+  {
+   "start": 756.64,
+   "end": 759.64,
+   "text": "Ở vùng nhiệt đới như Đài Loan thì khác một chút, không nên chấp chặt địa lý."
+  },
+  {
+   "start": 763.14,
+   "end": 766.64,
+   "text": "Về căn bản, mùa đông nên tảo ngoạ mãn khởi, ngủ sớm dậy muộn để tích chữ năng lượng."
+  },
+  {
+   "start": 770.2,
+   "end": 772.04,
+   "text": "Màn đêm buông xuống thì đi ngủ sớm sáng ra."
+  },
+  {
+   "start": 773.18,
+   "end": 776.78,
+   "text": "Chờ mặt trời mọc mới thức dậy là tốt nhất."
+  },
+  {
+   "start": 779.8,
+   "end": 781.36,
+   "text": "Chí hướng nên thu dấu bên trong gạt bỏ."
+  },
+  {
+   "start": 786.3,
+   "end": 789.34,
+   "text": "Mọi tâm niệm viển vông, giữ tâm trí vô dục vô cầu duy trì."
+  },
+  {
+   "start": 793.56,
+   "end": 796.14,
+   "text": "Thân nhiệt ấm áp, tránh tập luyện để mồ hôi toát ra đầm đỉa."
+  },
+  {
+   "start": 796.14,
+   "end": 803.9,
+   "text": "Nhiều người mùa đông chạy bộ hì hục cho vã mồ hồi, hoàn toàn trái đạo dưỡng sinh."
+  },
+  {
+   "start": 807.36,
+   "end": 809.64,
+   "text": "Lại có người mùa đông đục băng nhảy xuống sông bơi lội."
+  },
+  {
+   "start": 813.76,
+   "end": 817.0,
+   "text": "Ở nơi băng giá người ta hay bơi mùa đông, làm vậy có tốt không? Không hề tốt."
+  },
+  {
+   "start": 819.36,
+   "end": 821.12,
+   "text": "Theo lý luận Đông y, hàn cực sinh nhiệt."
+  },
+  {
+   "start": 821.12,
+   "end": 826.8,
+   "text": "Khi cái lạnh đạt đến cực điểm,"
+  },
+  {
+   "start": 828.92,
+   "end": 831.84,
+   "text": "sẽ sinh ra nhiệt."
+  },
+  {
+   "start": 833.5,
+   "end": 836.38,
+   "text": "Người bình thường không nên làm vậy, mùa đông cần hạn chế toát mồ hôi."
+  },
+  {
+   "start": 839.3,
+   "end": 842.26,
+   "text": "Nhảy xuống nước băng bơi lên sẽ sốt, vã mồ hôi, nhưng với người bệnh tim,"
+  },
+  {
+   "start": 846.0,
+   "end": 849.24,
+   "text": "dùng nước lạnh lại có thể linh hoạt ứng dụng, đồng ý cho rằng tâm ố nhiệt hỉ hàn."
+  },
+  {
+   "start": 851.12,
+   "end": 854.16,
+   "text": "Ưa mát mẻ tại sao vậy?"
+  },
+  {
+   "start": 866.54,
+   "end": 872.74,
+   "text": "Cái lạnh mùa đông thuộc thủy, thủy khắc hỏa, khi rội nước lạnh vào người theo nguyên lý."
+  },
+  {
+   "start": 876.84,
+   "end": 880.16,
+   "text": "Mẫu năng lệnh tử thực thủy sinh mộc, mộc sinh hỏa giúp trợ lực cho tâm dương."
+  },
+  {
+   "start": 881.12,
+   "end": 885.72,
+   "text": "Cho nên người bệnh tim, chứ chứng tâm đại có thể tắm nước lạnh."
+  },
+  {
+   "start": 887.74,
+   "end": 891.1,
+   "text": "Chưa cần dùng thuốc, sáng tắm nước lạnh là chưa đã thèm ăn, ăn ngon miệng ngay."
+  },
+  {
+   "start": 892.36,
+   "end": 894.28,
+   "text": "Tại sao lại như vậy, đều nhờ tác dụng của cái Hàn?"
+  },
+  {
+   "start": 896.66,
+   "end": 897.7,
+   "text": "Tuy nhiên, nếu bảo."
+  },
+  {
+   "start": 903.62,
+   "end": 904.34,
+   "text": "Người bình thường."
+  },
+  {
+   "start": 907.58,
+   "end": 910.2,
+   "text": "Mùa đông đi tắm nước lạnh thì chẳng khác nào hành hạ bản thân."
+  },
+  {
+   "start": 911.12,
+   "end": 923.96,
+   "text": "Ta chỉ cần dùng nước lạnh xối vào chân là đủ, vì chân là nơi xa tim nhất. Lấy nước mát tự nhiên, chẳng cần nước đá, xối thẳng vào hai bàn chân."
+  },
+  {
+   "start": 927.66,
+   "end": 933.24,
+   "text": "Khi hàn cực sẽ sinh nhiệt. Vài giây đầu thấy lạnh, nhưng xối liên tục khoảng 1,2 phút chân sẽ ấm lên."
+  },
+  {
+   "start": 936.12,
+   "end": 939.12,
+   "text": "Dù nước vẫn lạnh, xối một hồi bàn chân không còn lạnh mà nóng bừng lên."
+  },
+  {
+   "start": 941.12,
+   "end": 945.02,
+   "text": "Tâm dương theo đó hội tụ trở lại. Đây là phương pháp hỗ trợ trị bệnh tim hiệu quả."
+  },
+  {
+   "start": 947.22,
+   "end": 948.86,
+   "text": "Vận dụng quy luật dưỡng sinh này của Đông y."
+  },
+  {
+   "start": 952.34,
+   "end": 954.48,
+   "text": "Vừa dùng trị bệnh vừa bồi bổ cơ thể rất tuyệt diệu."
+  },
+  {
+   "start": 956.76,
+   "end": 960.68,
+   "text": "Bàn chân quanh năm lạnh ngắt, không cần tốn tiền mua đông trùng hạ thảo, cứ lấy nước lạnh sối chân."
+  },
+  {
+   "start": 963.2,
+   "end": 965.8,
+   "text": "Sối khoảng 1 phút là chân bắt đầu ấm, lúc đó lấy tay sờ nước."
+  },
+  {
+   "start": 965.8,
+   "end": 971.46,
+   "text": "Tưởng nước ấm, nhưng thực chất nước vẫn lạnh ngắt, chỉ có chân tự phát nhiệt."
+  },
+  {
+   "start": 974.06,
+   "end": 975.7,
+   "text": "Đó chính là cơ chế hàn cực sinh nhiệt."
+  },
+  {
+   "start": 977.52,
+   "end": 981.74,
+   "text": "Do đó vào mùa đông nên giữ cơ thể không toát mồ hôi, vận động chạy bộ vã mồ hôi đầm đỉa là không tốt."
+  },
+  {
+   "start": 983.7,
+   "end": 987.66,
+   "text": "Nếu làm trái nguyên lý bế tàng, mùa đông đáng lẽ giữ kín mà lại toát mồ hôi sẽ tổn thương tạng thận."
+  },
+  {
+   "start": 990.76,
+   "end": 993.22,
+   "text": "Thận khí hư tổn dẫn đến chứng ủy quyết, cơ bắp teo nhẽo."
+  },
+  {
+   "start": 995.8,
+   "end": 998.38,
+   "text": "Tinh thần ủe ủải thiếu sức sống."
+  },
+  {
+   "start": 1005.16,
+   "end": 1008.26,
+   "text": "Chuyển sang trang 11, đoạn tiếp theo của Tứ Khí Điều Thần Đại Luận."
+  },
+  {
+   "start": 1012.78,
+   "end": 1015.8,
+   "text": "Nhấn mạnh, con người phải vận hành nhịp nhàng theo 24 tiết khí."
+  },
+  {
+   "start": 1018.88,
+   "end": 1022.12,
+   "text": "Phải quan sát sự biến chuyển của tự nhiên để nương theo, không được làm trái."
+  },
+  {
+   "start": 1022.12,
+   "end": 1027.16,
+   "text": "Đoạn sách viết, Thiên Khí Thanh Tịnh, Quang Minh Giả Giã."
+  },
+  {
+   "start": 1030.28,
+   "end": 1034.1,
+   "text": "Thường Đức Bất Chỉ, Cố Bất Hạ Giã, Thiên Minh Tắc Nhật Nguyệt Bất Minh, Tà Hại Không Khiếu."
+  },
+  {
+   "start": 1038.92,
+   "end": 1041.74,
+   "text": "Ví như hôm nay, lẽ ra ban ngày trời phải hưởng nắng nhưng lại âm u."
+  },
+  {
+   "start": 1046.98,
+   "end": 1048.42,
+   "text": "Đó chính là Nhật Nguyệt Bất Minh."
+  },
+  {
+   "start": 1048.42,
+   "end": 1053.1,
+   "text": "Ban ngày ưu ám như chiều tối, gặp thời tiết bất thường này, nguyên tắc dưỡng sinh."
+  },
+  {
+   "start": 1055.32,
+   "end": 1057.44,
+   "text": "Là phải bảo vệ thân thể cẩn thận, tránh gió lạnh."
+  },
+  {
+   "start": 1058.54,
+   "end": 1060.18,
+   "text": "Khi khí trời bất ổn, nếu không chú ý giữ ấm."
+  },
+  {
+   "start": 1064.98,
+   "end": 1066.74,
+   "text": "Sẽ rất dễ bị tạ khí xâm nhập sinh bệnh."
+  },
+  {
+   "start": 1068.2,
+   "end": 1072.34,
+   "text": "Đó gọi là tạ hại không khiếu. Không khiếu chỉ các du huyệt trên cơ thể, như hệ thống du huyệt ở lưng."
+  },
+  {
+   "start": 1073.62,
+   "end": 1075.84,
+   "text": "Khi tạng phủ suy yếu gặp lúc thời tiết âm u mưa gió."
+  },
+  {
+   "start": 1078.42,
+   "end": 1087.96,
+   "text": "Ngoại tà rất dễ thừa cơ tấn công vào khoảng trống hư suy đó, làm thân thể tổn hại, bất chính chi khí giữa trời đất."
+  },
+  {
+   "start": 1092.64,
+   "end": 1094.82,
+   "text": "Sẽ nương vào chỗ hư hỏng đó xâm nhập, tôi lấy ví dụ."
+  },
+  {
+   "start": 1099.48,
+   "end": 1102.8,
+   "text": "Nếu lo sầu triền miên về con cái, ưu năng thương phế ưu sầu tổn thương phế khí."
+  },
+  {
+   "start": 1105.68,
+   "end": 1107.58,
+   "text": "Phế khí hư lại gặp ngày trời mưa rầm ưu ất."
+  },
+  {
+   "start": 1108.42,
+   "end": 1120.56,
+   "text": "Nếu không giữ ấm vùng lưng gáy nơi có huyệt phế ru, vân môn, không che chắn cẩn thận, tạ khí sẽ nhiễm ngay vào phế cùng hoàn cảnh đó."
+  },
+  {
+   "start": 1123.44,
+   "end": 1127.34,
+   "text": "Người tinh thần lạc quan không hư suy phế khí sẽ không sao, còn bạn lo âu sinh không khiếu."
+  },
+  {
+   "start": 1128.78,
+   "end": 1130.92,
+   "text": "Nên lập tức mắc bệnh, ý của thanh nhân chính là như vậy."
+  },
+  {
+   "start": 1133.84,
+   "end": 1134.38,
+   "text": "Cho nên,"
+  },
+  {
+   "start": 1138.42,
+   "end": 1140.42,
+   "text": "Những câu tiếp theo như"
+  },
+  {
+   "start": 1140.42,
+   "end": 1144.42,
+   "text": "Thượng quất bạch lộ bất hạ, giao thông bất biểu, vạn vật mệnh cố bất thọ."
+  },
+  {
+   "start": 1144.42,
+   "end": 1150.42,
+   "text": "Đề cập việc khi tiết khí thiết địa bế tắc, thời tiết tai biến dị thường."
+  },
+  {
+   "start": 1150.42,
+   "end": 1156.42,
+   "text": "Mưa bão thất thường, con người càng phải biết tự bảo vệ mình."
+  },
+  {
+   "start": 1156.42,
+   "end": 1160.42,
+   "text": "Dòng cuối cùng viết Duy Thánh Nhân Tòng Chi"
+  },
+  {
+   "start": 1160.42,
+   "end": 1166.42,
+   "text": "Cố Thánh sinh vô kỳ bệnh, nghĩa là nếu bạn."
+  },
+  {
+   "start": 1166.42,
+   "end": 1172.5,
+   "text": "Luôn giữ tinh thần thoải mái, không để cảm xúc quá đà như quá vui."
+  },
+  {
+   "start": 1175.94,
+   "end": 1177.86,
+   "text": "Quá giận quá sầu quá bi hay quá sợ chi phối."
+  },
+  {
+   "start": 1180.64,
+   "end": 1182.54,
+   "text": "Thì dù thời tiết biến chuyển thất thường đến đâu,"
+  },
+  {
+   "start": 1186.38,
+   "end": 1189.82,
+   "text": "bạn hoàn toàn không bị ảnh hưởng, tình trí có vai trò vô cùng quan trọng."
+  },
+  {
+   "start": 1191.08,
+   "end": 1191.7,
+   "text": "Tiếp theo,"
+  },
+  {
+   "start": 1191.7,
+   "end": 1196.54,
+   "text": "Ở đoạn cuối trang 11, nghịch xuân khí."
+  },
+  {
+   "start": 1200.68,
+   "end": 1205.78,
+   "text": "Tắc thiếu dương bất sinh, can khí nội biến, nghịch hạ khí tắc thái dương bất trưởng, tâm khí nội động, nghịch thu khí."
+  },
+  {
+   "start": 1206.94,
+   "end": 1210.86,
+   "text": "Tắc thái âm bất thu, phế khí tiêu mãn, nghịch đông khí tắc thiếu âm bất tàng, thận khí độc trầm."
+  },
+  {
+   "start": 1212.5,
+   "end": 1214.52,
+   "text": "Đoạn này giải thích mối liên hệ giữa bốn mùa và tạng phủ."
+  },
+  {
+   "start": 1216.18,
+   "end": 1216.92,
+   "text": "Mùa xuân thuộc"
+  },
+  {
+   "start": 1216.92,
+   "end": 1219.2,
+   "text": "Tạng can"
+  },
+  {
+   "start": 1219.2,
+   "end": 1223.72,
+   "text": "Mùa hạ thuộc tạng tâm, mùa thuộc tạng phế, mùa đông thuộc."
+  },
+  {
+   "start": 1225.64,
+   "end": 1226.18,
+   "text": "Tạng thận"
+  },
+  {
+   "start": 1226.18,
+   "end": 1230.3,
+   "text": "Nếu tuân theo quy luật dưỡng sinh 4 mùa để điều dưỡng thân thể,"
+  },
+  {
+   "start": 1234.44,
+   "end": 1238.0,
+   "text": "can tâm, phế, thận đều khỏe mạnh ngược lại sẽ sinh bệnh giữa các mùa có sự giao thoa."
+  },
+  {
+   "start": 1240.6,
+   "end": 1242.88,
+   "text": "Khoảng thời gian chuyển giao giữa mùa xuân và mùa hạ"
+  },
+  {
+   "start": 1242.88,
+   "end": 1247.66,
+   "text": "Thường kéo dài khoảng 2 tuần."
+  },
+  {
+   "start": 1249.2,
+   "end": 1261.5,
+   "text": "Cổ nhân tính 18 ngày chuyển giao, mỗi chiều 9 ngày. Thông thường lấy khoảng 1 tuần trước và sau thời điểm giao tiết."
+  },
+  {
+   "start": 1261.5,
+   "end": 1271.3,
+   "text": "Hai tuần quá độ này chính là quãng thời gian. Chuyển từ xuân sang hạ, Đông y gọi là trưởng hạ."
+  },
+  {
+   "start": 1271.3,
+   "end": 1278.04,
+   "text": "Trưởng Hạ nằm ở vị trí trung tâm giữa các mùa, nếu thể hiện."
+  },
+  {
+   "start": 1281.42,
+   "end": 1282.28,
+   "text": "Bằng Sơ Đồ"
+  },
+  {
+   "start": 1282.28,
+   "end": 1284.9,
+   "text": "Xuân Hạ"
+  },
+  {
+   "start": 1284.9,
+   "end": 1289.16,
+   "text": "Thu Đông, thì trưởng Hạ nằm ngay chính giữa nhờ có trưởng Hạ."
+  },
+  {
+   "start": 1293.66,
+   "end": 1296.42,
+   "text": "Làm cầu nối mùa xuân mới chuyển sang mùa Hạ, mùa Hạ qua trưởng Hạ."
+  },
+  {
+   "start": 1296.42,
+   "end": 1302.34,
+   "text": "Nhẹ nhàng chuyển sang mùa thu, rồi mùa thu biến đổi sang mùa đông."
+  },
+  {
+   "start": 1304.56,
+   "end": 1309.34,
+   "text": "Giống như các trận bão ở Đài Loan, thường xuất hiện vào thời điểm giao mùa hạ và thu."
+  },
+  {
+   "start": 1312.98,
+   "end": 1315.22,
+   "text": "Khi cái nóng mùa hạ nhường chỗ cho cái xe lạnh mùa thu,"
+  },
+  {
+   "start": 1317.96,
+   "end": 1320.88,
+   "text": "sự thay đổi tiết khí làm nảy sinh bão tố sau bão nhiệt độ sẽ giảm rõ rệt."
+  },
+  {
+   "start": 1320.88,
+   "end": 1328.88,
+   "text": "Quá trình chuyển tiếp đó chính là vai trò của trưởng hạ, không thể có chuyện hôm nay đang hè."
+  },
+  {
+   "start": 1331.16,
+   "end": 1333.98,
+   "text": "Mà ngày mai đã sang thu ngay, khoảng thời gian quá độ 2 tuần đó."
+  },
+  {
+   "start": 1337.82,
+   "end": 1339.44,
+   "text": "Trong cơ thể con người ứng với tạng tỳ."
+  },
+  {
+   "start": 1344.84,
+   "end": 1346.24,
+   "text": "Tỳ tạng nắm giữ vị trí trung ương."
+  },
+  {
+   "start": 1347.84,
+   "end": 1350.12,
+   "text": "Tây Y từng cho rằng tạng tỳ là lách, không có nhiều vai trò."
+  },
+  {
+   "start": 1350.12,
+   "end": 1352.24,
+   "text": "Nếu gặp tai nạn có thể cắt bỏ lá lách mà không sao."
+  },
+  {
+   "start": 1357.44,
+   "end": 1360.56,
+   "text": "Sau khi cắt tợ nếu mệt mỏi, nổi mẩn sốt thì dùng corticoid để kiểm soát."
+  },
+  {
+   "start": 1365.06,
+   "end": 1368.86,
+   "text": "Nhưng Đông y giải thích tạng tì rất sâu sắc. Hoàng Đế Nội Kinh dành nhiều trang nói về tì."
+  },
+  {
+   "start": 1372.46,
+   "end": 1375.84,
+   "text": "Nhờ tì tạng điều hòa mà cơ thể không bị sóc trước sự thay đổi tiết khí đột ngột."
+  },
+  {
+   "start": 1375.84,
+   "end": 1380.74,
+   "text": "Ví như ngày nay đi máy bay."
+  },
+  {
+   "start": 1385.78,
+   "end": 1388.74,
+   "text": "Vừa ở nơi nắng nóng mà đáp xuống nơi tuyết phủ rét mướt chỉ sau vài giờ."
+  },
+  {
+   "start": 1391.66,
+   "end": 1394.42,
+   "text": "Nhật độ thay đổi quá nhanh bắt buộc bạn phải giữ ấm thân thể cẩn thận."
+  },
+  {
+   "start": 1398.42,
+   "end": 1402.16,
+   "text": "Ở vùng nóng lỗ chân lông đang mở rộng, sang nơi băng giá lỗ chân lông chưa kịp khép ngay."
+  },
+  {
+   "start": 1402.16,
+   "end": 1406.24,
+   "text": "Tranh lệch nhiệt độ đột ngột, dễ làm bạn trúng hàng."
+  },
+  {
+   "start": 1410.0,
+   "end": 1413.72,
+   "text": "Ta không thể suy nghĩ bảo lỗ chân lông khép lại mà nó tự khép được, ta đâu phải chân nhân."
+  },
+  {
+   "start": 1416.3,
+   "end": 1417.58,
+   "text": "Thế nên phải dùng áo khoác giày."
+  },
+  {
+   "start": 1421.86,
+   "end": 1422.88,
+   "text": "Để bảo vệ cơ thể."
+  },
+  {
+   "start": 1424.42,
+   "end": 1427.64,
+   "text": "Bậc chân nhân thì khác, mặc kệ bốn mùa thay đổi, họ chỉ khoác áo mỏng."
+  },
+  {
+   "start": 1430.0,
+   "end": 1431.96,
+   "text": "Mà thần thái vẫn tự nhiên, trông như đôi mươi."
+  },
+  {
+   "start": 1432.16,
+   "end": 1439.72,
+   "text": "Dù thực tế đã 7-80 xương gió không thể chạm tới, nhưng người như vậy rất hiếm."
+  },
+  {
+   "start": 1442.32,
+   "end": 1443.08,
+   "text": "Rất hiếm gặp."
+  },
+  {
+   "start": 1446.04,
+   "end": 1447.36,
+   "text": "Đoạn này giải thích những hệ lụy."
+  },
+  {
+   "start": 1452.06,
+   "end": 1453.62,
+   "text": "Khi ta làm trái quy luật của tiết khí."
+  },
+  {
+   "start": 1456.92,
+   "end": 1458.68,
+   "text": "Tiếp theo, từ dòng thứ 2 trang 12."
+  },
+  {
+   "start": 1462.16,
+   "end": 1470.04,
+   "text": "Phù tứ thời âm dương giả, vạn vật chi căn bản, cố thánh nhân. Xuân hạ dưỡng dương, thu đông dưỡng âm."
+  },
+  {
+   "start": 1474.32,
+   "end": 1475.52,
+   "text": "Lại xét hai khái niệm."
+  },
+  {
+   "start": 1480.02,
+   "end": 1480.84,
+   "text": "Âm và dương."
+  },
+  {
+   "start": 1489.64,
+   "end": 1490.38,
+   "text": "Hai mặt này."
+  },
+  {
+   "start": 1492.16,
+   "end": 1516.36,
+   "text": "Cấu Thành nên quy luật âm dương. Ở trạng thái sinh lý, bình thường, mối quan hệ giữa âm và dương là nếu không có âm kiềm chế và giữ lại, dương khí sẽ thoát ra ngoài."
+  },
+  {
+   "start": 1516.36,
+   "end": 1532.92,
+   "text": "Bản tính của dương là hiếu động nếu thoát ly âm. Sẽ trở thành cô dương lẹ loi. Ngược lại âm tiềm ẩn ở bên trong, coi cơ thể như một khối cầu âm ở bên trong. Năng đỡ giúp dương khí bảo vệ bên ngoài."
+  },
+  {
+   "start": 1536.88,
+   "end": 1538.1,
+   "text": "Mà bên ngoài đó gọi là biểu."
+  },
+  {
+   "start": 1538.1,
+   "end": 1542.3,
+   "text": "Chức năng chính của dương ở bên ngoài"
+  },
+  {
+   "start": 1542.3,
+   "end": 1547.88,
+   "text": "Chính là củng cố phần biểu. Dương cố biểu được nhờ có âm bên trong cung cấp năng lượng."
+  },
+  {
+   "start": 1551.64,
+   "end": 1553.24,
+   "text": "Hai mặt ngưng tựa và hỗ trợ lẫn nhau."
+  },
+  {
+   "start": 1556.82,
+   "end": 1558.04,
+   "text": "Nếu âm bên trong suy hư"
+  },
+  {
+   "start": 1564.66,
+   "end": 1567.34,
+   "text": "Không gì chế ngự, dương sẽ bốc tán ra ngoài dương ngoại phủ."
+  },
+  {
+   "start": 1568.1,
+   "end": 1571.4,
+   "text": "Khi âm hư, dương bốc lên không giới hạn."
+  },
+  {
+   "start": 1574.92,
+   "end": 1576.56,
+   "text": "Tạo thành trạng thái dương thịnh thái quá."
+  },
+  {
+   "start": 1579.82,
+   "end": 1580.72,
+   "text": "Đó là một trường hợp."
+  },
+  {
+   "start": 1583.92,
+   "end": 1584.86,
+   "text": "Còn một trường hợp khác."
+  },
+  {
+   "start": 1586.66,
+   "end": 1594.06,
+   "text": "Nếu dương khí phần biểu suy xuyển, như lỗ chân lông mở rộng, mồ hôi vã ra không ngừng tự hãn."
+  },
+  {
+   "start": 1598.1,
+   "end": 1601.52,
+   "text": "Mồ hôi vã ra chính là âm dịch bị hao thất."
+  },
+  {
+   "start": 1605.98,
+   "end": 1609.1,
+   "text": "Dương khí cố biểu vốn giữ âm dịch ở trong, nay dương hư không bảo vệ được."
+  },
+  {
+   "start": 1610.96,
+   "end": 1612.4,
+   "text": "Làm âm dịch bên trong tiêu tán ra ngoài."
+  },
+  {
+   "start": 1617.24,
+   "end": 1619.28,
+   "text": "Bởi vậy âm hư hay dương hư đều nguy hại như nhau."
+  },
+  {
+   "start": 1620.06,
+   "end": 1622.52,
+   "text": "Đó là khái niệm âm dương, mùa xuân và mùa hạ phải dưỡng dương."
+  },
+  {
+   "start": 1625.24,
+   "end": 1627.58,
+   "text": "Tức là củng cố phần biểu để mồ hôi toát ra thông thoáng."
+  },
+  {
+   "start": 1628.1,
+   "end": 1634.2,
+   "text": "Mùa thu và mùa đông phải giữ âm giữ kín cơ thể, tránh xuất mùa hôi."
+  },
+  {
+   "start": 1637.8,
+   "end": 1639.76,
+   "text": "Đó là cách giải thích đơn giản và dễ hiểu nhất."
+  },
+  {
+   "start": 1642.8,
+   "end": 1649.12,
+   "text": "Kinh văn viết vạn vật châm phù ư sinh trưởng tri môn, nghịch kỳ can tắc phạt kỳ bản, hoại kỳ thân, của âm dương tứ thời giả, vạn vật tri thủy chung."
+  },
+  {
+   "start": 1655.96,
+   "end": 1656.82,
+   "text": "Thủy sinh tri bản"
+  },
+  {
+   "start": 1656.82,
+   "end": 1664.66,
+   "text": "Chúng ta phải luôn tuân theo quy luật âm dương 4 mùa."
+  },
+  {
+   "start": 1666.76,
+   "end": 1668.36,
+   "text": "Thuận âm dương tắc sinh, nghịch tắc tử."
+  },
+  {
+   "start": 1671.36,
+   "end": 1672.68,
+   "text": "Dòng thứ 6 trang 12 viết."
+  },
+  {
+   "start": 1675.96,
+   "end": 1679.4,
+   "text": "Phản thuận vi nghịch, thị vị nội cách, cố thánh nhân bất trị dĩ bệnh, trị vị bệnh."
+  },
+  {
+   "start": 1680.38,
+   "end": 1681.54,
+   "text": "Bất trị dĩ loạn, trị vị loạn."
+  },
+  {
+   "start": 1685.42,
+   "end": 1686.74,
+   "text": "Ở đây tôi xin mở rộng giải thích."
+  },
+  {
+   "start": 1686.82,
+   "end": 1692.96,
+   "text": "Thêm một chi tiết trong cuốn nạn kinh."
+  },
+  {
+   "start": 1695.98,
+   "end": 1696.82,
+   "text": "Tại nạn thứ 3."
+  },
+  {
+   "start": 1706.54,
+   "end": 1707.92,
+   "text": "Có đề cập cách xem mạch ở cổ tay."
+  },
+  {
+   "start": 1708.92,
+   "end": 1709.8,
+   "text": "Dơ tay trái ra xem."
+  },
+  {
+   "start": 1711.92,
+   "end": 1713.72,
+   "text": "Ở cổ tay có chỗ xương nhô cao gọi là xương quan."
+  },
+  {
+   "start": 1716.82,
+   "end": 1723.66,
+   "text": "Từ vị trí nhô cao này, phía trên xương quan gọi là thốn, phía dưới gọi là xích."
+  },
+  {
+   "start": 1731.76,
+   "end": 1733.5,
+   "text": "Đây là quy ước cơ bản mà các vị đã biết."
+  },
+  {
+   "start": 1738.3,
+   "end": 1740.36,
+   "text": "Lấy vạch ngang qua xương quan làm bốc phân định."
+  },
+  {
+   "start": 1741.32,
+   "end": 1742.88,
+   "text": "Phía trên quan bộ thốn thuộc dương."
+  },
+  {
+   "start": 1746.82,
+   "end": 1748.74,
+   "text": "Phía dưới quan bộ xích thuộc âm."
+  },
+  {
+   "start": 1754.88,
+   "end": 1757.28,
+   "text": "Tuy nhiên phạm vi có giới hạn nhất định chứ không vô độ."
+  },
+  {
+   "start": 1760.66,
+   "end": 1761.68,
+   "text": "Độ dài của bộ thốn."
+  },
+  {
+   "start": 1765.14,
+   "end": 1766.24,
+   "text": "Chuẩn xác là 9 phân."
+  },
+  {
+   "start": 1770.82,
+   "end": 1772.86,
+   "text": "Bộ xích từ dưới quan kéo dài xuống đúng một thốn."
+  },
+  {
+   "start": 1773.74,
+   "end": 1775.32,
+   "text": "Đây chính là danh giới âm dương trên bộ mạch."
+  },
+  {
+   "start": 1775.32,
+   "end": 1782.08,
+   "text": "Khi đặt ngón tay lên bắt mạch, ngón trỏ đe lên bộ thốn thuộc dương dài 9 phân."
+  },
+  {
+   "start": 1785.44,
+   "end": 1787.66,
+   "text": "Bộ xích thuộc âm dài 1 thốn 9 phân của bộ thốn."
+  },
+  {
+   "start": 1792.62,
+   "end": 1794.6,
+   "text": "Tương ứng chiều dài đồng thân thốn của người đó."
+  },
+  {
+   "start": 1799.6,
+   "end": 1800.12,
+   "text": "Mạch đất."
+  },
+  {
+   "start": 1800.12,
+   "end": 1805.88,
+   "text": "Nếu mạch kéo dài quá mức,"
+  },
+  {
+   "start": 1810.58,
+   "end": 1811.9,
+   "text": "thì gọi là âm thái quá."
+  },
+  {
+   "start": 1817.06,
+   "end": 1823.18,
+   "text": "Đó chính là hiện tượng mạch lý, bất thường."
+  },
+  {
+   "start": 1826.18,
+   "end": 1826.98,
+   "text": "Nội dung là như vậy."
+  }
+ ]
+}

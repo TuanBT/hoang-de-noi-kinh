@@ -1,0 +1,200 @@
+[
+ {
+  "so": 1,
+  "ten": "Thượng Cổ Thiên Chân Luận",
+  "han": "上古天真論",
+  "y": "Gìn giữ chân khí, lẽ dưỡng sinh và chu kỳ sinh trưởng của nam nữ.",
+  "bai": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "so": 2,
+  "ten": "Tứ Khí Điều Thần Đại Luận",
+  "han": "四氣調神大論",
+  "y": "Điều dưỡng tinh thần theo khí của bốn mùa.",
+  "bai": [
+   3,
+   4
+  ]
+ },
+ {
+  "so": 3,
+  "ten": "Sinh Khí Thông Thiên Luận",
+  "han": "生氣通天論",
+  "y": "Sinh khí của người thông với trời; dương khí và năm vị.",
+  "bai": [
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "so": 4,
+  "ten": "Kim Quỹ Chân Ngôn Luận",
+  "han": "金匱真言論",
+  "y": "Gió tám phương, bốn mùa và sự tương ứng của năm tạng.",
+  "bai": [
+   6,
+   7
+  ]
+ },
+ {
+  "so": 5,
+  "ten": "Âm Dương Ứng Tượng Đại Luận",
+  "han": "陰陽應象大論",
+  "y": "Quy luật âm dương ứng vào trời đất, cơ thể và trị bệnh.",
+  "bai": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ {
+  "so": 6,
+  "ten": "Âm Dương Ly Hợp Luận",
+  "han": "陰陽離合論",
+  "y": "Sự tách và hợp của ba kinh âm, ba kinh dương.",
+  "bai": [
+   11
+  ]
+ },
+ {
+  "so": 7,
+  "ten": "Âm Dương Biệt Luận",
+  "han": "陰陽別論",
+  "y": "Phân biệt âm dương qua mạch và bệnh chứng.",
+  "bai": [
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "so": 8,
+  "ten": "Linh Lan Bí Điển Luận",
+  "han": "靈蘭秘典論",
+  "y": "Chức phận của mười hai tạng phủ.",
+  "bai": [
+   14
+  ]
+ },
+ {
+  "so": 9,
+  "ten": "Lục Tiết Tạng Tượng Luận",
+  "han": "六節藏象論",
+  "y": "Chu kỳ trời đất và biểu hiện của tạng bên trong ra ngoài.",
+  "bai": [
+   14,
+   15,
+   16
+  ]
+ },
+ {
+  "so": 10,
+  "ten": "Ngũ Tạng Sinh Thành",
+  "han": "五藏生成",
+  "y": "Chỗ hợp của năm tạng, năm vị, năm sắc và phép chẩn.",
+  "bai": [
+   16,
+   17,
+   18
+  ]
+ },
+ {
+  "so": 11,
+  "ten": "Ngũ Tạng Biệt Luận",
+  "han": "五藏別論",
+  "y": "Phân biệt tạng, phủ, phủ kỳ hằng và mạch khí khẩu.",
+  "bai": [
+   18
+  ]
+ },
+ {
+  "so": 12,
+  "ten": "Dị Pháp Phương Nghi Luận",
+  "han": "異法方宜論",
+  "y": "Phép chữa khác nhau tuỳ phương đất.",
+  "bai": [
+   19
+  ]
+ },
+ {
+  "so": 13,
+  "ten": "Di Tinh Biến Khí Luận",
+  "han": "移精變氣論",
+  "y": "Phép chữa xưa và nay; xem sắc, bắt mạch.",
+  "bai": [
+   19
+  ]
+ },
+ {
+  "so": 14,
+  "ten": "Thang Dịch Lao Lễ Luận",
+  "han": "湯液醪醴論",
+  "y": "Thuốc nước, rượu thuốc và sự hợp tác của người bệnh.",
+  "bai": [
+   19,
+   20
+  ]
+ },
+ {
+  "so": 15,
+  "ten": "Ngọc Bản Luận Yếu",
+  "han": "玉版論要",
+  "y": "Yếu quyết xem sắc và mạch.",
+  "bai": [
+   20,
+   21
+  ]
+ },
+ {
+  "so": 16,
+  "ten": "Chẩn Yếu Kinh Chung Luận",
+  "han": "診要經終論",
+  "y": "Phép châm theo mùa và dấu hiệu kinh khí cạn.",
+  "bai": [
+   21,
+   22
+  ]
+ },
+ {
+  "so": 17,
+  "ten": "Mạch Yếu Tinh Vi Luận",
+  "han": "脈要精微論",
+  "y": "Chỗ tinh vi của phép chẩn mạch.",
+  "bai": [
+   22,
+   23,
+   24,
+   25,
+   26,
+   27
+  ]
+ },
+ {
+  "so": 18,
+  "ten": "Bình Nhân Khí Tượng Luận",
+  "han": "平人氣象論",
+  "y": "Mạch của người bình thường và mạch bệnh.",
+  "bai": [
+   27,
+   28
+  ]
+ },
+ {
+  "so": 19,
+  "ten": "Ngọc Cơ Chân Tạng Luận",
+  "han": "玉機真藏論",
+  "y": "Mạch chân tạng, bệnh truyền biến và tiên lượng.",
+  "bai": [
+   28,
+   29
+  ]
+ }
+]

@@ -1,0 +1,2 @@
+yt-dlp[default]
+mlx-whisper  # chỉ chạy trên máy Mac chip Apple

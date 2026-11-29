@@ -1,0 +1,427 @@
+[
+ {
+  "nhom": "Học thuyết nền tảng",
+  "muc": [
+   {
+    "ten": "Âm dương",
+    "mau": [
+     "âm dương"
+    ]
+   },
+   {
+    "ten": "Ngũ hành",
+    "mau": [
+     "ngũ hành"
+    ]
+   },
+   {
+    "ten": "Tương sinh",
+    "mau": [
+     "tương sinh"
+    ]
+   },
+   {
+    "ten": "Tương khắc",
+    "mau": [
+     "tương khắc"
+    ]
+   },
+   {
+    "ten": "Khí huyết",
+    "mau": [
+     "khí huyết"
+    ]
+   },
+   {
+    "ten": "Dương khí",
+    "mau": [
+     "dương khí"
+    ]
+   },
+   {
+    "ten": "Vị khí",
+    "mau": [
+     "vị khí"
+    ]
+   },
+   {
+    "ten": "Tà khí",
+    "mau": [
+     "tà khí"
+    ]
+   },
+   {
+    "ten": "Dưỡng sinh",
+    "mau": [
+     "dưỡng sinh"
+    ]
+   }
+  ]
+ },
+ {
+  "nhom": "Tạng phủ",
+  "muc": [
+   {
+    "ten": "Can",
+    "mau": [
+     "tạng can",
+     "can tạng",
+     "can khí",
+     "can mộc"
+    ]
+   },
+   {
+    "ten": "Tâm",
+    "mau": [
+     "tạng tâm",
+     "tâm tạng",
+     "tâm khí",
+     "tâm hỏa",
+     "tâm hoả"
+    ]
+   },
+   {
+    "ten": "Tỳ",
+    "mau": [
+     "tạng tỳ",
+     "tỳ tạng",
+     "tỳ vị",
+     "tỳ thổ"
+    ]
+   },
+   {
+    "ten": "Phế",
+    "mau": [
+     "tạng phế",
+     "phế khí",
+     "phế kim"
+    ]
+   },
+   {
+    "ten": "Thận",
+    "mau": [
+     "tạng thận",
+     "thận tạng",
+     "thận khí",
+     "thận thủy",
+     "thận thuỷ"
+    ]
+   },
+   {
+    "ten": "Đởm",
+    "mau": [
+     "đởm"
+    ]
+   },
+   {
+    "ten": "Tiểu trường",
+    "mau": [
+     "tiểu trường",
+     "tiểu tràng"
+    ]
+   },
+   {
+    "ten": "Đại trường",
+    "mau": [
+     "đại trường",
+     "đại tràng"
+    ]
+   },
+   {
+    "ten": "Bàng quang",
+    "mau": [
+     "bàng quang"
+    ]
+   },
+   {
+    "ten": "Tam tiêu",
+    "mau": [
+     "tam tiêu"
+    ]
+   }
+  ]
+ },
+ {
+  "nhom": "Kinh lạc và huyệt",
+  "muc": [
+   {
+    "ten": "Kinh lạc",
+    "mau": [
+     "kinh lạc"
+    ]
+   },
+   {
+    "ten": "Huyệt",
+    "mau": [
+     "huyệt"
+    ]
+   },
+   {
+    "ten": "Thái dương",
+    "mau": [
+     "thái dương"
+    ]
+   },
+   {
+    "ten": "Dương minh",
+    "mau": [
+     "dương minh"
+    ]
+   },
+   {
+    "ten": "Thiếu dương",
+    "mau": [
+     "thiếu dương"
+    ]
+   },
+   {
+    "ten": "Thái âm",
+    "mau": [
+     "thái âm"
+    ]
+   },
+   {
+    "ten": "Thiếu âm",
+    "mau": [
+     "thiếu âm"
+    ]
+   },
+   {
+    "ten": "Quyết âm",
+    "mau": [
+     "quyết âm"
+    ]
+   }
+  ]
+ },
+ {
+  "nhom": "Chẩn đoán",
+  "muc": [
+   {
+    "ten": "Bắt mạch",
+    "mau": [
+     "bắt mạch",
+     "chẩn mạch"
+    ]
+   },
+   {
+    "ten": "Sắc mặt",
+    "mau": [
+     "sắc mặt"
+    ]
+   },
+   {
+    "ten": "Mạch phù",
+    "mau": [
+     "mạch phù",
+     "phù mạch"
+    ]
+   },
+   {
+    "ten": "Mạch trầm",
+    "mau": [
+     "mạch trầm",
+     "trầm mạch"
+    ]
+   },
+   {
+    "ten": "Mạch huyền",
+    "mau": [
+     "mạch huyền",
+     "huyền mạch"
+    ]
+   },
+   {
+    "ten": "Hư chứng, thực chứng",
+    "mau": [
+     "hư chứng",
+     "thực chứng",
+     "hư thực"
+    ]
+   }
+  ]
+ },
+ {
+  "nhom": "Phép trị",
+  "muc": [
+   {
+    "ten": "Châm cứu",
+    "mau": [
+     "châm cứu",
+     "châm kim"
+    ]
+   },
+   {
+    "ten": "Ngải cứu",
+    "mau": [
+     "ngải cứu"
+    ]
+   },
+   {
+    "ten": "Bài thuốc",
+    "mau": [
+     "bài thuốc"
+    ]
+   },
+   {
+    "ten": "Bổ mẫu, tả tử",
+    "mau": [
+     "bổ mẫu",
+     "bổ kỳ mẫu",
+     "tả tử",
+     "tả kỳ tử"
+    ]
+   }
+  ]
+ },
+ {
+  "nhom": "Kinh điển và danh y",
+  "muc": [
+   {
+    "ten": "Thương Hàn Luận",
+    "mau": [
+     "thương hàn luận"
+    ]
+   },
+   {
+    "ten": "Kim Quỹ",
+    "mau": [
+     "kim quỹ"
+    ]
+   },
+   {
+    "ten": "Nạn Kinh",
+    "mau": [
+     "nạn kinh"
+    ]
+   },
+   {
+    "ten": "Thần Nông Bản Thảo",
+    "mau": [
+     "thần nông bản thảo"
+    ]
+   },
+   {
+    "ten": "Trương Trọng Cảnh",
+    "mau": [
+     "trương trọng cảnh",
+     "trọng cảnh"
+    ]
+   }
+  ]
+ },
+ {
+  "nhom": "Bệnh chứng",
+  "muc": [
+   {
+    "ten": "Ung thư",
+    "mau": [
+     "ung thư"
+    ]
+   },
+   {
+    "ten": "Tiểu đường",
+    "mau": [
+     "tiểu đường"
+    ]
+   },
+   {
+    "ten": "Đau đầu",
+    "mau": [
+     "đau đầu"
+    ]
+   },
+   {
+    "ten": "Mất ngủ",
+    "mau": [
+     "mất ngủ"
+    ]
+   },
+   {
+    "ten": "Táo bón",
+    "mau": [
+     "táo bón"
+    ]
+   },
+   {
+    "ten": "Tiêu chảy",
+    "mau": [
+     "tiêu chảy"
+    ]
+   },
+   {
+    "ten": "Cảm mạo",
+    "mau": [
+     "cảm mạo",
+     "trúng gió",
+     "trúng phong"
+    ]
+   }
+  ]
+ },
+ {
+  "nhom": "Vị thuốc",
+  "muc": [
+   {
+    "ten": "Phụ tử",
+    "mau": [
+     "phụ tử"
+    ]
+   },
+   {
+    "ten": "Quế chi",
+    "mau": [
+     "quế chi"
+    ]
+   },
+   {
+    "ten": "Ma hoàng",
+    "mau": [
+     "ma hoàng"
+    ]
+   },
+   {
+    "ten": "Cam thảo",
+    "mau": [
+     "cam thảo"
+    ]
+   },
+   {
+    "ten": "Đại hoàng",
+    "mau": [
+     "đại hoàng"
+    ]
+   },
+   {
+    "ten": "Bạch truật",
+    "mau": [
+     "bạch truật"
+    ]
+   },
+   {
+    "ten": "Nhân sâm",
+    "mau": [
+     "nhân sâm"
+    ]
+   },
+   {
+    "ten": "Sài hồ",
+    "mau": [
+     "sài hồ"
+    ]
+   },
+   {
+    "ten": "Thạch cao",
+    "mau": [
+     "thạch cao"
+    ]
+   },
+   {
+    "ten": "Can khương",
+    "mau": [
+     "can khương"
+    ]
+   }
+  ]
+ }
+]
