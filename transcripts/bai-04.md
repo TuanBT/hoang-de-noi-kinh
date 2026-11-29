@@ -111,11 +111,23 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`13:52`](https://www.youtube.com/watch?v=p91sMdfPAoM&t=832s) Và vì một khi tân dịch bị tổn thất, vị và đại tràng sẽ bộc lộ trạng thái thiêu đốt thuần nhiệt do cạn kiệt nước. Đó là tổn thương nhân ư nhiệt.
 
-[`14:04`](https://www.youtube.com/watch?v=p91sMdfPAoM&t=844s) Do nguyên nhân phát nhiệt gây ra. Khi hiểu được căn nguyên do nhiệt, ta thấy bên trong lòng ruột đã bị khô kết do thiếu nước. Chỉ cần hạ giải làm sạch các chất táo thực này thì tân dịch tự động khôi phục trở lại. được nguyên lý cơ bản này, danh y Như vậy là bình phục.
+[`14:04`](https://www.youtube.com/watch?v=p91sMdfPAoM&t=844s) Do nguyên nhân phát nhiệt gây ra. Khi hiểu được căn nguyên do nhiệt, ta thấy bên trong lòng ruột đã bị khô kết do thiếu nước. Chỉ cần hạ giải làm sạch các chất táo thực này thì tân dịch.
 
-[`15:56`](https://www.youtube.com/watch?v=p91sMdfPAoM&t=956s) Tiếp đến, nếu bị ảnh hưởng bởi thấp khí kéo dài, đại cân nhuyễn đoạn, tiểu cân trì trường gây ra triệu chứng này. Trong sách đã giải thích chi tiết, quý vị có thể tham khảo thêm.
+[`14:19`](https://www.youtube.com/watch?v=p91sMdfPAoM&t=859s) Sẽ tự động khôi phục trở lại, nắm được nguyên lý cơ bản này, danh y trương trọng cảnh đã từ đây. Ngộ ra cơ chế phát bệnh và phương pháp điều trị chứng dương minh.
 
-[`16:09`](https://www.youtube.com/watch?v=p91sMdfPAoM&t=969s) Cân co ngắn lại thì gây chứng co quắp, cân giãn dài quá mức thì gây chứng teo cơ, cơ bắp teo nhót. Bởi vì các đại cân bám dọc theo đường xương lớn.
+[`14:33`](https://www.youtube.com/watch?v=p91sMdfPAoM&t=873s) Tiếp theo là nguyên nhân thứ 3. Quý vị có thể ghi chú vào sách, đoạn này cực kỳ quan trọng. Ngay bên cạnh chữ nhân ư nhiệt, hãy ghi đó là nguyên nhân gây bệnh. Ở trạng thái bình thường, dương khí làm nhiệm vụ vệ ngoại. Yếu tố đầu tiên làm tổn hại dương khí là nhân ư hàng.
+
+[`14:48`](https://www.youtube.com/watch?v=p91sMdfPAoM&t=888s) Yếu tố thứ 2 gây thương tổn dương khí là nhân ư thử, tức nắng nóng mùa hè. Yếu tố thứ 3, làm tổn thương dương khí chính là nhân ư thấp, tức do thấp khí gây ra.
+
+[`14:59`](https://www.youtube.com/watch?v=p91sMdfPAoM&t=899s) Nếu quý vị bị thấp khí xâm nhập, do ngồi lâu ở nơi ẩm thấp, khi thấp khí quá thịnh làm tổn thương dương khí mà đầu là chư dương chi hội, nơi hội tụ các kinh dương. Cho nên đầu sẽ có cảm giác nặng trịch như đội mũ hay như bị dây thừng buộc chặt lại, bệnh nhân tới than phiền.
+
+[`15:16`](https://www.youtube.com/watch?v=p91sMdfPAoM&t=916s) Bác sĩ ơi sao đầu tôi cứ như bị siết chặt thế này, giống như bị đeo vòng kim cô vậy. Cảm giác đầu bị thắt chặt như vậy chính là hiện tượng dương khí bị thấp tà làm tổn thương.
+
+[`15:31`](https://www.youtube.com/watch?v=p91sMdfPAoM&t=931s) Thấp khí quá thích ảnh hưởng tới vùng đầu mặt, dương khí bị thấp trệ sẽ xuất hiện triệu chứng này. Sau này chúng ta có nhiều phương thuốc chẩn trị, nhưng quý vị phải biết căn nguyên bệnh lý xuất phát từ đâu. Hoàng Đế Nội Kinh đã giải thích rõ khi biết bệnh do thấp tả gây ra.
+
+[`15:49`](https://www.youtube.com/watch?v=p91sMdfPAoM&t=949s) Ta chỉ cần trừ bỏ thấp khí thì dương khí sẽ tự hồi phục. Như vậy là bình phục. Tiếp đến, nếu bị ảnh hưởng bởi thấp khí kéo dài, đại cân nhuyễn đoạn, tiểu cân trì trường gây ra triệu chứng này.
+
+[`16:04`](https://www.youtube.com/watch?v=p91sMdfPAoM&t=964s) Trong sách đã giải thích chi tiết, quý vị có thể tham khảo thêm. Cân co ngắn lại thì gây chứng co quắp, cân giãn dài quá mức thì gây chứng teo cơ, cơ bắp teo nhót. Bởi vì các đại cân bám dọc theo đường xương lớn.
 
 [`16:22`](https://www.youtube.com/watch?v=p91sMdfPAoM&t=982s) Còn các tôn lạc phân nhánh vào cơ bắp, khi tôn lạc tổn thương, cơ bắp sẽ teo lại đại cân thì co rút ngắn lại, đó chính là tác hại của thấp thương. Yếu tố thứ tư làm tổn thương dương khí chính là nhân hư khí, tức tổn thương do khí.
 

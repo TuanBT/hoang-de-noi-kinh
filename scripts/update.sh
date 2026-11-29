@@ -24,5 +24,8 @@ for v in json.load(open("data/videos.json")):
   .venv/bin/python scripts/whisper_transcribe.py "$id"
 done
 
-# 3. Dựng lại bản chữ và web.
+# 3. Chép bù những đoạn phụ đề YouTube bỏ sót.
+.venv/bin/python scripts/fill_gaps.py
+
+# 4. Dựng lại bản chữ và web.
 python3 scripts/build.py

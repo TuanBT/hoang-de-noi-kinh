@@ -255,4 +255,4 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`30:28`](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=1828s) Tính từ điểm giữa cao cốt đo ngược lên trên. Sau khi xác định được 9 phân, ta lấy đối xứng. Chiều dài nó xuống phía dưới thêm một chút chính là một thốn. Cân nhẩm tính như vậy vì thốn mỗi người mỗi khác. Người cao thấp, trẻ em đều khác nhau nhưng quy tắc định vị cơ bản là như vậy.
 
-[`31:04`](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=1864s) Bình hòa.
+[`30:50`](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=1850s) Tất nhiên không cần dùng thước đo tỉ mỉ từng người. Mạch trường tắc khí trị. Mạch có chiều dài chuẩn biểu thị, khí ngũ tạng điều hòa, bình hòa.

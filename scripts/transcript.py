@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SENTENCE_END = re.compile(r"[.?!…][\"”')\]]*$")
 NOISE = re.compile(r"\[[^\]]*\]|>>")
 # Câu Whisper hay tự bịa ra khi gặp đoạn nhạc hoặc im lặng.
-HALLUCINATION = re.compile(r"(?i)subscribe cho kênh|video hấp dẫn")
+HALLUCINATION = re.compile(r"(?i)subscribe cho kênh|đăng ký kênh|video hấp dẫn|^Bài giảng Đông y")
 
 MIN_WORDS = 55   # đủ dài thì ngắt ở cuối câu
 MAX_WORDS = 130  # quá dài thì ngắt dù chưa hết câu
@@ -28,6 +28,16 @@ def load_corrections():
 
 
 def _youtube_tokens(video_id):
+    """Phụ đề YouTube, cộng các đoạn bị sót đã chép bù trong gaps.json."""
+    extra_path = ROOT / "data" / "whisper" / "gaps.json"
+    extra = json.loads(extra_path.read_text()).get(video_id, []) if extra_path.exists() else []
+    fix_path = ROOT / "data" / "caption_fixes.json"
+    drop = json.loads(fix_path.read_text()).get(video_id, {}).get("bo", []) if fix_path.exists() else []
+    kept = [t for t in caption_tokens(video_id) if not any(a <= t[0] <= b for a, b in drop)]
+    yield from sorted([*kept, *map(tuple, extra)], key=lambda token: token[0])
+
+
+def caption_tokens(video_id):
     """Trả về danh sách (giây, chữ) theo từng từ."""
     data = json.loads((ROOT / "data" / "subs" / f"{video_id}.vi-orig.json3").read_text())
     for event in data["events"]:

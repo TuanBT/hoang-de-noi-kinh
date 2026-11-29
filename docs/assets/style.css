@@ -110,3 +110,60 @@ mark { background: var(--mark); color: var(--mark-ink); border-radius: 2px; }
   .top { position: static; }
   .player { top: 0; }
 }
+
+/* ---------- phần tổng hợp ---------- */
+.cite { display: inline-block; margin-left: .2rem; padding: 0 .4rem; border: 1px solid var(--line); border-radius: 5px;
+  font-family: ui-monospace, Menlo, monospace; font-size: .7rem; line-height: 1.6; white-space: nowrap;
+  text-decoration: none; color: var(--accent); background: var(--panel); vertical-align: .08em; }
+.cite:hover { border-color: var(--accent); }
+.feature { display: flex; flex-direction: column; margin: 1.2rem 0 1.8rem; padding: 1rem 1.2rem; border-radius: 10px;
+  border: 1px solid var(--accent); background: var(--accent-soft); text-decoration: none; }
+.feature span { color: var(--ink); font-size: .93rem; }
+.more-link { font-size: .85rem; margin-left: auto; }
+.chapters li > div { flex: 1; }
+.note-box { max-width: 52rem; margin: 0 0 1.5rem; padding: .6rem .9rem; border-left: 3px solid var(--accent);
+  background: var(--panel); color: var(--soft); font-size: .86rem; }
+.doc { max-width: 52rem; }
+.doc.wide { max-width: none; }
+.doc.wide > p, .doc.wide > ul { max-width: 52rem; }
+.doc li, .summary li { margin-bottom: .45rem; }
+.doc h2 { border-bottom: 1px solid var(--line); padding-bottom: .3rem; scroll-margin-top: 4.5rem; }
+.table { overflow-x: auto; margin: .8rem 0 1.2rem; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+table { width: 100%; border-collapse: collapse; font-size: .9rem; line-height: 1.55; }
+th, td { padding: .5rem .75rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); min-width: 5.5rem; }
+th { font-weight: 600; background: var(--accent-soft); }
+tbody tr:last-child td { border-bottom: 0; }
+td:first-child { font-weight: 600; }
+.map { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.4rem; }
+.map li { position: relative; display: flex; flex-direction: column; }
+.map li:not(:last-child)::after { content: "→"; position: absolute; right: -1.15rem; top: .1rem; color: var(--soft); }
+.map h3 { display: flex; align-items: center; gap: .5rem; font-size: .98rem; }
+.map h3 span { display: grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 50%;
+  background: var(--accent); color: var(--panel); font-size: .85rem; flex: none; }
+.map li > div { display: flex; flex-direction: column; gap: .6rem; flex: 1; }
+.map a, .shortcuts a { display: flex; flex-direction: column; padding: .7rem .8rem; border-radius: 10px; flex: 1;
+  border: 1px solid var(--line); background: var(--panel); text-decoration: none; }
+.map a:hover, .shortcuts a:hover { border-color: var(--accent); }
+.map a span, .shortcuts a span { color: var(--soft); font-size: .8rem; line-height: 1.55; margin-top: .25rem; }
+.shortcuts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1.5rem 0 1rem; }
+.shortcuts .danger { border-color: var(--accent); background: var(--accent-soft); }
+.lesson-list { padding-left: 0; list-style: none; columns: 2 24rem; column-gap: 2rem; font-size: .93rem; }
+.lesson-list li { break-inside: avoid; }
+.lesson-list a { font-weight: 600; margin-right: .3rem; }
+.summary h2 { font-size: 1.2rem; }
+.summary { margin-bottom: 1.5rem; }
+.summary, .transcript { scroll-margin-top: 4.5rem; }
+.warn { margin: 1.2rem 0; padding: .7rem 1rem; border: 1px solid var(--accent); border-radius: 10px; background: var(--accent-soft); }
+.warn summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.warn ul, .warnings ul { padding-left: 1.1rem; }
+.warn p, .warnings li p { margin: .2rem 0; }
+.warn li, .warnings li { margin-bottom: .9rem; font-size: .93rem; }
+.said { color: var(--soft); }
+.note { font-weight: 700; color: var(--accent); }
+.divider { margin: 2.5rem 0 0; padding-top: 1rem; border-top: 2px solid var(--line); font-family: var(--font-head);
+  font-size: 1.5rem; font-weight: 700; }
+@media (max-width: 1000px) {
+  .map { grid-template-columns: 1fr; gap: 1.6rem; }
+  .map li:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -1.5rem; }
+  .shortcuts { grid-template-columns: 1fr; }
+}

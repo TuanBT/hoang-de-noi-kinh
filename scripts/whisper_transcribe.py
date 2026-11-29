@@ -35,20 +35,25 @@ def _options_with_prompt(*args, **kwargs):
 
 engine.DecodingOptions = _options_with_prompt
 
-for video_id in sys.argv[1:]:
-    audio = glob.glob(str(ROOT / "data" / "audio" / f"{video_id}.*"))[0]
-    result = mlx_whisper.transcribe(
-        audio,
-        path_or_hf_repo=MODEL,
-        language="vi",
-        condition_on_previous_text=False,
-    )
-    segments = [
-        {"start": round(s["start"], 2), "end": round(s["end"], 2), "text": s["text"].strip()}
-        for s in result["segments"]
-        if s["text"].strip()
-    ]
-    out = ROOT / "data" / "whisper" / f"{video_id}.json"
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps({"model": MODEL, "segments": segments}, ensure_ascii=False, indent=1))
-    print(video_id, len(segments), "đoạn, tới giây", segments[-1]["end"], flush=True)
+def main():
+    for video_id in sys.argv[1:]:
+        audio = glob.glob(str(ROOT / "data" / "audio" / f"{video_id}.*"))[0]
+        result = mlx_whisper.transcribe(
+            audio,
+            path_or_hf_repo=MODEL,
+            language="vi",
+            condition_on_previous_text=False,
+        )
+        segments = [
+            {"start": round(s["start"], 2), "end": round(s["end"], 2), "text": s["text"].strip()}
+            for s in result["segments"]
+            if s["text"].strip()
+        ]
+        out = ROOT / "data" / "whisper" / f"{video_id}.json"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps({"model": MODEL, "segments": segments}, ensure_ascii=False, indent=1))
+        print(video_id, len(segments), "đoạn, tới giây", segments[-1]["end"], flush=True)
+
+
+if __name__ == "__main__":
+    main()

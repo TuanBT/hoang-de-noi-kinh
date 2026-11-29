@@ -13,7 +13,8 @@ chuyển thành chữ và sắp thành trang web tra cứu.
 
 | Thư mục | Nội dung |
 | --- | --- |
-| `docs/` | Trang web tĩnh: mục lục theo thiên và theo bài, trang từng bài kèm video, tìm kiếm có hoặc không dấu, bảng thuật ngữ |
+| `docs/` | Trang web tĩnh: mục lục, trang tổng hợp, trang từng bài kèm video, tìm kiếm có hoặc không dấu, bảng thuật ngữ |
+| `TONG-HOP.md` | Toàn bộ phần tổng hợp trong một file |
 | `transcripts/` | Bản chữ từng bài (Markdown, mỗi đoạn có liên kết tới đúng mốc video) |
 | `docs/text/` | Bản chữ thuần `.txt`, gồm cả file gộp `toan-bo.txt` |
 | `data/` | Dữ liệu gốc (phụ đề, kết quả Whisper) và phần biên soạn (mục lục, thiên, thuật ngữ, sửa lỗi) |
@@ -33,10 +34,24 @@ rồi vào <http://localhost:8000>.
 
 - 26 bài dùng phụ đề tự động tiếng Việt của YouTube.
 - Bài 3, 8 và 15 chép bằng Whisper `large-v3-turbo`, vì YouTube nhận nhầm là tiếng Anh nên không có phụ đề tiếng Việt gốc.
+- Đoạn phụ đề YouTube bỏ sót được chép bù bằng Whisper (`data/whisper/gaps.json`).
 - Một số lỗi nghe nhầm lặp lại được sửa tự động theo `data/corrections.json`.
 
-Tóm tắt, tiêu đề mục (`data/outline.json`) và việc xếp bài theo thiên (`data/thien.json`)
-do AI biên soạn từ bản chữ, chưa được người có chuyên môn rà soát.
+Mục lục (`data/outline.json`), việc xếp bài theo thiên (`data/thien.json`) và phần tổng hợp
+(`data/tonghop/`) do AI biên soạn từ bản chữ, chưa được người có chuyên môn rà soát.
+
+## Phần tổng hợp
+
+[Đọc trên web](https://tuanbt.github.io/hoang-de-noi-kinh/tong-hop.html) hoặc trong [TONG-HOP.md](TONG-HOP.md).
+
+| File trong `data/tonghop/` | Nội dung |
+| --- | --- |
+| `bai/NN.md` | Ý chính, chuyện lâm sàng, điều cần thận trọng của từng bài |
+| `chu-de/*.md` | 9 chuyên đề kèm bảng tra |
+| `thien.md` | Tóm tắt 19 thiên |
+| `tong-ket.md` | Tổng kết khoá giảng |
+
+Mỗi ý dẫn nguồn bằng `{giây}` (trong `bai/`) hoặc `{bài:giây}`. Mốc không hợp lệ làm việc dựng web dừng lại.
 
 ## Sửa và cập nhật
 
@@ -53,7 +68,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 sh scripts/update.sh
 ```
 
-Sau đó thêm mục lục cho bài mới vào `data/outline.json` và `data/thien.json`.
+Sau đó thêm mục lục cho bài mới vào `data/outline.json`, `data/thien.json` và ghi chú vào `data/tonghop/bai/`.
 
 ## Bản quyền
 

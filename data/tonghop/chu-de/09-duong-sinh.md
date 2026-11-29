@@ -1,0 +1,55 @@
+# Dưỡng sinh
+> Thuận trời, giữ tinh thần, tiết độ: phần thầy khuyên dùng hằng ngày.
+
+## Nền tảng
+- Người biết đạo phỏng theo âm dương, điều hoà theo thuật số. {1:301}
+- Dưỡng cả hình lẫn thần. {1:503}
+- Ít ham muốn, lòng không sợ, lao động mà không kiệt. {1:1556}
+- Ba bậc: chân nhân, thánh nhân, hiền nhân. {2:1775}{3:0}
+
+## Bốn mùa
+| Mùa | Ngủ dậy | Nên | Tránh | Làm trái thì |
+|---|---|---|---|---|
+| Xuân | Ngủ muộn, dậy sớm | Đi dạo thong thả, rộng lượng | Giận, trừng phạt | Hại can |
+| Hạ | Ngủ muộn, dậy sớm | Để mồ hôi ra, giữ lòng vui | Vào phòng lạnh khi đang vã mồ hôi | Hại tâm |
+| Thu | Ngủ sớm, dậy sớm | Thu liễm tinh thần | Tâm trạng thất thường | Hại phế |
+| Đông | Ngủ sớm, dậy muộn | Giữ ấm, cất giữ | Vận động vã mồ hôi | Hại thận |
+
+{3:281}{3:464}{3:607}{3:726}{3:974}
+
+- Xuân hạ dưỡng dương, thu đông dưỡng âm. {3:1462}
+
+## Chu kỳ đời người
+| Mốc nữ | Biến đổi | Mốc nam | Biến đổi |
+|---|---|---|---|
+| 7 | Thay răng, tóc dài | 8 | Thay răng |
+| 14 | Có kinh | 16 | Thiên quý đến |
+| 21 | Mọc răng khôn, hết cao | 24 | Hết cao, gân xương rắn |
+| 28 | Thịnh nhất | 32 | Gân cơ thịnh nhất |
+| 35 | Dương minh suy, mặt sạm, rụng tóc | 40 | Thận khí suy |
+| 42 | Ba kinh dương suy, tóc bạc | 48 | Dương khí trên cạn, tóc bạc |
+| 49 | Hết sinh đẻ | 56 | Can khí suy, gân cứng |
+| | | 64 | Răng tóc rụng |
+
+{2:0}{2:709}{2:890}{2:921}{2:996}{2:1163}{2:1317}
+
+## Ăn uống
+- Không quá no, không ăn vội; năm vị điều hoà. {2:1736}{6:103}{15:1230}
+- Rượu chè quá độ hao chân nguyên. {1:543}
+- Thầy khuyên không ăn đêm. {25:1163}
+
+## Ngủ và giữ ấm
+- Ngủ sâu để huyết về can. {17:108}
+- Đắp thân mình, để hở bàn chân; tránh gió lùa, quạt thổi thẳng. {17:461}{17:608}{28:498}
+- Ra mồ hôi thì lau khô, thay áo. {4:1345}{6:694}
+
+## Vận động và tinh thần
+- Đi bộ là phép thầy khuyên nhất; không chạy quá sức. {1:1649}{23:1627}{27:1116}
+- Vận động buổi sáng, tối không tập nặng. {4:1491}
+- Giữ lòng vui, biết đủ, không để tình chí quá đà. {3:93}{3:1166}
+- Tĩnh toạ, khí công giúp tạng phủ vững. {23:1627}
+
+## Mẹo thầy nêu
+- Lát chanh cả vỏ ngâm nước. {7:473}
+- Xối nước mát vào chân 1 đến 2 phút cho chân tự ấm (không dành cho người bệnh tim tự ý làm; xem trang Cần thận trọng). {3:866}
+- Sáng dậy uống nước đun sôi để nguội. {22:1454}
