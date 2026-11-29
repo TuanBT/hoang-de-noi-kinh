@@ -3,6 +3,8 @@
 29 bài giảng (khoảng 14 giờ) từ kênh [Cổ Y Ký](https://www.youtube.com/@Coyky/videos),
 chuyển thành chữ và sắp thành trang web tra cứu.
 
+**Xem web:** <https://tuanbt.github.io/hoang-de-noi-kinh/>
+
 > Chữ được chép tự động và chưa hiệu đính, có thể sai tên huyệt, vị thuốc, liều lượng
 > hoặc thuật ngữ. Nội dung chỉ để học tập, tham khảo, không thay thế việc thăm khám,
 > chẩn đoán, kê đơn hay điều trị của người có chuyên môn.
