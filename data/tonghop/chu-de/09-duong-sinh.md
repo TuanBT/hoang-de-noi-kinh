@@ -8,40 +8,36 @@
 - Ba bậc: chân nhân, thánh nhân, hiền nhân. {2:1775}{3:0}
 
 ## Bốn mùa
-| Mùa | Ngủ dậy | Nên | Tránh | Làm trái thì |
-|---|---|---|---|---|
-| Xuân | Ngủ muộn, dậy sớm | Đi dạo thong thả, rộng lượng | Giận, trừng phạt | Hại can |
-| Hạ | Ngủ muộn, dậy sớm | Để mồ hôi ra, giữ lòng vui | Vào phòng lạnh khi đang vã mồ hôi | Hại tâm |
-| Thu | Ngủ sớm, dậy sớm | Thu liễm tinh thần | Tâm trạng thất thường | Hại phế |
-| Đông | Ngủ sớm, dậy muộn | Giữ ấm, cất giữ | Vận động vã mồ hôi | Hại thận |
-
-{3:281}{3:464}{3:607}{3:726}{3:974}
+| Mùa | Ngủ dậy | Nên | Tránh | Làm trái thì | Dẫn |
+|---|---|---|---|---|---|
+| Xuân | Ngủ muộn, dậy sớm | Đi dạo thong thả, rộng lượng | Giận, trừng phạt | Hại can | {3:281}{3:386} |
+| Hạ | Ngủ muộn, dậy sớm | Để mồ hôi ra, giữ lòng vui | Vào phòng lạnh khi đang vã mồ hôi | Hại tâm | {3:464}{3:537} |
+| Thu | Ngủ sớm, dậy sớm | Thu liễm tinh thần | Tâm trạng thất thường | Hại phế | {3:607}{3:699} |
+| Đông | Ngủ sớm, dậy muộn | Giữ ấm, cất giữ | Vận động vã mồ hôi | Hại thận | {3:763}{3:974} |
 
 - Xuân hạ dưỡng dương, thu đông dưỡng âm. {3:1462}
 
 ## Chu kỳ đời người
-| Tuổi nữ | Biến đổi |
-|---|---|
-| 7 | Thay răng, tóc dài |
-| 14 | Có kinh |
-| 21 | Mọc răng khôn, hết cao |
-| 28 | Thịnh nhất |
-| 35 | Dương minh suy, mặt sạm, rụng tóc |
-| 42 | Ba kinh dương suy, tóc bạc |
-| 49 | Hết sinh đẻ |
+| Tuổi nữ | Biến đổi | Dẫn |
+|---|---|---|
+| 7 | Thay răng, tóc dài | {2:0} |
+| 14 | Có kinh | {2:19} |
+| 21 | Mọc răng khôn, hết cao | {2:709} |
+| 28 | Thịnh nhất | {2:890} |
+| 35 | Dương minh suy, mặt sạm, rụng tóc | {2:921} |
+| 42 | Ba kinh dương suy, tóc bạc | {2:979} |
+| 49 | Hết sinh đẻ | {2:1016}{2:1030} |
 
-| Tuổi nam | Biến đổi |
-|---|---|
-| 8 | Thay răng |
-| 16 | Thiên quý đến |
-| 24 | Hết cao, gân xương rắn |
-| 32 | Gân cơ thịnh nhất |
-| 40 | Thận khí suy |
-| 48 | Dương khí trên cạn, tóc bạc |
-| 56 | Can khí suy, gân cứng |
-| 64 | Răng tóc rụng |
-
-{2:0}{2:709}{2:890}{2:921}{2:996}{2:1163}{2:1317}
+| Tuổi nam | Biến đổi | Dẫn |
+|---|---|---|
+| 8 | Thay răng | {2:1167} |
+| 16 | Thiên quý đến | {2:1183} |
+| 24 | Hết cao, gân xương rắn | {2:1229} |
+| 32 | Gân cơ thịnh nhất | {2:1300} |
+| 40 | Thận khí suy | {2:1300}{2:1317} |
+| 48 | Dương khí trên cạn, tóc bạc | {2:1351} |
+| 56 | Can khí suy, gân cứng | {2:1351} |
+| 64 | Răng tóc rụng | {2:1407} |
 
 ## Ăn uống
 - Không quá no, không ăn vội; năm vị điều hoà. {2:1736}{6:103}{15:1230}

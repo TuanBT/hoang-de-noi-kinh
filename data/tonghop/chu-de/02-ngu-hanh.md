@@ -7,45 +7,43 @@
 - Khi một hành thái quá, nó "thừa" hành mình khắc và "khinh" ngược hành khắc mình. {15:52}
 
 ## Bảng tương ứng
-| Mục | Can (Mộc) | Tâm (Hoả) | Tỳ (Thổ) | Phế (Kim) | Thận (Thuỷ) |
-|---|---|---|---|---|---|
-| Phương | Đông | Nam | Trung ương | Tây | Bắc |
-| Mùa | Xuân | Hạ | Trưởng hạ | Thu | Đông |
-| Sắc | Xanh | Đỏ | Vàng | Trắng | Đen |
-| Vị | Chua | Đắng | Ngọt | Cay | Mặn |
-| Khiếu | Mắt | Lưỡi (Nội Kinh còn nói tai) | Miệng | Mũi | Tai; hai đường tiểu, đại tiện |
-| Chủ, vẻ tươi | Gân, móng | Mạch, mặt | Cơ thịt, môi | Da, lông | Xương, tóc |
-| Tàng | Hồn | Thần | Doanh huyết | Phách | Tinh, chí |
-| Tình chí | Giận | Vui | Nhớ nghĩ | Lo buồn | Sợ |
-| Vật nuôi | Gà | Dê | Bò | Ngựa | Heo đen |
-| Ngũ cốc | Lúa mạch | Kê đỏ | Kê vàng | Lúa gạo | Đậu |
-| Quả | Mận | Hạnh | Táo đỏ | Đào | Hạt dẻ |
-| Số | 8 | 7 | 5 | 9 | 1 và 6 (theo Hà đồ) |
-| Âm, mùi | mùi hôi cỏ cây | chuỷ, mùi khét | cung, mùi thơm | thương, mùi tanh | không nêu |
-
-Nguồn của bảng: {6:1520}{7:331}{7:853}{7:994}{7:1229}{7:1387}{7:1590}{15:616}{1:1379}
+| Mục | Can (Mộc) | Tâm (Hoả) | Tỳ (Thổ) | Phế (Kim) | Thận (Thuỷ) | Dẫn |
+|---|---|---|---|---|---|---|
+| Phương | Đông | Nam | Trung ương | Tây | Bắc | {6:1577} |
+| Mùa | Xuân | Hạ | Trưởng hạ | Thu | Đông | {6:390}{11:1078} |
+| Sắc | Xanh | Đỏ | Vàng | Trắng | Đen | {6:1611} |
+| Vị | Chua | Đắng | Ngọt | Cay | Mặn | {16:452} |
+| Khiếu | Mắt | Lưỡi (Nội Kinh còn nói tai) | Miệng | Mũi | Tai; hai đường tiểu, đại tiện | {7:853}{7:994} |
+| Chủ, vẻ tươi | Gân, móng | Mạch, mặt | Cơ thịt, môi | Da, lông | Xương, tóc | {16:152}{15:1160} |
+| Tàng | Hồn | Thần | Doanh huyết | Phách | Tinh, chí | {15:819}{15:1146} |
+| Tình chí | Giận | Vui | Nhớ nghĩ | Lo buồn | Sợ | {1:1379}{1:1495} |
+| Vật nuôi | Gà | Dê | Bò | Ngựa | Heo đen | {7:903}{7:1153} |
+| Ngũ cốc | Lúa mạch | Kê đỏ | Kê vàng | Lúa gạo | Đậu | {7:903}{7:1153} |
+| Quả | Mận | Hạnh | Táo đỏ | Đào | Hạt dẻ | {7:1602} |
+| Số | 8 | 7 | 5 | 9 | 1 và 6 (theo Hà đồ) | {7:610}{7:708} |
+| Âm, mùi | mùi hôi cỏ cây | chuỷ, mùi khét | cung, mùi thơm | thương, mùi tanh | không nêu | {7:945}{7:1353} |
 
 ## Vẻ tươi và tạng chế ngự
-| Tạng | Hợp với | Tươi ở | Tạng chế nó | Vị ưa |
-|---|---|---|---|---|
-| Tâm | Mạch | Sắc mặt | Thận | Đắng |
-| Phế | Da | Lông | Tâm | Cay |
-| Can | Gân | Móng | Phế | Chua |
-| Tỳ | Thịt | Môi | Can | Ngọt |
-| Thận | Xương | Tóc | Tỳ | Mặn |
+| Tạng | Hợp với | Tươi ở | Tạng chế nó | Vị ưa | Dẫn |
+|---|---|---|---|---|---|
+| Tâm | Mạch | Sắc mặt | Thận | Đắng | {16:175}{16:452} |
+| Phế | Da | Lông | Tâm | Cay | {16:175}{16:452} |
+| Can | Gân | Móng | Phế | Chua | {16:175}{16:452} |
+| Tỳ | Thịt | Môi | Can | Ngọt | {16:187}{16:471} |
+| Thận | Xương | Tóc | Tỳ | Mặn | {16:187}{16:471} |
 
-Theo thiên Ngũ Tạng Sinh Thành. {16:152}{16:454}
+Theo thiên Ngũ Tạng Sinh Thành.
 
 ## Năm loại tà (lấy tâm làm ví dụ)
-| Tên | Bệnh đến từ | Quan hệ | Mức |
-|---|---|---|---|
-| Chính tà | Chính tâm | Bản tạng | |
-| Hư tà | Can | Mẹ truyền sang con | |
-| Thực tà | Tỳ | Con truyền ngược lên mẹ | |
-| Vi tà | Phế | Hành bị tâm khắc | Nhẹ |
-| Tặc tà | Thận | Hành khắc tâm | Nặng nhất |
+| Tên | Bệnh đến từ | Quan hệ | Mức | Dẫn |
+|---|---|---|---|---|
+| Chính tà | Chính tâm | Bản tạng | | {1:697} |
+| Hư tà | Can | Mẹ truyền sang con | | {1:713} |
+| Thực tà | Tỳ | Con truyền ngược lên mẹ | | {1:732} |
+| Vi tà | Phế | Hành bị tâm khắc | Nhẹ | {1:809} |
+| Tặc tà | Thận | Hành khắc tâm | Nặng nhất | {1:846} |
 
-Theo Nạn Kinh. {1:640}{1:822}{15:290}
+Theo Nạn Kinh.
 
 ## Quy tắc chữa theo ngũ hành
 - Thực thì tả con, hư thì bổ mẹ. {1:874}{29:0}

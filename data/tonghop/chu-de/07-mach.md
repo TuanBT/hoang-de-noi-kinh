@@ -3,13 +3,11 @@
 
 ## Vị trí trên cổ tay
 - Xương nhô là bộ quan; phía trên là thốn (9 phân), phía dưới là xích (1 thốn), đo theo người bệnh. {3:1685}{18:250}{22:1704}
-| Bộ | Ứng vùng | Âm dương | Hơi thở |
-|---|---|---|---|
-| Thốn | Ngực: tâm, phế | Dương | Thở ra |
-| Quan | Hoành cách, tỳ vị | Giao nhau | Quãng nghỉ |
-| Xích | Bụng dưới: can, thận | Âm | Hít vào |
-
-{4:168}{11:1108}{26:404}
+| Bộ | Ứng vùng | Âm dương | Hơi thở | Dẫn |
+|---|---|---|---|---|
+| Thốn | Ngực: tâm, phế | Dương | Thở ra | {4:168}{11:1138} |
+| Quan | Hoành cách, tỳ vị | Giao nhau | Quãng nghỉ | {4:197}{11:1122} |
+| Xích | Bụng dưới: can, thận | Âm | Hít vào | {4:168}{11:1157} |
 
 - Phía sát xương xem tạng, phía sát gân xem phủ. {25:0}
 - Bệnh ngoài ấn nhẹ, bệnh trong ấn nặng. {25:102}
@@ -24,51 +22,43 @@
 - Lấy vị mạch ở quan tay phải làm chuẩn để so các bộ. {11:1412}{11:1504}
 
 ## Mạch bốn mùa
-| Mùa | Tạng | Bình thường | Dạng |
-|---|---|---|---|
-| Xuân | Can | Hơi huyền | Căng như dây đàn |
-| Hạ | Tâm | Hơi câu (hồng) | Đến mạnh, đi yếu |
-| Trưởng hạ | Tỳ | Hơi mềm (hoãn) | Hoà dịu |
-| Thu | Phế | Hơi mao (phù) | Nhẹ như sống lông chim |
-| Đông | Thận | Hơi thạch (trầm) | Chìm sát xương, có lực |
-
-{11:1720}{27:413}{27:741}{29:48}
+| Mùa | Tạng | Bình thường | Dạng | Dẫn |
+|---|---|---|---|---|
+| Xuân | Can | Hơi huyền | Căng như dây đàn | {11:1727}{27:441} |
+| Hạ | Tâm | Hơi câu (hồng) | Đến mạnh, đi yếu | {27:573}{29:66} |
+| Trưởng hạ | Tỳ | Hơi mềm (hoãn) | Hoà dịu | {11:1747}{27:682} |
+| Thu | Phế | Hơi mao (phù) | Nhẹ như sống lông chim | {11:1727}{27:760} |
+| Đông | Thận | Hơi thạch (trầm) | Chìm sát xương, có lực | {27:821}{29:625} |
 
 - Mùa này mà lẫn mạch mùa khác thì dự báo bệnh phát vào mùa đó. {27:456}{24:381}{23:1712}
 
 ## Bình thường, bệnh, nguy của năm tạng
-| Tạng | Bình | Bệnh | Nguy |
-|---|---|---|---|
-| Tâm | Liền như chuỗi hạt ngọc | Dồn, cong | Móc cứng |
-| Phế | Nhẹ như lông chim | Như lông gà bị gió thổi | Nổi bồng bềnh, loạn nhịp |
-| Can | Mềm như cành liễu | Thực, trơn, cứng | Căng như dây cung |
-| Tỳ | Đều như chim mổ hạt | Nhọn, gắt | Nhỏ giọt như nhà dột |
-| Thận | Trầm, hoà | Dồn, bật tay | Cứng như đá |
-
-{28:1066}{28:1193}{28:1286}
+| Tạng | Bình | Bệnh | Nguy | Dẫn |
+|---|---|---|---|---|
+| Tâm | Liền như chuỗi hạt ngọc | Dồn, cong | Móc cứng | {28:1084}{28:1173} |
+| Phế | Nhẹ như lông chim | Như lông gà bị gió thổi | Nổi bồng bềnh, loạn nhịp | {28:1193}{28:1218} |
+| Can | Mềm như cành liễu | Thực, trơn, cứng | Căng như dây cung | {28:1250}{28:1268} |
+| Tỳ | Đều như chim mổ hạt | Nhọn, gắt | Nhỏ giọt như nhà dột | {28:1286}{28:1299} |
+| Thận | Trầm, hoà | Dồn, bật tay | Cứng như đá | {28:1317}{28:1345} |
 
 ## Thái quá và bất cập
-| Tạng | Thái quá (bệnh ở ngoài) | Bất cập (bệnh ở trong) |
-|---|---|---|
-| Can | Hay quên, chóng mặt, co giật | Đau ngực lan lưng, sườn đầy |
-| Tâm | Sốt, da nóng rát | Bứt rứt, ho đờm, tiêu chảy |
-| Phế | Khí nghịch, đau lưng, buồn nôn | Suyễn, hụt hơi, ho ra máu |
-| Thận | Mỏi mệt, đau cột sống, ít muốn nói | Như đói, lưng lạnh, bụng dưới đầy |
-| Tỳ | Tay chân nặng, đau | Chín khiếu bế tắc |
-
-{28:1362}{29:160}{29:238}{29:625}{29:883}
+| Tạng | Thái quá (bệnh ở ngoài) | Bất cập (bệnh ở trong) | Dẫn |
+|---|---|---|---|
+| Can | Hay quên, chóng mặt, co giật | Đau ngực lan lưng, sườn đầy | {28:1445}{29:20} |
+| Tâm | Sốt, da nóng rát | Bứt rứt, ho đờm, tiêu chảy | {28:1588}{29:160} |
+| Phế | Khí nghịch, đau lưng, buồn nôn | Suyễn, hụt hơi, ho ra máu | {28:1665}{29:328} |
+| Thận | Mỏi mệt, đau cột sống, ít muốn nói | Như đói, lưng lạnh, bụng dưới đầy | {29:738}{29:760} |
+| Tỳ | Tay chân nặng, đau | Chín khiếu bế tắc | {28:1776}{29:946} |
 
 ## Mạch năm tạng cứng dài hay mềm tán
-| Mạch | Cứng, dài | Mềm, tán |
-|---|---|---|
-| Tâm | Lưỡi co khó nói | Tiêu khát |
-| Phế | Ho ra máu | Vã mồ hôi không dứt |
-| Can | Mặt xanh: bệnh can; không xanh: chấn thương | Dật ẩm |
-| Vị | Mặt đỏ | Tiêu hoá kém |
-| Tỳ | Thiểu khí | Sắc không tươi |
-| Thận | Đau lưng dữ | Thiếu huyết |
-
-{25:175}{25:232}{25:379}{25:564}{25:674}{25:811}{25:864}
+| Mạch | Cứng, dài | Mềm, tán | Dẫn |
+|---|---|---|---|
+| Tâm | Lưỡi co khó nói | Tiêu khát | {25:175}{25:201} |
+| Phế | Ho ra máu | Vã mồ hôi không dứt | {25:245}{25:267} |
+| Can | Mặt xanh: bệnh can; không xanh: chấn thương | Dật ẩm | {25:379}{25:564} |
+| Vị | Mặt đỏ | Tiêu hoá kém | {25:674}{25:765} |
+| Tỳ | Thiểu khí | Sắc không tươi | {25:827}{25:864} |
+| Thận | Đau lưng dữ | Thiếu huyết | {25:886}{25:913} |
 
 ## Các dạng mạch thường gặp
 | Mạch | Cảm nhận | Gợi ý | Dẫn |
@@ -86,16 +76,14 @@
 | Dài, ngắn | Quá hay không đủ 1 thốn 9 phân | Khí điều hoà hay khí bệnh | {22:1704} |
 
 ## Mạch thốn khẩu
-| Dạng | Gợi ý |
-|---|---|
-| Ngắn | Đau đầu |
-| Dài | Đau cẳng chân |
-| Gấp, hướng lên | Đau vai lưng |
-| Chìm, chắc | Bệnh ở trong |
-| Nổi, thịnh | Bệnh ở ngoài |
-| Chạy ngang | Tích tụ, khối u |
-
-{27:1198}{27:1355}{27:1526}
+| Dạng | Gợi ý | Dẫn |
+|---|---|---|
+| Ngắn | Đau đầu | {27:1198} |
+| Dài | Đau cẳng chân | {27:1246} |
+| Gấp, hướng lên | Đau vai lưng | {27:1329}{27:1355} |
+| Chìm, chắc | Bệnh ở trong | {27:1369} |
+| Nổi, thịnh | Bệnh ở ngoài | {27:1385} |
+| Chạy ngang | Tích tụ, khối u | {27:1547} |
 
 ## Mạch nguy
 - Dật (vọt lên bàn tay) và phúc (tràn xuống quá xích): âm dương chia lìa. {11:1588}{12:0}

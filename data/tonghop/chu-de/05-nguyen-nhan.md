@@ -19,25 +19,23 @@
 - Theo thầy, hàn gây tích tụ, nhiều ung nhọt và khối u có gốc hàn. {8:448}{25:1697}
 
 ## Bệnh mùa này gieo từ mùa trước
-| Mùa nhiễm | Tà | Bệnh phát sau đó |
-|---|---|---|
-| Xuân | Phong | Mùa hạ tiêu chảy |
-| Hạ | Thử | Mùa thu sốt rét, ho |
-| Thu | Thấp | Ho |
-| Đông | Hàn | Mùa xuân bệnh ôn |
+| Mùa nhiễm | Tà | Bệnh phát sau đó | Dẫn |
+|---|---|---|---|
+| Xuân | Phong | Mùa hạ tiêu chảy | {5:1082}{9:692} |
+| Hạ | Thử | Mùa thu sốt rét, ho | {5:1093}{9:692} |
+| Thu | Thấp | Ho | {5:1093}{9:714} |
+| Đông | Hàn | Mùa xuân bệnh ôn | {5:1105}{26:0} |
 
 Hai bài nêu chi tiết hơi khác nhau về mùa phát. {5:1082}{9:682}{26:0}
 
 ## Gió theo mùa vào đâu
-| Mùa | Tạng | Chỗ đau thường gặp |
-|---|---|---|
-| Xuân | Can | Đầu, cổ gáy |
-| Hạ | Tâm | Ngực sườn |
-| Trưởng hạ | Tỳ | Cột sống, tiêu chảy |
-| Thu | Phế | Vai lưng |
-| Đông | Thận | Thắt lưng, khớp tay chân |
-
-{6:361}{6:403}{6:461}
+| Mùa | Tạng | Chỗ đau thường gặp | Dẫn |
+|---|---|---|---|
+| Xuân | Can | Đầu, cổ gáy | {6:390}{6:471} |
+| Hạ | Tâm | Ngực sườn | {6:403} |
+| Trưởng hạ | Tỳ | Cột sống, tiêu chảy | {6:443}{6:513} |
+| Thu | Phế | Vai lưng | {6:415}{6:500} |
+| Đông | Thận | Thắt lưng, khớp tay chân | {6:429}{6:500} |
 
 ## Tình chí
 - Bảy tình đều được có, quá độ mới gây bệnh: giận hại can, vui quá hại tâm, lo hại phế, sợ hại thận. {1:1379}{9:442}
@@ -46,15 +44,13 @@ Hai bài nêu chi tiết hơi khác nhau về mùa phát. {5:1082}{9:682}{26:0}
 - Sợ hãi quá độ cũng làm tán thần khí. {23:674}
 
 ## Năm vị thái quá
-| Vị | Theo Sinh Khí Thông Thiên | Theo Ngũ Tạng Sinh Thành |
-|---|---|---|
-| Chua | Hại tỳ | Thịt teo, môi vều |
-| Đắng | Tỳ khí khô trệ | Da khô, rụng lông |
-| Ngọt | Hại thận | Đau xương, rụng tóc |
-| Cay | Gân co | Hại gân và móng |
-| Mặn | Hại xương, đè tâm khí | Mạch ngưng, sắc sạm |
-
-{5:1266}{16:265}
+| Vị | Theo Sinh Khí Thông Thiên | Theo Ngũ Tạng Sinh Thành | Dẫn |
+|---|---|---|---|
+| Chua | Hại tỳ | Thịt teo, môi vều | {5:1266}{16:311} |
+| Đắng | Tỳ khí khô trệ | Da khô, rụng lông | {5:1511}{16:283} |
+| Ngọt | Hại thận | Đau xương, rụng tóc | {5:1383}{16:327} |
+| Cay | Gân co | Hại gân và móng | {5:1511}{16:311} |
+| Mặn | Hại xương, đè tâm khí | Mạch ngưng, sắc sạm | {5:1341}{16:265} |
 
 ## Lao lực, sinh hoạt
 - Rượu chè, ăn quá no, gắng sức mang nặng, buông thả đều hao chân nguyên. {1:543}{5:864}

@@ -5,3 +5,7 @@ __pycache__/
 # Dữ liệu tải về: nặng, và file metadata chứa URL có địa chỉ IP
 data/audio/
 data/meta/
+
+# Kế hoạch và công cụ kiểm tra chỉ dùng trên máy
+KE-HOACH.md
+dev/

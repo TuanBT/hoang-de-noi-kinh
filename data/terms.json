@@ -6,55 +6,116 @@
     "ten": "Âm dương",
     "mau": [
      "âm dương"
-    ]
+    ],
+    "dinh_nghia": "Cách chia mọi sự vật thành hai mặt nương tựa và chế ước nhau. Nội Kinh gọi âm dương là đạo của trời đất, gốc của biến hoá. {7:1755}{1:361}",
+    "xem": "am-duong#muc-1"
    },
    {
     "ten": "Ngũ hành",
     "mau": [
      "ngũ hành"
-    ]
+    ],
+    "dinh_nghia": "Năm hành mộc, hoả, thổ, kim, thuỷ, ứng với năm tạng và liên hệ nhau bằng sinh, khắc. {1:732}",
+    "xem": "ngu-hanh#muc-1"
    },
    {
     "ten": "Tương sinh",
     "mau": [
      "tương sinh"
-    ]
+    ],
+    "dinh_nghia": "Quan hệ nuôi nhau trong ngũ hành: mộc sinh hoả, hoả sinh thổ, thổ sinh kim, kim sinh thuỷ, thuỷ sinh mộc. {1:732}",
+    "xem": "ngu-hanh#muc-1"
    },
    {
     "ten": "Tương khắc",
     "mau": [
      "tương khắc"
-    ]
+    ],
+    "dinh_nghia": "Quan hệ chế ước để cân bằng, không phải tiêu diệt: mộc khắc thổ, thổ khắc thuỷ, thuỷ khắc hoả, hoả khắc kim, kim khắc mộc. {1:732}{7:238}",
+    "xem": "ngu-hanh#muc-1"
    },
    {
     "ten": "Khí huyết",
     "mau": [
      "khí huyết"
-    ]
+    ],
+    "dinh_nghia": "Theo lời giảng, khí và huyết cần lưu thông trôi chảy; huyết đi trong mạch là nhờ dương khí cố giữ. {5:687}{26:1073}",
+    "xem": "tang-phu#muc-5"
    },
    {
     "ten": "Dương khí",
     "mau": [
      "dương khí"
-    ]
+    ],
+    "dinh_nghia": "Theo lời giảng, dương khí trong cơ thể như mặt trời: hướng lên trên, bảo vệ bên ngoài; mất dương khí thì giảm thọ. {4:517}",
+    "xem": "tang-phu#muc-5"
    },
    {
     "ten": "Vị khí",
     "mau": [
      "vị khí"
-    ]
+    ],
+    "dinh_nghia": "Theo lời giảng, đây là cái hoà hoãn, có lực và đều trong mạch; còn vị khí thì sống, mất thì chết. {27:397}{11:1689}",
+    "xem": "mach#muc-3"
    },
    {
     "ten": "Tà khí",
     "mau": [
      "tà khí"
-    ]
+    ],
+    "dinh_nghia": "Theo lời giảng, là thứ xâm nhập gây bệnh, dễ lọt vào chỗ cơ thể đang yếu khi gặp thời tiết bất thường. {3:1030}",
+    "xem": "nguyen-nhan#muc-1"
    },
    {
     "ten": "Dưỡng sinh",
     "mau": [
      "dưỡng sinh"
-    ]
+    ],
+    "dinh_nghia": "Cách giữ sức khoẻ: thuận âm dương, dưỡng cả hình lẫn thần, ít ham muốn, lao động mà không kiệt sức. {1:301}{1:503}{1:1556}",
+    "xem": "duong-sinh#muc-1"
+   },
+   {
+    "ten": "Trưởng hạ",
+    "mau": [
+     "trưởng hạ",
+     "trường hạ"
+    ],
+    "dinh_nghia": "Mùa ứng với tỳ khi chia năm thành năm mùa. Theo lời giảng, đó là giai đoạn chuyển giao tiết khí. {6:1228}{11:1078}{24:115}",
+    "xem": "ngu-hanh#muc-2"
+   },
+   {
+    "ten": "Thanh dương và trọc âm",
+    "mau": [
+     "thanh dương",
+     "trọc âm"
+    ],
+    "dinh_nghia": "Phần trong bốc lên và phần đục ở dưới. Theo lời giảng, người khoẻ thì thanh dương ở trên, trọc âm ở dưới. {8:23}{8:41}",
+    "xem": "am-duong#muc-4"
+   },
+   {
+    "ten": "Tình chí",
+    "mau": [
+     "tình chí"
+    ],
+    "dinh_nghia": "Cảm xúc như giận, vui, lo, buồn, sợ. Theo lời giảng, đây là nguồn gây bệnh từ bên trong khi quá độ. {9:379}{1:1379}",
+    "xem": "nguyen-nhan#muc-5"
+   },
+   {
+    "ten": "Ngũ tà",
+    "mau": [
+     "ngũ tà",
+     "năm loại tà"
+    ],
+    "dinh_nghia": "Năm loại tà theo Nạn Kinh, chia theo quan hệ ngũ hành giữa tạng gây bệnh và tạng bị bệnh: chính, hư, thực, vi, tặc. {1:640}{1:822}",
+    "xem": "ngu-hanh#muc-4"
+   },
+   {
+    "ten": "Thiên quý",
+    "mau": [
+     "thiên quý"
+    ],
+    "dinh_nghia": "Theo lời giảng, thiên quý đến ở nữ lúc 14 tuổi thì có kinh, ở nam lúc 16 tuổi; nữ cạn thiên quý thì hết sinh con. {2:19}{2:1030}{2:1183}",
+    "xem": "duong-sinh#muc-3"
    }
   ]
  },
@@ -68,7 +129,12 @@
      "can tạng",
      "can khí",
      "can mộc"
-    ]
+    ],
+    "mau_noi": [
+     "can"
+    ],
+    "dinh_nghia": "Theo lời giảng, can tàng huyết và hồn, chủ gân; khi ngủ thì huyết về can. {17:0}{17:108}{7:537}",
+    "xem": "tang-phu#muc-3"
    },
    {
     "ten": "Tâm",
@@ -78,7 +144,12 @@
      "tâm khí",
      "tâm hỏa",
      "tâm hoả"
-    ]
+    ],
+    "mau_noi": [
+     "tâm"
+    ],
+    "dinh_nghia": "Theo lời giảng, tâm là gốc sự sống, nơi biến hoá của thần, thông với mùa hạ; ưa mát, ghét nóng. {15:616}{17:461}",
+    "xem": "tang-phu#muc-3"
    },
    {
     "ten": "Tỳ",
@@ -87,7 +158,12 @@
      "tỳ tạng",
      "tỳ vị",
      "tỳ thổ"
-    ]
+    ],
+    "mau_noi": [
+     "tỳ"
+    ],
+    "dinh_nghia": "Theo lời giảng, tỳ là gốc hậu thiên, ở trung ương nuôi bốn tạng, chủ cơ thịt và tứ chi. {9:981}{29:883}",
+    "xem": "tang-phu#muc-3"
    },
    {
     "ten": "Phế",
@@ -95,7 +171,12 @@
      "tạng phế",
      "phế khí",
      "phế kim"
-    ]
+    ],
+    "mau_noi": [
+     "phế"
+    ],
+    "dinh_nghia": "Theo lời giảng, phế là gốc của khí, nơi tàng phách, chủ giáng khí xuống thận. {15:819}{18:130}",
+    "xem": "tang-phu#muc-3"
    },
    {
     "ten": "Thận",
@@ -105,39 +186,81 @@
      "thận khí",
      "thận thủy",
      "thận thuỷ"
-    ]
+    ],
+    "mau_noi": [
+     "thận"
+    ],
+    "dinh_nghia": "Theo lời giảng, thận là nơi tàng tinh, chủ xương và tóc, quyết định tuổi thọ dài hay ngắn. {2:1407}{15:953}",
+    "xem": "tang-phu#muc-3"
    },
    {
     "ten": "Đởm",
     "mau": [
      "đởm"
-    ]
+    ],
+    "dinh_nghia": "Theo lời giảng, đởm giữ chức trung chính, chủ quyết đoán; được xếp vào phủ kỳ hằng. {14:226}{18:989}",
+    "xem": "tang-phu#muc-1"
    },
    {
     "ten": "Tiểu trường",
     "mau": [
      "tiểu trường",
      "tiểu tràng"
-    ]
+    ],
+    "dinh_nghia": "Theo lời giảng, tiểu trường tiếp nhận thức ăn và hoá vật; hoả của tâm xuống đây giúp chưng nước. {14:454}{4:588}",
+    "xem": "tang-phu#muc-1"
    },
    {
     "ten": "Đại trường",
     "mau": [
      "đại trường",
      "đại tràng"
-    ]
+    ],
+    "dinh_nghia": "Theo lời giảng, đại trường giữ chức truyền đạo: biến hoá rồi bài cặn bã ra ngoài. {14:454}",
+    "xem": "tang-phu#muc-1"
    },
    {
     "ten": "Bàng quang",
     "mau": [
      "bàng quang"
-    ]
+    ],
+    "dinh_nghia": "Theo lời giảng, bàng quang là quan châu đô, nơi chứa tân dịch; khí hoá thì nước tiểu mới ra được. {14:490}",
+    "xem": "tang-phu#muc-1"
    },
    {
     "ten": "Tam tiêu",
     "mau": [
      "tam tiêu"
-    ]
+    ],
+    "dinh_nghia": "Theo lời giảng, tam tiêu là hệ màng mỡ xuất phát giữa hai thận, chia thượng, trung, hạ tiêu và lo đường nước. {14:490}{14:522}",
+    "xem": "tang-phu#muc-4"
+   },
+   {
+    "ten": "Tâm bào",
+    "mau": [
+     "tâm bào",
+     "tâm bao lạc"
+    ],
+    "dinh_nghia": "Theo lời giảng, tâm bào bọc ngoài tim, chứa chân thuỷ giữ cho tim không quá nhiệt; giữ chức thần sứ, chủ vui mừng. {12:1207}{14:454}",
+    "xem": "tang-phu#muc-1"
+   },
+   {
+    "ten": "Phủ kỳ hằng",
+    "mau": [
+     "phủ kỳ hằng",
+     "kỳ hằng chi phủ"
+    ],
+    "dinh_nghia": "Não, tuỷ, xương, mạch, đởm và bào cung. Theo lời giảng, các cơ quan này tàng trữ mà không bài tả. {18:936}{18:989}",
+    "xem": "tang-phu#muc-2"
+   },
+   {
+    "ten": "Hoành cách",
+    "mau": [
+     "hoành cách",
+     "cơ hoành"
+    ],
+    "dinh_nghia": "Theo lời giảng, cơ hoành là ranh giới trên dưới, ngăn phần dương với phần âm, thanh khí với trọc khí. {6:1048}{8:41}{8:64}",
+    "xem": "tang-phu#muc-4"
    }
   ]
  },
@@ -148,49 +271,77 @@
     "ten": "Kinh lạc",
     "mau": [
      "kinh lạc"
-    ]
+    ],
+    "dinh_nghia": "Theo lời giảng, kinh lạc thuộc năm tạng sáu phủ đều tương thông với khí hậu tự nhiên; mười hai kinh ứng mười hai tháng. {4:306}{11:1078}",
+    "xem": "kinh-lac#muc-1"
    },
    {
     "ten": "Huyệt",
     "mau": [
      "huyệt"
-    ]
+    ],
+    "dinh_nghia": "Theo lời giảng, 365 huyệt là nơi vệ khí dừng lại, cũng là chỗ ngoại tà lấn chiếm và trú ngụ. {17:763}",
+    "xem": "kinh-lac#muc-6"
    },
    {
     "ten": "Thái dương",
     "mau": [
      "thái dương"
-    ]
+    ],
+    "dinh_nghia": "Kinh dương chủ mở, nằm ở mặt ngoài cơ thể. Theo lời giảng, khi kinh này bệnh thì đau cứng cổ gáy và thắt lưng. {11:615}{12:289}",
+    "xem": "kinh-lac#muc-2"
    },
    {
     "ten": "Dương minh",
     "mau": [
      "dương minh"
-    ]
+    ],
+    "dinh_nghia": "Kinh dương chủ đóng. Theo lời giảng, bệnh vào dương minh thì thành chứng nhiệt và dừng lại ở đó. {11:615}{12:335}",
+    "xem": "kinh-lac#muc-2"
    },
    {
     "ten": "Thiếu dương",
     "mau": [
      "thiếu dương"
-    ]
+    ],
+    "dinh_nghia": "Kinh dương làm bản lề. Theo lời giảng, bệnh vào thiếu dương còn có thể chuyển tiếp sang các kinh âm. {11:615}{12:421}",
+    "xem": "kinh-lac#muc-2"
    },
    {
     "ten": "Thái âm",
     "mau": [
      "thái âm"
-    ]
+    ],
+    "dinh_nghia": "Kinh âm chủ mở, gồm kinh tỳ và kinh phế. Theo lời giảng, bắt mạch ở cổ tay là bắt trên kinh thái âm phế. {11:765}{11:794}{18:1531}",
+    "xem": "kinh-lac#muc-1"
    },
    {
     "ten": "Thiếu âm",
     "mau": [
      "thiếu âm"
-    ]
+    ],
+    "dinh_nghia": "Kinh âm làm bản lề, nằm giữa thái âm và quyết âm. Theo lời giảng, thiếu âm thuộc thận. {11:765}{11:794}{22:608}",
+    "xem": "kinh-lac#muc-1"
    },
    {
     "ten": "Quyết âm",
     "mau": [
      "quyết âm"
-    ]
+    ],
+    "dinh_nghia": "Kinh âm chủ đóng, nơi âm khí đạt đến cực điểm, thuộc can và tâm bào. {11:778}{11:794}{13:1780}",
+    "xem": "kinh-lac#muc-1"
+   },
+   {
+    "ten": "Khai hợp khu",
+    "mau": [
+     "khai hợp khu",
+     "khai, hợp, khu",
+     "chủ khai",
+     "chủ hợp",
+     "chủ khu"
+    ],
+    "dinh_nghia": "Vai trò của sáu kinh: khai là mở, hợp là đóng, khu là bản lề; ba kinh dương, ba kinh âm phối hợp nhau. {11:615}{11:794}",
+    "xem": "kinh-lac#muc-1"
    }
   ]
  },
@@ -202,34 +353,44 @@
     "mau": [
      "bắt mạch",
      "chẩn mạch"
-    ]
+    ],
+    "dinh_nghia": "Theo lời giảng, tốt nhất bắt mạch lúc sáng sớm chưa ăn, khi khí huyết chưa xáo trộn; người bắt phải tĩnh tâm. {22:1320}{25:0}",
+    "xem": "mach#muc-2"
    },
    {
     "ten": "Sắc mặt",
     "mau": [
      "sắc mặt"
-    ]
+    ],
+    "dinh_nghia": "Theo lời giảng, sắc xanh, đen chủ đau; đỏ, vàng chủ nhiệt; trắng chủ hàn; màu nào cũng cần ánh nhuận. {7:48}{18:3}",
+    "xem": "vong-van#muc-2"
    },
    {
     "ten": "Mạch phù",
     "mau": [
      "mạch phù",
      "phù mạch"
-    ]
+    ],
+    "dinh_nghia": "Mạch chạm nhẹ đã thấy. Theo lời giảng, mạch này thuộc dương, gợi bệnh ở biểu, phần da lông. {10:786}{17:878}",
+    "xem": "mach#muc-8"
    },
    {
     "ten": "Mạch trầm",
     "mau": [
      "mạch trầm",
      "trầm mạch"
-    ]
+    ],
+    "dinh_nghia": "Mạch phải ấn sát xương mới thấy. Theo lời giảng, mạch này thuộc âm, gợi bệnh ở lý. {10:786}{17:918}",
+    "xem": "mach#muc-8"
    },
    {
     "ten": "Mạch huyền",
     "mau": [
      "mạch huyền",
      "huyền mạch"
-    ]
+    ],
+    "dinh_nghia": "Mạch căng thẳng như dây đàn. Theo lời giảng, hơi huyền là mạch bình thường của can vào mùa xuân. {17:869}{27:413}",
+    "xem": "mach#muc-4"
    },
    {
     "ten": "Hư chứng, thực chứng",
@@ -237,7 +398,44 @@
      "hư chứng",
      "thực chứng",
      "hư thực"
-    ]
+    ],
+    "dinh_nghia": "Hư là suy thiếu, thực là thừa, tích trệ. Theo lời giảng, đau do thực thì dữ dội, liên tục; hư thì bổ, thực thì tả. {11:147}{1:874}",
+    "xem": "tri-phap#muc-3"
+   },
+   {
+    "ten": "Bát cương",
+    "mau": [
+     "bát cương",
+     "tám cương"
+    ],
+    "dinh_nghia": "Tám cương để biện chứng: âm dương, biểu lý, hư thực, hàn nhiệt. {25:1224}{25:1682}",
+    "xem": "tri-phap#muc-3"
+   },
+   {
+    "ten": "Biểu lý",
+    "mau": [
+     "biểu lý",
+     "biểu và lý"
+    ],
+    "dinh_nghia": "Biểu là phần ngoài, lý là phần trong. Tạng và phủ cũng đi thành cặp biểu lý, như tâm với tiểu trường. {11:39}{4:588}",
+    "xem": "am-duong#muc-2"
+   },
+   {
+    "ten": "Chân tạng mạch",
+    "mau": [
+     "chân tạng mạch",
+     "mạch chân tạng"
+    ],
+    "dinh_nghia": "Theo lời giảng, đây là mạch đã hoàn toàn mất vị khí, báo hiệu bệnh nguy kịch. {28:889}{11:1610}",
+    "xem": "mach#muc-10"
+   },
+   {
+    "ten": "Quan cách",
+    "mau": [
+     "quan cách"
+    ],
+    "dinh_nghia": "Theo lời giảng, mạch nhân nghinh và thốn khẩu cùng lớn gấp bốn lần trở lên là quan cách, rất nguy kịch. {15:1303}{15:1322}",
+    "xem": "kinh-lac#muc-3"
    }
   ]
  },
@@ -249,19 +447,25 @@
     "mau": [
      "châm cứu",
      "châm kim"
-    ]
+    ],
+    "dinh_nghia": "Theo lời giảng, châm cứu phải tuỳ mùa và bệnh: xuân hạ châm nông, thu đông châm sâu; bệnh ở nông thì trị nông. {21:800}{21:1109}",
+    "xem": "tri-phap#muc-6"
    },
    {
     "ten": "Ngải cứu",
     "mau": [
      "ngải cứu"
-    ]
+    ],
+    "dinh_nghia": "Theo lời giảng, đây là phép dùng nhiệt, hợp với người phương Bắc có tạng phủ dễ nhiễm lạnh. {19:427}{19:437}",
+    "xem": "tri-phap#muc-5"
    },
    {
     "ten": "Bài thuốc",
     "mau": [
      "bài thuốc"
-    ]
+    ],
+    "dinh_nghia": "Theo lời giảng, bài thuốc phối theo quân, thần, tá, sứ, có vị dẫn kinh đưa thuốc đến đúng vùng bệnh. {25:493}",
+    "xem": "tri-phap#muc-7"
    },
    {
     "ten": "Bổ mẫu, tả tử",
@@ -270,7 +474,9 @@
      "bổ kỳ mẫu",
      "tả tử",
      "tả kỳ tử"
-    ]
+    ],
+    "dinh_nghia": "Quy tắc chữa theo ngũ hành: tạng hư thì bổ tạng mẹ, tạng thực thì tả tạng con. {1:874}{29:0}",
+    "xem": "ngu-hanh#muc-5"
    }
   ]
  },
@@ -281,32 +487,38 @@
     "ten": "Thương Hàn Luận",
     "mau": [
      "thương hàn luận"
-    ]
+    ],
+    "dinh_nghia": "Theo lời giảng, Trương Trọng Cảnh kế thừa Nội Kinh, phát triển thành hệ thống Thương Hàn Luận với lý luận ba dương. {28:926}{28:1051}"
    },
    {
     "ten": "Kim Quỹ",
     "mau": [
      "kim quỹ"
-    ]
+    ],
+    "dinh_nghia": "Theo lời giảng, Kim Quỹ Yếu Lược cùng Thương Hàn Luận giữ chung quan điểm rằng phong là khởi nguồn trăm bệnh. {5:159}"
    },
    {
     "ten": "Nạn Kinh",
     "mau": [
      "nạn kinh"
-    ]
+    ],
+    "dinh_nghia": "Sách kinh điển thầy dẫn khi nói về năm loại tà và nguyên tắc thực thì tả con, hư thì bổ mẹ. {1:640}{29:0}",
+    "xem": "ngu-hanh#muc-4"
    },
    {
     "ten": "Thần Nông Bản Thảo",
     "mau": [
      "thần nông bản thảo"
-    ]
+    ],
+    "dinh_nghia": "Sách về vị thuốc. Theo lời giảng, Trương Trọng Cảnh kê đơn theo dược tính ghi trong sách này. {11:61}{11:93}"
    },
    {
     "ten": "Trương Trọng Cảnh",
     "mau": [
      "trương trọng cảnh",
      "trọng cảnh"
-    ]
+    ],
+    "dinh_nghia": "Danh y gắn với Thương Hàn Luận. Theo lời giảng, ông nghiền ngẫm Nội Kinh và Thần Nông Bản Thảo mà lập nên phương thuốc. {1:1236}{28:1051}"
    }
   ]
  },
@@ -366,7 +578,8 @@
     "ten": "Phụ tử",
     "mau": [
      "phụ tử"
-    ]
+    ],
+    "canh_bao": true
    },
    {
     "ten": "Quế chi",

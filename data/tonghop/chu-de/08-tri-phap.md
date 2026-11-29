@@ -31,15 +31,13 @@
 - Dấu hồi phục: nhịp mạch về năm; thấy đói trở lại (bệnh ở phủ lúc trưa, ở tạng lúc nửa đêm). {23:287}{18:607}{27:908}
 
 ## Tuỳ địa phương
-| Vùng | Người và bệnh | Phép hợp |
-|---|---|---|
-| Đông | Ven biển, ăn cá mặn, mụn nhọt | Biếm thạch |
-| Tây | Núi lạnh, ăn béo, bệnh từ trong | Thuốc mạnh, có độc |
-| Bắc | Lạnh, nội hàn | Ngải cứu |
-| Nam | Ẩm nóng, co quắp tê | Châm kim nhỏ |
-| Trung ương | Ẩm, ít lao động, yếu mềm | Đạo dẫn, xoa bóp |
-
-{19:137}{19:239}{19:427}{19:471}
+| Vùng | Người và bệnh | Phép hợp | Dẫn |
+|---|---|---|---|
+| Đông | Ven biển, ăn cá mặn, mụn nhọt | Biếm thạch | {19:123}{19:202} |
+| Tây | Núi lạnh, ăn béo, bệnh từ trong | Thuốc mạnh, có độc | {19:239}{19:276} |
+| Bắc | Lạnh, nội hàn | Ngải cứu | {19:427}{19:437} |
+| Nam | Ẩm nóng, co quắp tê | Châm kim nhỏ | {19:494}{19:520} |
+| Trung ương | Ẩm, ít lao động, yếu mềm | Đạo dẫn, xoa bóp | {19:557}{19:585} |
 
 ## Châm cứu
 - Xuân hạ châm nông, thu đông châm sâu; bệnh nhẹ nông, nặng sâu. {21:800}{21:1109}

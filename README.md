@@ -13,10 +13,10 @@ chuyển thành chữ và sắp thành trang web tra cứu.
 
 | Thư mục | Nội dung |
 | --- | --- |
-| `docs/` | Trang web tĩnh: mục lục, trang tổng hợp, trang từng bài kèm video, tìm kiếm có hoặc không dấu, bảng thuật ngữ |
-| `TONG-HOP.md` | Toàn bộ phần tổng hợp trong một file |
+| `docs/` | Trang web tĩnh: Bắt đầu, Chuyên đề, Bài giảng (trang từng bài kèm video), Tra cứu (thuật ngữ và tìm kiếm có hoặc không dấu) |
+| `TONG-HOP.md` | Toàn bộ phần chuyên đề và ý chính trong một file |
 | `transcripts/` | Bản chữ từng bài (Markdown, mỗi đoạn có liên kết tới đúng mốc video) |
-| `data/` | Dữ liệu gốc (phụ đề, kết quả Whisper) và phần biên soạn (mục lục, thiên, thuật ngữ, sửa lỗi) |
+| `data/` | Dữ liệu gốc (phụ đề, kết quả Whisper) và phần biên soạn (các mục trong bài, thiên, thuật ngữ, sửa lỗi) |
 | `scripts/` | Mã tải, chép lời và dựng web |
 
 ## Xem trang web trên máy
@@ -36,12 +36,13 @@ rồi vào <http://localhost:8000>.
 - Đoạn phụ đề YouTube bỏ sót được chép bù bằng Whisper (`data/whisper/gaps.json`).
 - Một số lỗi nghe nhầm lặp lại được sửa tự động theo `data/corrections.json`.
 
-Mục lục (`data/outline.json`), việc xếp bài theo thiên (`data/thien.json`) và phần tổng hợp
-(`data/tonghop/`) do AI biên soạn từ bản chữ, chưa được người có chuyên môn rà soát.
+Các mục trong bài (`data/outline.json`), việc xếp bài theo thiên (`data/thien.json`), phần chuyên đề, ý chính
+(`data/tonghop/`) và định nghĩa thuật ngữ (`data/terms.json`) do AI biên soạn từ lời giảng,
+chưa được người có chuyên môn rà soát.
 
-## Phần tổng hợp
+## Chuyên đề
 
-[Đọc trên web](https://tuanbt.github.io/hoang-de-noi-kinh/tong-hop.html) hoặc trong [TONG-HOP.md](TONG-HOP.md).
+[Đọc trên web](https://tuanbt.github.io/hoang-de-noi-kinh/chuyen-de.html) hoặc trong [TONG-HOP.md](TONG-HOP.md).
 
 | File trong `data/tonghop/` | Nội dung |
 | --- | --- |
@@ -50,7 +51,8 @@ Mục lục (`data/outline.json`), việc xếp bài theo thiên (`data/thien.js
 | `thien.md` | Tóm tắt 19 thiên |
 | `tong-ket.md` | Tổng kết khoá giảng |
 
-Mỗi ý dẫn nguồn bằng `{giây}` (trong `bai/`) hoặc `{bài:giây}`. Mốc không hợp lệ làm việc dựng web dừng lại.
+Mỗi ý và mỗi hàng bảng (cột "Dẫn") dẫn nguồn bằng `{giây}` (trong `bai/`) hoặc `{bài:giây}`. Mốc không hợp lệ làm
+việc dựng web dừng lại. Định nghĩa thuật ngữ thiếu dẫn nguồn, dài quá 35 chữ hoặc trỏ sai mục chuyên đề cũng vậy.
 
 ## Sửa và cập nhật
 
@@ -67,7 +69,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 sh scripts/update.sh
 ```
 
-Sau đó thêm mục lục cho bài mới vào `data/outline.json`, `data/thien.json` và ghi chú vào `data/tonghop/bai/`.
+Sau đó thêm các mục của bài mới vào `data/outline.json`, `data/thien.json` và ghi chú vào `data/tonghop/bai/`.
 
 ## Bản quyền
 

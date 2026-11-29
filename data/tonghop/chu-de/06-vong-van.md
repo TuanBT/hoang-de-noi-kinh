@@ -12,13 +12,13 @@
 - Xanh, đen chủ đau; đỏ, vàng chủ nhiệt; trắng chủ hàn. {7:48}
 - Màu nào cũng phải ánh nhuận; khô tối là sắc xấu. {18:3}{23:391}
 
-| Sắc | Còn sống: tươi như | Nguy: giống như | 
-|---|---|---|
-| Xanh | Lông chim trả | Cỏ khô |
-| Đỏ | Mào gà | Máu đọng |
-| Vàng | Gạch cua | Chỉ thực |
-| Trắng | Mỡ lợn | Xương khô |
-| Đen | Lông quạ | Than muội |
+| Sắc | Còn sống: tươi như | Nguy: giống như | Dẫn |
+|---|---|---|---|
+| Xanh | Lông chim trả | Cỏ khô | {16:583}{16:634} |
+| Đỏ | Mào gà | Máu đọng | {16:583}{16:634} |
+| Vàng | Gạch cua | Chỉ thực | {16:583}{16:647} |
+| Trắng | Mỡ lợn | Xương khô | {16:583}{16:647} |
+| Đen | Lông quạ | Than muội | {16:583}{16:647} |
 
 Chỗ sắc vàng, lời đọc trong video nghe như "đá từ thạch"; nguyên văn thiên Ngũ Tạng Sinh Thành là chỉ thực (枳實). {16:583}{16:634}
 
@@ -28,15 +28,13 @@ Chỗ sắc vàng, lời đọc trong video nghe như "đá từ thạch"; nguy�
 - Mặt sưng thuộc phong, chân sưng thuộc thuỷ; bọng mắt như tằm nằm là ứ nước. {28:276}{28:498}
 
 ## Xem mắt, tay và các phần khác
-| Vùng ở mắt | Thuộc |
-|---|---|
-| Đồng tử | Thận |
-| Vòng quanh đồng tử | Tỳ |
-| Vòng ngoài | Can |
-| Lòng trắng | Phế |
-| Khoé trong | Tâm |
-
-{16:763}{16:1064}
+| Vùng ở mắt | Thuộc | Dẫn |
+|---|---|---|
+| Đồng tử | Thận | {16:822} |
+| Vòng quanh đồng tử | Tỳ | {16:855} |
+| Vòng ngoài | Can | {16:874} |
+| Lòng trắng | Phế | {16:909} |
+| Khoé trong | Tâm | {16:1075} |
 
 - Chiếu đèn mà đồng tử không co là dấu nguy kịch. {16:971}
 - Lòng bàn tay hồng nhạt là thường; đỏ sẫm gợi bệnh ở can. {13:270}
@@ -52,15 +50,13 @@ Chỗ sắc vàng, lời đọc trong video nghe như "đá từ thạch"; nguy�
 - Hỏi trong phòng kín, để người bệnh nói thật, và khéo kéo câu chuyện về đúng trọng tâm. {19:1470}
 
 ## Mộng chẩn
-| Mộng thấy | Gợi ý |
-|---|---|
-| Nước lớn | Âm thịnh |
-| Lửa cháy | Dương thịnh |
-| Giao tranh | Âm dương đều thịnh |
-| Bay | Trên thịnh |
-| Rơi | Dưới thịnh |
-| Cho đồ ăn, giành ăn | No quá, đói quá |
-| Giận dữ, khóc lóc | Can thịnh, phế thịnh |
-| Đám đông, ẩu đả | Có giun |
-
-{24:528}{24:583}
+| Mộng thấy | Gợi ý | Dẫn |
+|---|---|---|
+| Nước lớn | Âm thịnh | {24:544} |
+| Lửa cháy | Dương thịnh | {24:552} |
+| Giao tranh | Âm dương đều thịnh | {24:552} |
+| Bay | Trên thịnh | {24:552} |
+| Rơi | Dưới thịnh | {24:552}{24:567} |
+| Cho đồ ăn, giành ăn | No quá, đói quá | {24:583} |
+| Giận dữ, khóc lóc | Can thịnh, phế thịnh | {24:583} |
+| Đám đông, ẩu đả | Có giun | {24:583}{24:609} |

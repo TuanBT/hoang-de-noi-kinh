@@ -1,6 +1,6 @@
 # Hoàng Đế Nội Kinh: tổng hợp bài giảng
 
-> Phần tổng hợp do AI biên soạn từ lời giảng, chưa được người có chuyên môn rà soát, không phải khuyến cáo y khoa.
+> Phần chuyên đề và ý chính do AI biên soạn từ lời giảng, chưa được người có chuyên môn rà soát, không phải khuyến cáo y khoa.
 
 # Tổng kết
 
@@ -8,71 +8,71 @@
 
 29 bài giảng đọc tuần tự 19 thiên đầu của sách Tố Vấn, dừng giữa thiên Ngọc Cơ Chân Tạng Luận. Mạch bài đi từ **đạo dưỡng sinh**, sang **âm dương và năm tạng**, rồi **phép chữa theo trời đất**, và dành phần cuối cho **chẩn đoán**, nhất là chẩn mạch.
 
-- Thiên 1 đến 3: dưỡng sinh, bốn mùa và dương khí. [B1 01:00](https://www.youtube.com/watch?v=aMeQbD65qOI&t=60s) [B3 02:38](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=158s) [B4 04:32](https://www.youtube.com/watch?v=p91sMdfPAoM&t=272s) 
-- Thiên 4 đến 7: âm dương, ngũ hành ứng vào cơ thể và kinh mạch. [B6 04:25](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=265s) [B7 29:06](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=1746s) [B11 05:44](https://www.youtube.com/watch?v=6pjxyU22e5M&t=344s) 
-- Thiên 8 đến 11: chức phận tạng phủ và biểu hiện ra ngoài. [B14 00:48](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=48s) [B16 02:32](https://www.youtube.com/watch?v=_rLorumysZ4&t=152s) [B18 15:36](https://www.youtube.com/watch?v=2znAXUz6QoE&t=936s) 
-- Thiên 12 đến 16: phép chữa, lòng tin của người bệnh, phép châm. [B19 01:30](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=90s) [B20 02:29](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=149s) [B21 09:09](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=549s) 
-- Thiên 17 đến 19: mạch, sắc, tiên lượng và đường truyền bệnh. [B22 16:02](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=962s) [B27 02:10](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=130s) [B29 24:23](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1463s) 
+- Thiên 1 đến 3: dưỡng sinh, bốn mùa và dương khí. [Bài 1 · 01:00](https://www.youtube.com/watch?v=aMeQbD65qOI&t=60s) [Bài 3 · 02:38](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=158s) [Bài 4 · 04:32](https://www.youtube.com/watch?v=p91sMdfPAoM&t=272s) 
+- Thiên 4 đến 7: âm dương, ngũ hành ứng vào cơ thể và kinh mạch. [Bài 6 · 04:25](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=265s) [Bài 7 · 29:06](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=1746s) [Bài 11 · 05:44](https://www.youtube.com/watch?v=6pjxyU22e5M&t=344s) 
+- Thiên 8 đến 11: chức phận tạng phủ và biểu hiện ra ngoài. [Bài 14 · 00:48](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=48s) [Bài 16 · 02:32](https://www.youtube.com/watch?v=_rLorumysZ4&t=152s) [Bài 18 · 15:36](https://www.youtube.com/watch?v=2znAXUz6QoE&t=936s) 
+- Thiên 12 đến 16: phép chữa, lòng tin của người bệnh, phép châm. [Bài 19 · 01:30](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=90s) [Bài 20 · 02:29](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=149s) [Bài 21 · 09:09](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=549s) 
+- Thiên 17 đến 19: mạch, sắc, tiên lượng và đường truyền bệnh. [Bài 22 · 16:02](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=962s) [Bài 27 · 02:10](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=130s) [Bài 29 · 24:23](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1463s) 
 
 ## Mười một điều cốt lõi
 
-- **Tất cả quy về âm dương.** Chẩn bệnh trước hết là phân âm dương: trong hay ngoài, nóng hay lạnh, thực hay hư. [B1 06:01](https://www.youtube.com/watch?v=aMeQbD65qOI&t=361s) [B10 11:19](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=679s) [B17 23:10](https://www.youtube.com/watch?v=DEj-blPPX08&t=1390s) 
-- **Biết cái bình thường mới nhận ra cái bệnh.** Thầy nhắc ý này ở rất nhiều bài, từ sinh lý đến sắc mặt và mạch. [B2 08:16](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=496s) [B7 01:31](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=91s) [B19 15:24](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=924s) 
-- **Năm tạng giữ nhau bằng sinh và khắc.** Khoẻ là cân bằng; bệnh truyền đi theo những quan hệ ấy. [B2 08:16](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=496s) [B29 17:51](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1071s) [B29 24:23](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1463s) 
-- **Người ứng với trời đất.** Bốn mùa, tiết khí, giờ trong ngày và địa lý đều đổi cách dưỡng sinh, chẩn bệnh và chữa bệnh. [B3 03:14](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=194s) [B10 02:02](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=122s) [B15 08:06](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=486s) 
-- **Giữ được chính khí và tinh thần thì tà khó vào.** Dương khí được ví như mặt trời. [B1 21:13](https://www.youtube.com/watch?v=aMeQbD65qOI&t=1273s) [B4 08:10](https://www.youtube.com/watch?v=p91sMdfPAoM&t=490s) [B3 19:26](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1166s) 
-- **Vị khí là thước đo sống chết.** Mạch và sắc còn vị khí thì còn đường chữa. [B11 28:09](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1689s) [B18 15:05](https://www.youtube.com/watch?v=2znAXUz6QoE&t=905s) [B27 06:37](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=397s) 
-- **Phải hợp nhiều phép chẩn.** Sắc, tiếng, lời hỏi, mạch và mùa phải khớp nhau; mạch trái chứng thì xét lại. [B19 15:24](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=924s) [B17 24:40](https://www.youtube.com/watch?v=DEj-blPPX08&t=1480s) [B26 21:34](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1294s) 
-- **Chữa khi chưa bệnh**, thấy một tạng bệnh thì giữ tạng sắp bị truyền. [B3 27:55](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1675s) [B10 15:19](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=919s) [B29 24:23](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1463s) 
-- **Tuỳ người, tuỳ đất, tuỳ mùa mà chữa.** [B19 01:30](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=90s) [B19 09:34](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=574s) [B21 13:20](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=800s) 
-- **Người bệnh phải tin và hợp tác**, thầy thuốc phải lắng nghe và khéo dẫn chuyện. [B20 02:29](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=149s) [B20 05:56](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=356s) [B19 24:30](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=1470s) 
-- **Dưỡng sinh là tiết độ:** ăn vừa đủ, thuận mùa, lòng điềm đạm, đi bộ đều. [B1 25:56](https://www.youtube.com/watch?v=aMeQbD65qOI&t=1556s) [B2 28:56](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1736s) [B27 18:36](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=1116s) 
+- **Tất cả quy về âm dương.** Chẩn bệnh trước hết là phân âm dương: trong hay ngoài, nóng hay lạnh, thực hay hư. [Bài 1 · 06:01](https://www.youtube.com/watch?v=aMeQbD65qOI&t=361s) [Bài 10 · 11:19](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=679s) [Bài 17 · 23:10](https://www.youtube.com/watch?v=DEj-blPPX08&t=1390s) 
+- **Biết cái bình thường mới nhận ra cái bệnh.** Thầy nhắc ý này ở rất nhiều bài, từ sinh lý đến sắc mặt và mạch. [Bài 2 · 08:16](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=496s) [Bài 7 · 01:31](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=91s) [Bài 19 · 15:24](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=924s) 
+- **Năm tạng giữ nhau bằng sinh và khắc.** Khoẻ là cân bằng; bệnh truyền đi theo những quan hệ ấy. [Bài 2 · 08:16](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=496s) [Bài 29 · 17:51](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1071s) [Bài 29 · 24:23](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1463s) 
+- **Người ứng với trời đất.** Bốn mùa, tiết khí, giờ trong ngày và địa lý đều đổi cách dưỡng sinh, chẩn bệnh và chữa bệnh. [Bài 3 · 03:14](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=194s) [Bài 10 · 02:02](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=122s) [Bài 15 · 08:06](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=486s) 
+- **Giữ được chính khí và tinh thần thì tà khó vào.** Dương khí được ví như mặt trời. [Bài 1 · 21:13](https://www.youtube.com/watch?v=aMeQbD65qOI&t=1273s) [Bài 4 · 08:10](https://www.youtube.com/watch?v=p91sMdfPAoM&t=490s) [Bài 3 · 19:26](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1166s) 
+- **Vị khí là thước đo sống chết.** Mạch và sắc còn vị khí thì còn đường chữa. [Bài 11 · 28:09](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1689s) [Bài 18 · 15:05](https://www.youtube.com/watch?v=2znAXUz6QoE&t=905s) [Bài 27 · 06:37](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=397s) 
+- **Phải hợp nhiều phép chẩn.** Sắc, tiếng, lời hỏi, mạch và mùa phải khớp nhau; mạch trái chứng thì xét lại. [Bài 19 · 15:24](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=924s) [Bài 17 · 24:40](https://www.youtube.com/watch?v=DEj-blPPX08&t=1480s) [Bài 26 · 21:34](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1294s) 
+- **Chữa khi chưa bệnh**, thấy một tạng bệnh thì giữ tạng sắp bị truyền. [Bài 3 · 27:55](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1675s) [Bài 10 · 15:19](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=919s) [Bài 29 · 24:23](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1463s) 
+- **Tuỳ người, tuỳ đất, tuỳ mùa mà chữa.** [Bài 19 · 01:30](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=90s) [Bài 19 · 09:34](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=574s) [Bài 21 · 13:20](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=800s) 
+- **Người bệnh phải tin và hợp tác**, thầy thuốc phải lắng nghe và khéo dẫn chuyện. [Bài 20 · 02:29](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=149s) [Bài 20 · 05:56](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=356s) [Bài 19 · 24:30](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=1470s) 
+- **Dưỡng sinh là tiết độ:** ăn vừa đủ, thuận mùa, lòng điềm đạm, đi bộ đều. [Bài 1 · 25:56](https://www.youtube.com/watch?v=aMeQbD65qOI&t=1556s) [Bài 2 · 28:56](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1736s) [Bài 27 · 18:36](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=1116s) 
 
 ## Lập trường riêng của người giảng
 
-Thầy theo hướng kinh phương và Thương Hàn Luận, trọng dương khí và thường dùng thuốc ôn nhiệt, kể cả vị có độc; thầy phê phán phái ôn bệnh và nhiều lần phê phán Tây y. Đây là quan điểm cá nhân, một phần trái với y học hiện đại. Hãy đọc trang **Cần thận trọng** trước khi áp dụng bất cứ điều gì. [B9 10:34](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=634s) [B26 23:44](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1424s) [B19 04:50](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=290s) 
+Thầy theo hướng kinh phương và Thương Hàn Luận, trọng dương khí và thường dùng thuốc ôn nhiệt, kể cả vị có độc; thầy phê phán phái ôn bệnh và nhiều lần phê phán Tây y. Đây là quan điểm cá nhân, một phần trái với y học hiện đại. Hãy đọc trang **Cần thận trọng** trước khi áp dụng bất cứ điều gì. [Bài 9 · 10:34](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=634s) [Bài 26 · 23:44](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1424s) [Bài 19 · 04:50](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=290s) 
 
 # Âm dương
 
 > Cái khung gốc của cả bộ sách: phân loại, quan hệ và biến hoá.
 
 ## Âm dương là gì
-- Nội Kinh gọi âm dương là đạo của trời đất, kỷ cương của vạn vật, cha mẹ của biến hoá, gốc của sinh sát, nhà của thần minh. [B7 29:06](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=1746s) 
-- Cả Đông y có thể thu về hai chữ âm dương; đạo nằm ở quan hệ giữa hai mặt. [B1 06:01](https://www.youtube.com/watch?v=aMeQbD65qOI&t=361s) 
-- Cái thấy được (hình, da, màu, mạch máu) thuộc âm; sức và thần khí không thấy được thuộc dương. [B1 07:01](https://www.youtube.com/watch?v=aMeQbD65qOI&t=421s) 
-- Dương hoá khí, âm thành hình; âm tĩnh, dương động. Thuỷ là âm, hoả là dương. [B8 01:26](https://www.youtube.com/watch?v=PuLwKal9wlg&t=86s) [B8 10:09](https://www.youtube.com/watch?v=PuLwKal9wlg&t=609s) 
-- Âm dương chia được vô cùng: trong âm còn có âm dương. Vật còn dưới đất là âm trong âm, vừa nhô lên là dương trong âm. [B11 05:44](https://www.youtube.com/watch?v=6pjxyU22e5M&t=344s) 
+- Nội Kinh gọi âm dương là đạo của trời đất, kỷ cương của vạn vật, cha mẹ của biến hoá, gốc của sinh sát, nhà của thần minh. [Bài 7 · 29:06](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=1746s) 
+- Cả Đông y có thể thu về hai chữ âm dương; đạo nằm ở quan hệ giữa hai mặt. [Bài 1 · 06:01](https://www.youtube.com/watch?v=aMeQbD65qOI&t=361s) 
+- Cái thấy được (hình, da, màu, mạch máu) thuộc âm; sức và thần khí không thấy được thuộc dương. [Bài 1 · 07:01](https://www.youtube.com/watch?v=aMeQbD65qOI&t=421s) 
+- Dương hoá khí, âm thành hình; âm tĩnh, dương động. Thuỷ là âm, hoả là dương. [Bài 8 · 01:26](https://www.youtube.com/watch?v=PuLwKal9wlg&t=86s) [Bài 8 · 10:09](https://www.youtube.com/watch?v=PuLwKal9wlg&t=609s) 
+- Âm dương chia được vô cùng: trong âm còn có âm dương. Vật còn dưới đất là âm trong âm, vừa nhô lên là dương trong âm. [Bài 11 · 05:44](https://www.youtube.com/watch?v=6pjxyU22e5M&t=344s) 
 
 ## Cách xếp âm dương trên cơ thể
 | Phía dương | Phía âm | Dẫn |
 |---|---|---|
-| Ngoài, biểu | Trong, lý | [B6 13:25](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=805s)  |
-| Lưng | Bụng (theo thầy, ở nữ thì ngực thuộc dương, lưng thuộc âm) | [B6 13:25](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=805s)  |
-| Trên hoành cách: tâm, phế | Dưới hoành cách: can, tỳ, thận | [B6 21:17](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=1277s)  |
-| Sáu phủ | Năm tạng | [B6 15:31](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=931s)  |
-| Bộ thốn | Bộ xích (bộ quan là ranh giới) | [B6 23:10](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=1390s) [B3 28:05](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1685s)  |
-| Bệnh mùa hạ, thu | Bệnh mùa đông, xuân | [B6 16:31](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=991s)  |
-| Bệnh lồi ra, giọng to, dễ chữa | Bệnh lõm vào, hụt hơi, khó chữa | [B22 21:06](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=1266s)  |
-| Mạch phù, hoạt | Mạch trầm, sáp | [B10 13:06](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=786s)  |
+| Ngoài, biểu | Trong, lý | [Bài 6 · 13:25](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=805s)  |
+| Lưng | Bụng (theo thầy, ở nữ thì ngực thuộc dương, lưng thuộc âm) | [Bài 6 · 13:25](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=805s)  |
+| Trên hoành cách: tâm, phế | Dưới hoành cách: can, tỳ, thận | [Bài 6 · 21:17](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=1277s)  |
+| Sáu phủ | Năm tạng | [Bài 6 · 15:31](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=931s)  |
+| Bộ thốn | Bộ xích (bộ quan là ranh giới) | [Bài 6 · 23:10](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=1390s) [Bài 3 · 28:05](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1685s)  |
+| Bệnh mùa hạ, thu | Bệnh mùa đông, xuân | [Bài 6 · 16:31](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=991s)  |
+| Bệnh lồi ra, giọng to, dễ chữa | Bệnh lõm vào, hụt hơi, khó chữa | [Bài 22 · 21:06](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=1266s)  |
+| Mạch phù, hoạt | Mạch trầm, sáp | [Bài 10 · 13:06](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=786s)  |
 
-- Riêng năm tạng: tâm là dương trong dương, phế là dương trong âm, thận là âm trong âm, can là âm trong dương, tỳ là chí âm. [B6 22:00](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=1320s) 
+- Riêng năm tạng: tâm là dương trong dương, phế là dương trong âm, thận là âm trong âm, can là âm trong dương, tỳ là chí âm. [Bài 6 · 22:00](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=1320s) 
 
 ## Bốn quan hệ
-- **Nương tựa:** âm ở trong nuôi và giữ dương; dương ở ngoài canh giữ cho âm. Hư bên nào cũng hại. [B3 24:22](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1462s) [B9 20:19](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=1219s) [B13 00:51](https://www.youtube.com/watch?v=4UdswqON8dw&t=51s) 
-- **Chế ước:** âm không thắng dương thì mạch gấp, phát cuồng; dương không thắng âm thì khí năm tạng tranh nhau. [B5 10:37](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=637s) 
-- **Tiêu trưởng theo thời:** dương sinh lúc bình minh, thịnh nhất giữa trưa; âm cực thịnh nửa đêm. Đông chí dương bắt đầu sinh, hạ chí âm bắt đầu sinh. [B5 07:09](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=429s) [B24 05:19](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=319s) 
-- **Chuyển hoá khi tới cực:** âm cực sinh dương, dương cực sinh âm; hàn cực sinh nhiệt, nhiệt cực sinh hàn. [B8 03:49](https://www.youtube.com/watch?v=PuLwKal9wlg&t=229s) [B8 04:59](https://www.youtube.com/watch?v=PuLwKal9wlg&t=299s) [B9 00:03](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=3s) 
+- **Nương tựa:** âm ở trong nuôi và giữ dương; dương ở ngoài canh giữ cho âm. Hư bên nào cũng hại. [Bài 3 · 24:22](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1462s) [Bài 9 · 20:19](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=1219s) [Bài 13 · 00:51](https://www.youtube.com/watch?v=4UdswqON8dw&t=51s) 
+- **Chế ước:** âm không thắng dương thì mạch gấp, phát cuồng; dương không thắng âm thì khí năm tạng tranh nhau. [Bài 5 · 10:37](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=637s) 
+- **Tiêu trưởng theo thời:** dương sinh lúc bình minh, thịnh nhất giữa trưa; âm cực thịnh nửa đêm. Đông chí dương bắt đầu sinh, hạ chí âm bắt đầu sinh. [Bài 5 · 07:09](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=429s) [Bài 24 · 05:19](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=319s) 
+- **Chuyển hoá khi tới cực:** âm cực sinh dương, dương cực sinh âm; hàn cực sinh nhiệt, nhiệt cực sinh hàn. [Bài 8 · 03:49](https://www.youtube.com/watch?v=PuLwKal9wlg&t=229s) [Bài 8 · 04:59](https://www.youtube.com/watch?v=PuLwKal9wlg&t=299s) [Bài 9 · 00:03](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=3s) 
 
 ## Khi mất cân bằng
-- Dương thịnh thì nhiệt, âm thịnh thì hàn. [B9 00:03](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=3s) [B9 24:31](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=1471s) 
-- Thanh dương phải ở trên, trọc âm ở dưới; đảo ngược thì tiêu chảy phân sống ở dưới, đầy trướng ở trên. [B8 00:41](https://www.youtube.com/watch?v=PuLwKal9wlg&t=41s) [B8 02:20](https://www.youtube.com/watch?v=PuLwKal9wlg&t=140s) 
-- "Âm bình, dương bí" thì tinh thần yên; âm dương lìa nhau thì tinh khí tuyệt. [B5 16:41](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1001s) 
-- Mạch tràn quá thốn hay quá xích là dấu âm dương chia cách. [B4 00:00](https://www.youtube.com/watch?v=p91sMdfPAoM&t=0s) [B12 00:00](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=0s) 
+- Dương thịnh thì nhiệt, âm thịnh thì hàn. [Bài 9 · 00:03](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=3s) [Bài 9 · 24:31](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=1471s) 
+- Thanh dương phải ở trên, trọc âm ở dưới; đảo ngược thì tiêu chảy phân sống ở dưới, đầy trướng ở trên. [Bài 8 · 00:41](https://www.youtube.com/watch?v=PuLwKal9wlg&t=41s) [Bài 8 · 02:20](https://www.youtube.com/watch?v=PuLwKal9wlg&t=140s) 
+- "Âm bình, dương bí" thì tinh thần yên; âm dương lìa nhau thì tinh khí tuyệt. [Bài 5 · 16:41](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1001s) 
+- Mạch tràn quá thốn hay quá xích là dấu âm dương chia cách. [Bài 4 · 00:00](https://www.youtube.com/watch?v=p91sMdfPAoM&t=0s) [Bài 12 · 00:00](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=0s) 
 
 ## Ứng dụng khi chữa
-- Bệnh ở dương giữ phần âm, bệnh ở âm giữ phần dương để bệnh không lan. [B11 03:08](https://www.youtube.com/watch?v=6pjxyU22e5M&t=188s) 
-- Người giỏi châm "dẫn âm theo dương, dẫn dương theo âm": bên trái bệnh chữa bên phải. [B10 09:54](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=594s) 
-- Theo thầy, muốn hạ cái âm thừa thì nâng dương, giữ vững dương cho âm tự về. [B26 23:04](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1384s) [B26 23:44](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1424s) 
+- Bệnh ở dương giữ phần âm, bệnh ở âm giữ phần dương để bệnh không lan. [Bài 11 · 03:08](https://www.youtube.com/watch?v=6pjxyU22e5M&t=188s) 
+- Người giỏi châm "dẫn âm theo dương, dẫn dương theo âm": bên trái bệnh chữa bên phải. [Bài 10 · 09:54](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=594s) 
+- Theo thầy, muốn hạ cái âm thừa thì nâng dương, giữ vững dương cho âm tự về. [Bài 26 · 23:04](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1384s) [Bài 26 · 23:44](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1424s) 
 
 
 # Ngũ hành và năm tạng
@@ -80,58 +80,56 @@ Thầy theo hướng kinh phương và Thương Hàn Luận, trọng dương kh�
 > Bảng tra tương ứng và các quy tắc sinh khắc dùng trong chẩn trị.
 
 ## Sinh và khắc
-- Tương sinh: mộc sinh hoả, hoả sinh thổ, thổ sinh kim, kim sinh thuỷ, thuỷ sinh mộc. [B1 12:12](https://www.youtube.com/watch?v=aMeQbD65qOI&t=732s) 
-- Tương khắc: mộc khắc thổ, thổ khắc thuỷ, thuỷ khắc hoả, hoả khắc kim, kim khắc mộc. "Khắc" là chế ước để cân bằng, không phải tiêu diệt. [B1 12:12](https://www.youtube.com/watch?v=aMeQbD65qOI&t=732s) [B7 03:58](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=238s) 
-- Khi một hành thái quá, nó "thừa" hành mình khắc và "khinh" ngược hành khắc mình. [B15 00:52](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=52s) 
+- Tương sinh: mộc sinh hoả, hoả sinh thổ, thổ sinh kim, kim sinh thuỷ, thuỷ sinh mộc. [Bài 1 · 12:12](https://www.youtube.com/watch?v=aMeQbD65qOI&t=732s) 
+- Tương khắc: mộc khắc thổ, thổ khắc thuỷ, thuỷ khắc hoả, hoả khắc kim, kim khắc mộc. "Khắc" là chế ước để cân bằng, không phải tiêu diệt. [Bài 1 · 12:12](https://www.youtube.com/watch?v=aMeQbD65qOI&t=732s) [Bài 7 · 03:58](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=238s) 
+- Khi một hành thái quá, nó "thừa" hành mình khắc và "khinh" ngược hành khắc mình. [Bài 15 · 00:52](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=52s) 
 
 ## Bảng tương ứng
-| Mục | Can (Mộc) | Tâm (Hoả) | Tỳ (Thổ) | Phế (Kim) | Thận (Thuỷ) |
-|---|---|---|---|---|---|
-| Phương | Đông | Nam | Trung ương | Tây | Bắc |
-| Mùa | Xuân | Hạ | Trưởng hạ | Thu | Đông |
-| Sắc | Xanh | Đỏ | Vàng | Trắng | Đen |
-| Vị | Chua | Đắng | Ngọt | Cay | Mặn |
-| Khiếu | Mắt | Lưỡi (Nội Kinh còn nói tai) | Miệng | Mũi | Tai; hai đường tiểu, đại tiện |
-| Chủ, vẻ tươi | Gân, móng | Mạch, mặt | Cơ thịt, môi | Da, lông | Xương, tóc |
-| Tàng | Hồn | Thần | Doanh huyết | Phách | Tinh, chí |
-| Tình chí | Giận | Vui | Nhớ nghĩ | Lo buồn | Sợ |
-| Vật nuôi | Gà | Dê | Bò | Ngựa | Heo đen |
-| Ngũ cốc | Lúa mạch | Kê đỏ | Kê vàng | Lúa gạo | Đậu |
-| Quả | Mận | Hạnh | Táo đỏ | Đào | Hạt dẻ |
-| Số | 8 | 7 | 5 | 9 | 1 và 6 (theo Hà đồ) |
-| Âm, mùi | mùi hôi cỏ cây | chuỷ, mùi khét | cung, mùi thơm | thương, mùi tanh | không nêu |
-
-Nguồn của bảng: [B6 25:20](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=1520s) [B7 05:31](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=331s) [B7 14:13](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=853s) [B7 16:34](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=994s) [B7 20:29](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=1229s) [B7 23:07](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=1387s) [B7 26:30](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=1590s) [B15 10:16](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=616s) [B1 22:59](https://www.youtube.com/watch?v=aMeQbD65qOI&t=1379s) 
+| Mục | Can (Mộc) | Tâm (Hoả) | Tỳ (Thổ) | Phế (Kim) | Thận (Thuỷ) | Dẫn |
+|---|---|---|---|---|---|---|
+| Phương | Đông | Nam | Trung ương | Tây | Bắc | [Bài 6 · 26:17](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=1577s)  |
+| Mùa | Xuân | Hạ | Trưởng hạ | Thu | Đông | [Bài 6 · 06:30](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=390s) [Bài 11 · 17:58](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1078s)  |
+| Sắc | Xanh | Đỏ | Vàng | Trắng | Đen | [Bài 6 · 26:51](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=1611s)  |
+| Vị | Chua | Đắng | Ngọt | Cay | Mặn | [Bài 16 · 07:32](https://www.youtube.com/watch?v=_rLorumysZ4&t=452s)  |
+| Khiếu | Mắt | Lưỡi (Nội Kinh còn nói tai) | Miệng | Mũi | Tai; hai đường tiểu, đại tiện | [Bài 7 · 14:13](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=853s) [Bài 7 · 16:34](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=994s)  |
+| Chủ, vẻ tươi | Gân, móng | Mạch, mặt | Cơ thịt, môi | Da, lông | Xương, tóc | [Bài 16 · 02:32](https://www.youtube.com/watch?v=_rLorumysZ4&t=152s) [Bài 15 · 19:20](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=1160s)  |
+| Tàng | Hồn | Thần | Doanh huyết | Phách | Tinh, chí | [Bài 15 · 13:39](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=819s) [Bài 15 · 19:06](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=1146s)  |
+| Tình chí | Giận | Vui | Nhớ nghĩ | Lo buồn | Sợ | [Bài 1 · 22:59](https://www.youtube.com/watch?v=aMeQbD65qOI&t=1379s) [Bài 1 · 24:55](https://www.youtube.com/watch?v=aMeQbD65qOI&t=1495s)  |
+| Vật nuôi | Gà | Dê | Bò | Ngựa | Heo đen | [Bài 7 · 15:03](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=903s) [Bài 7 · 19:13](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=1153s)  |
+| Ngũ cốc | Lúa mạch | Kê đỏ | Kê vàng | Lúa gạo | Đậu | [Bài 7 · 15:03](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=903s) [Bài 7 · 19:13](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=1153s)  |
+| Quả | Mận | Hạnh | Táo đỏ | Đào | Hạt dẻ | [Bài 7 · 26:42](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=1602s)  |
+| Số | 8 | 7 | 5 | 9 | 1 và 6 (theo Hà đồ) | [Bài 7 · 10:10](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=610s) [Bài 7 · 11:48](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=708s)  |
+| Âm, mùi | mùi hôi cỏ cây | chuỷ, mùi khét | cung, mùi thơm | thương, mùi tanh | không nêu | [Bài 7 · 15:45](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=945s) [Bài 7 · 22:33](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=1353s)  |
 
 ## Vẻ tươi và tạng chế ngự
-| Tạng | Hợp với | Tươi ở | Tạng chế nó | Vị ưa |
-|---|---|---|---|---|
-| Tâm | Mạch | Sắc mặt | Thận | Đắng |
-| Phế | Da | Lông | Tâm | Cay |
-| Can | Gân | Móng | Phế | Chua |
-| Tỳ | Thịt | Môi | Can | Ngọt |
-| Thận | Xương | Tóc | Tỳ | Mặn |
+| Tạng | Hợp với | Tươi ở | Tạng chế nó | Vị ưa | Dẫn |
+|---|---|---|---|---|---|
+| Tâm | Mạch | Sắc mặt | Thận | Đắng | [Bài 16 · 02:55](https://www.youtube.com/watch?v=_rLorumysZ4&t=175s) [Bài 16 · 07:32](https://www.youtube.com/watch?v=_rLorumysZ4&t=452s)  |
+| Phế | Da | Lông | Tâm | Cay | [Bài 16 · 02:55](https://www.youtube.com/watch?v=_rLorumysZ4&t=175s) [Bài 16 · 07:32](https://www.youtube.com/watch?v=_rLorumysZ4&t=452s)  |
+| Can | Gân | Móng | Phế | Chua | [Bài 16 · 02:55](https://www.youtube.com/watch?v=_rLorumysZ4&t=175s) [Bài 16 · 07:32](https://www.youtube.com/watch?v=_rLorumysZ4&t=452s)  |
+| Tỳ | Thịt | Môi | Can | Ngọt | [Bài 16 · 03:07](https://www.youtube.com/watch?v=_rLorumysZ4&t=187s) [Bài 16 · 07:51](https://www.youtube.com/watch?v=_rLorumysZ4&t=471s)  |
+| Thận | Xương | Tóc | Tỳ | Mặn | [Bài 16 · 03:07](https://www.youtube.com/watch?v=_rLorumysZ4&t=187s) [Bài 16 · 07:51](https://www.youtube.com/watch?v=_rLorumysZ4&t=471s)  |
 
-Theo thiên Ngũ Tạng Sinh Thành. [B16 02:32](https://www.youtube.com/watch?v=_rLorumysZ4&t=152s) [B16 07:32](https://www.youtube.com/watch?v=_rLorumysZ4&t=452s) 
+Theo thiên Ngũ Tạng Sinh Thành.
 
 ## Năm loại tà (lấy tâm làm ví dụ)
-| Tên | Bệnh đến từ | Quan hệ | Mức |
-|---|---|---|---|
-| Chính tà | Chính tâm | Bản tạng | |
-| Hư tà | Can | Mẹ truyền sang con | |
-| Thực tà | Tỳ | Con truyền ngược lên mẹ | |
-| Vi tà | Phế | Hành bị tâm khắc | Nhẹ |
-| Tặc tà | Thận | Hành khắc tâm | Nặng nhất |
+| Tên | Bệnh đến từ | Quan hệ | Mức | Dẫn |
+|---|---|---|---|---|
+| Chính tà | Chính tâm | Bản tạng | | [Bài 1 · 11:37](https://www.youtube.com/watch?v=aMeQbD65qOI&t=697s)  |
+| Hư tà | Can | Mẹ truyền sang con | | [Bài 1 · 11:53](https://www.youtube.com/watch?v=aMeQbD65qOI&t=713s)  |
+| Thực tà | Tỳ | Con truyền ngược lên mẹ | | [Bài 1 · 12:12](https://www.youtube.com/watch?v=aMeQbD65qOI&t=732s)  |
+| Vi tà | Phế | Hành bị tâm khắc | Nhẹ | [Bài 1 · 13:29](https://www.youtube.com/watch?v=aMeQbD65qOI&t=809s)  |
+| Tặc tà | Thận | Hành khắc tâm | Nặng nhất | [Bài 1 · 14:06](https://www.youtube.com/watch?v=aMeQbD65qOI&t=846s)  |
 
-Theo Nạn Kinh. [B1 10:40](https://www.youtube.com/watch?v=aMeQbD65qOI&t=640s) [B1 13:42](https://www.youtube.com/watch?v=aMeQbD65qOI&t=822s) [B15 04:44](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=284s) 
+Theo Nạn Kinh.
 
 ## Quy tắc chữa theo ngũ hành
-- Thực thì tả con, hư thì bổ mẹ. [B1 14:34](https://www.youtube.com/watch?v=aMeQbD65qOI&t=874s) [B29 00:00](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=0s) 
-- Can thực, phế hư: "tả hoả phương nam, bổ thuỷ phương bắc", thay vì chỉ bồi thổ sinh kim. [B10 16:16](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=976s) [B10 18:21](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=1101s) 
-- Thấy bệnh ở một tạng thì làm mạnh tạng nó sắp khắc: can bệnh trước hết giữ tỳ. [B10 15:19](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=919s) [B29 24:23](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1463s) 
-- Một tạng mất cân bằng thì điều chỉnh qua tạng khắc nó; bệnh theo mùa cũng chữa theo hướng này. [B14 27:57](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=1677s) [B26 00:51](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=51s) 
-- Tình chí chế nhau: buồn chế giận, sợ chế vui, nhớ nghĩ chế sợ. [B9 07:22](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=442s) [B1 24:32](https://www.youtube.com/watch?v=aMeQbD65qOI&t=1472s) 
-- Sắc đổi theo chiều sinh là bệnh lui, theo chiều khắc là bệnh nặng. [B7 00:48](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=48s) [B29 20:07](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1207s) 
+- Thực thì tả con, hư thì bổ mẹ. [Bài 1 · 14:34](https://www.youtube.com/watch?v=aMeQbD65qOI&t=874s) [Bài 29 · 00:00](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=0s) 
+- Can thực, phế hư: "tả hoả phương nam, bổ thuỷ phương bắc", thay vì chỉ bồi thổ sinh kim. [Bài 10 · 16:16](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=976s) [Bài 10 · 18:21](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=1101s) 
+- Thấy bệnh ở một tạng thì làm mạnh tạng nó sắp khắc: can bệnh trước hết giữ tỳ. [Bài 10 · 15:19](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=919s) [Bài 29 · 24:23](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1463s) 
+- Một tạng mất cân bằng thì điều chỉnh qua tạng khắc nó; bệnh theo mùa cũng chữa theo hướng này. [Bài 14 · 27:57](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=1677s) [Bài 26 · 00:51](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=51s) 
+- Tình chí chế nhau: buồn chế giận, sợ chế vui, nhớ nghĩ chế sợ. [Bài 9 · 07:22](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=442s) [Bài 1 · 24:32](https://www.youtube.com/watch?v=aMeQbD65qOI&t=1472s) 
+- Sắc đổi theo chiều sinh là bệnh lui, theo chiều khắc là bệnh nặng. [Bài 7 · 00:48](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=48s) [Bài 29 · 20:07](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1207s) 
 
 
 # Tạng phủ, khí huyết, tân dịch
@@ -141,47 +139,47 @@ Theo Nạn Kinh. [B1 10:40](https://www.youtube.com/watch?v=aMeQbD65qOI&t=640s) 
 ## Mười hai "chức quan"
 | Tạng phủ | Chức quan | Việc phát ra | Dẫn |
 |---|---|---|---|
-| Tâm | Quân chủ | Thần minh | [B14 00:48](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=48s)  |
-| Phế | Tướng phó | Điều tiết | [B14 03:46](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=226s)  |
-| Can | Tướng quân | Mưu lược | [B14 03:46](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=226s)  |
-| Đởm | Trung chính | Quyết đoán | [B14 03:46](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=226s)  |
-| Đản trung (tâm bào) | Thần sứ | Vui mừng | [B14 07:34](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=454s)  |
-| Tỳ vị | Kho lương | Năm vị | [B14 07:34](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=454s)  |
-| Đại trường | Truyền đạo | Biến hoá, bài ra | [B14 07:34](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=454s)  |
-| Tiểu trường | Tiếp nhận | Hoá vật | [B14 07:34](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=454s)  |
-| Thận | Tác cường | Sức khéo | [B14 07:34](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=454s)  |
-| Tam tiêu | Khơi ngòi | Đường nước | [B14 08:10](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=490s)  |
-| Bàng quang | Châu đô | Tàng tân dịch, khí hoá thì tiểu được | [B14 08:10](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=490s)  |
+| Tâm | Quân chủ | Thần minh | [Bài 14 · 00:48](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=48s)  |
+| Phế | Tướng phó | Điều tiết | [Bài 14 · 03:46](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=226s)  |
+| Can | Tướng quân | Mưu lược | [Bài 14 · 03:46](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=226s)  |
+| Đởm | Trung chính | Quyết đoán | [Bài 14 · 03:46](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=226s)  |
+| Đản trung (tâm bào) | Thần sứ | Vui mừng | [Bài 14 · 07:34](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=454s)  |
+| Tỳ vị | Kho lương | Năm vị | [Bài 14 · 07:34](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=454s)  |
+| Đại trường | Truyền đạo | Biến hoá, bài ra | [Bài 14 · 07:34](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=454s)  |
+| Tiểu trường | Tiếp nhận | Hoá vật | [Bài 14 · 07:34](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=454s)  |
+| Thận | Tác cường | Sức khéo | [Bài 14 · 07:34](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=454s)  |
+| Tam tiêu | Khơi ngòi | Đường nước | [Bài 14 · 08:10](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=490s)  |
+| Bàng quang | Châu đô | Tàng tân dịch, khí hoá thì tiểu được | [Bài 14 · 08:10](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=490s)  |
 
-- Tâm sáng thì mười hai quan yên; tâm hư thì đường truyền tắc, hình hại. [B14 10:41](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=641s) [B14 14:29](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=869s) 
+- Tâm sáng thì mười hai quan yên; tâm hư thì đường truyền tắc, hình hại. [Bài 14 · 10:41](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=641s) [Bài 14 · 14:29](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=869s) 
 
 ## Tạng, phủ và phủ kỳ hằng
 | Nhóm | Gồm | Đặc tính | Dẫn |
 |---|---|---|---|
-| Năm tạng | Can, tâm, tỳ, phế, thận | Tàng tinh khí: đầy mà không được kết thực | [B13 10:09](https://www.youtube.com/watch?v=4UdswqON8dw&t=609s) [B18 23:44](https://www.youtube.com/watch?v=2znAXUz6QoE&t=1424s)  |
-| Phủ truyền hoá | Vị, đại trường, tiểu trường, tam tiêu, bàng quang | Tả mà không tàng: thực mà không được đầy | [B18 19:26](https://www.youtube.com/watch?v=2znAXUz6QoE&t=1166s)  |
-| Phủ kỳ hằng | Não, tủy, xương, mạch, đởm, bào cung | Tàng mà không tả | [B18 15:36](https://www.youtube.com/watch?v=2znAXUz6QoE&t=936s)  |
+| Năm tạng | Can, tâm, tỳ, phế, thận | Tàng tinh khí: đầy mà không được kết thực | [Bài 13 · 10:09](https://www.youtube.com/watch?v=4UdswqON8dw&t=609s) [Bài 18 · 23:44](https://www.youtube.com/watch?v=2znAXUz6QoE&t=1424s)  |
+| Phủ truyền hoá | Vị, đại trường, tiểu trường, tam tiêu, bàng quang | Tả mà không tàng: thực mà không được đầy | [Bài 18 · 19:26](https://www.youtube.com/watch?v=2znAXUz6QoE&t=1166s)  |
+| Phủ kỳ hằng | Não, tủy, xương, mạch, đởm, bào cung | Tàng mà không tả | [Bài 18 · 15:36](https://www.youtube.com/watch?v=2znAXUz6QoE&t=936s)  |
 
-- Tạng và phủ đi cặp biểu lý; xem phủ biết tạng. Chữa tạng thường kèm thông đại tiện. [B5 12:16](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=736s) [B18 20:25](https://www.youtube.com/watch?v=2znAXUz6QoE&t=1225s) 
+- Tạng và phủ đi cặp biểu lý; xem phủ biết tạng. Chữa tạng thường kèm thông đại tiện. [Bài 5 · 12:16](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=736s) [Bài 18 · 20:25](https://www.youtube.com/watch?v=2znAXUz6QoE&t=1225s) 
 
 ## Đặc điểm từng tạng
-- **Tâm:** gốc sự sống, nơi biến hoá của thần, thông mùa hạ; ưa mát, ghét nóng. Thần của tâm bắt rễ từ thận thuỷ. [B15 10:16](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=616s) [B17 07:41](https://www.youtube.com/watch?v=DEj-blPPX08&t=461s) [B14 01:34](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=94s) 
-- **Phế:** gốc của khí, tàng phách, ưa ấm và khô ráo vừa phải, chủ giáng khí xuống thận. [B15 13:39](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=819s) [B18 02:09](https://www.youtube.com/watch?v=2znAXUz6QoE&t=129s) [B17 17:37](https://www.youtube.com/watch?v=DEj-blPPX08&t=1057s) 
-- **Can:** tàng huyết và hồn, chủ gân; ngủ thì huyết về can; cần được sơ thông. [B17 00:00](https://www.youtube.com/watch?v=DEj-blPPX08&t=0s) [B17 01:48](https://www.youtube.com/watch?v=DEj-blPPX08&t=108s) [B7 08:57](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=537s) 
-- **Tỳ:** gốc hậu thiên, ở trung ương nuôi bốn tạng, chủ cơ thịt và tứ chi, trị được thuỷ. [B9 16:21](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=981s) [B29 14:36](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=876s) [B13 14:26](https://www.youtube.com/watch?v=4UdswqON8dw&t=866s) 
-- **Thận:** gốc tiên thiên, tàng tinh, chủ xương tủy và răng tóc, quyết định tuổi thọ. [B2 23:27](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1407s) [B15 15:53](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=953s) [B9 27:34](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=1654s) 
+- **Tâm:** gốc sự sống, nơi biến hoá của thần, thông mùa hạ; ưa mát, ghét nóng. Thần của tâm bắt rễ từ thận thuỷ. [Bài 15 · 10:16](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=616s) [Bài 17 · 07:41](https://www.youtube.com/watch?v=DEj-blPPX08&t=461s) [Bài 14 · 01:34](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=94s) 
+- **Phế:** gốc của khí, tàng phách, ưa ấm và khô ráo vừa phải, chủ giáng khí xuống thận. [Bài 15 · 13:39](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=819s) [Bài 18 · 02:09](https://www.youtube.com/watch?v=2znAXUz6QoE&t=129s) [Bài 17 · 17:37](https://www.youtube.com/watch?v=DEj-blPPX08&t=1057s) 
+- **Can:** tàng huyết và hồn, chủ gân; ngủ thì huyết về can; cần được sơ thông. [Bài 17 · 00:00](https://www.youtube.com/watch?v=DEj-blPPX08&t=0s) [Bài 17 · 01:48](https://www.youtube.com/watch?v=DEj-blPPX08&t=108s) [Bài 7 · 08:57](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=537s) 
+- **Tỳ:** gốc hậu thiên, ở trung ương nuôi bốn tạng, chủ cơ thịt và tứ chi, trị được thuỷ. [Bài 9 · 16:21](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=981s) [Bài 29 · 14:36](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=876s) [Bài 13 · 14:26](https://www.youtube.com/watch?v=4UdswqON8dw&t=866s) 
+- **Thận:** gốc tiên thiên, tàng tinh, chủ xương tủy và răng tóc, quyết định tuổi thọ. [Bài 2 · 23:27](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1407s) [Bài 15 · 15:53](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=953s) [Bài 9 · 27:34](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=1654s) 
 
 ## Tam tiêu và hoành cách
-- Tam tiêu là hệ màng mỡ xuất phát giữa hai thận: trên hoành cách là thượng tiêu, đến rốn là trung tiêu, dưới rốn là hạ tiêu. Màng mỡ do tỳ cung cấp. [B14 08:42](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=522s) 
-- Hoành cách là ranh giới thanh và trọc; trọc khí vượt lên thì sinh đau đầu, mê loạn. [B6 17:28](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=1048s) [B23 14:27](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=867s) 
+- Tam tiêu là hệ màng mỡ xuất phát giữa hai thận: trên hoành cách là thượng tiêu, đến rốn là trung tiêu, dưới rốn là hạ tiêu. Màng mỡ do tỳ cung cấp. [Bài 14 · 08:42](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=522s) 
+- Hoành cách là ranh giới thanh và trọc; trọc khí vượt lên thì sinh đau đầu, mê loạn. [Bài 6 · 17:28](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=1048s) [Bài 23 · 14:27](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=867s) 
 
 ## Đường đi của nước, khí và huyết
-- Hoả của tâm xuống tiểu trường, chưng nước trong thức ăn; hơi qua đại trường lên phế thành tân dịch nuôi da lông. [B4 09:48](https://www.youtube.com/watch?v=p91sMdfPAoM&t=588s) [B23 17:43](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=1063s) 
-- Phế đưa nước xuống thận; phần đục xuống bàng quang, khí hoá lần nữa rồi phần trong về can. [B12 08:44](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=524s) [B12 10:16](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=616s) [B8 15:19](https://www.youtube.com/watch?v=PuLwKal9wlg&t=919s) 
-- Mồ hôi và nước tiểu cùng nguồn; giữ được chúng là nhờ dương khí. [B23 17:43](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=1063s) [B23 21:40](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=1300s) 
-- Huyết ở trong mạch nhờ dương khí cố giữ; âm dương mất hoà thì huyết thoát. [B26 17:53](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1073s) [B29 07:22](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=442s) 
-- Vị là nguồn nuôi sáu phủ; khí vị hiện ở cổ tay (kinh thái âm phế) nên bắt mạch ở đó biết được năm tạng. [B18 25:30](https://www.youtube.com/watch?v=2znAXUz6QoE&t=1530s) 
-- Phủ lo xả, tạng lo giữ; cả hai đều chạy bằng dương khí. [B5 04:08](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=248s) 
+- Hoả của tâm xuống tiểu trường, chưng nước trong thức ăn; hơi qua đại trường lên phế thành tân dịch nuôi da lông. [Bài 4 · 09:48](https://www.youtube.com/watch?v=p91sMdfPAoM&t=588s) [Bài 23 · 17:43](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=1063s) 
+- Phế đưa nước xuống thận; phần đục xuống bàng quang, khí hoá lần nữa rồi phần trong về can. [Bài 12 · 08:44](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=524s) [Bài 12 · 10:16](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=616s) [Bài 8 · 15:19](https://www.youtube.com/watch?v=PuLwKal9wlg&t=919s) 
+- Mồ hôi và nước tiểu cùng nguồn; giữ được chúng là nhờ dương khí. [Bài 23 · 17:43](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=1063s) [Bài 23 · 21:40](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=1300s) 
+- Huyết ở trong mạch nhờ dương khí cố giữ; âm dương mất hoà thì huyết thoát. [Bài 26 · 17:53](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1073s) [Bài 29 · 07:22](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=442s) 
+- Vị là nguồn nuôi sáu phủ; khí vị hiện ở cổ tay (kinh thái âm phế) nên bắt mạch ở đó biết được năm tạng. [Bài 18 · 25:30](https://www.youtube.com/watch?v=2znAXUz6QoE&t=1530s) 
+- Phủ lo xả, tạng lo giữ; cả hai đều chạy bằng dương khí. [Bài 5 · 04:08](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=248s) 
 
 
 # Kinh lạc và huyệt
@@ -189,54 +187,54 @@ Theo Nạn Kinh. [B1 10:40](https://www.youtube.com/watch?v=aMeQbD65qOI&t=640s) 
 > Ba âm ba dương, đường truyền bệnh và dấu hiệu kinh khí cạn.
 
 ## Khai, hợp, khu
-| Vai trò | Ba kinh dương | Ba kinh âm |
-|---|---|---|
-| Mở ra | Thái dương | Thái âm |
-| Đóng lại | Dương minh | Quyết âm |
-| Bản lề | Thiếu dương | Thiếu âm |
+| Vai trò | Ba kinh dương | Ba kinh âm | Dẫn |
+|---|---|---|---|
+| Mở ra | Thái dương | Thái âm | [Bài 11 · 10:15](https://www.youtube.com/watch?v=6pjxyU22e5M&t=615s) [Bài 11 · 13:14](https://www.youtube.com/watch?v=6pjxyU22e5M&t=794s)  |
+| Đóng lại | Dương minh | Quyết âm | [Bài 11 · 11:04](https://www.youtube.com/watch?v=6pjxyU22e5M&t=664s) [Bài 11 · 13:14](https://www.youtube.com/watch?v=6pjxyU22e5M&t=794s)  |
+| Bản lề | Thiếu dương | Thiếu âm | [Bài 11 · 10:39](https://www.youtube.com/watch?v=6pjxyU22e5M&t=639s) [Bài 11 · 13:14](https://www.youtube.com/watch?v=6pjxyU22e5M&t=794s)  |
 
-- Ví như ngày sống: sáng mở mắt, ngày hoạt động, tối khép mắt. Mỗi bộ ba phối hợp thành một khối. [B11 10:15](https://www.youtube.com/watch?v=6pjxyU22e5M&t=615s) [B11 12:45](https://www.youtube.com/watch?v=6pjxyU22e5M&t=765s) 
-- Khi bệnh: mở mắt không khép được là chuyện của dương minh, mở không ra là thái dương. Mồ hôi cũng đóng mở theo ba kinh này. [B12 03:59](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=239s) [B18 08:00](https://www.youtube.com/watch?v=2znAXUz6QoE&t=480s) 
+- Ví như ngày sống: sáng mở mắt, ngày hoạt động, tối khép mắt. Mỗi bộ ba phối hợp thành một khối. [Bài 11 · 10:15](https://www.youtube.com/watch?v=6pjxyU22e5M&t=615s) [Bài 11 · 12:45](https://www.youtube.com/watch?v=6pjxyU22e5M&t=765s) 
+- Khi bệnh: mở mắt không khép được là chuyện của dương minh, mở không ra là thái dương. Mồ hôi cũng đóng mở theo ba kinh này. [Bài 12 · 03:59](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=239s) [Bài 18 · 08:00](https://www.youtube.com/watch?v=2znAXUz6QoE&t=480s) 
 
 ## Đường truyền bệnh qua các kinh
-- Tà vào trước ở thái dương (biểu): cứng gáy, đau lưng, lúc rét lúc nóng. [B12 04:49](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=289s) 
-- Từ thái dương, bệnh vào dương minh thì thuần nhiệt và dừng ở đó; vào thiếu dương thì còn có thể xuống kinh âm. [B12 05:35](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=335s) 
-- Nhị dương bệnh phát ở tâm tỳ (huyết hư); các cặp kinh cùng bệnh sinh chứng riêng. [B12 07:37](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=457s) [B12 22:33](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=1353s) 
+- Tà vào trước ở thái dương (biểu): cứng gáy, đau lưng, lúc rét lúc nóng. [Bài 12 · 04:49](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=289s) 
+- Từ thái dương, bệnh vào dương minh thì thuần nhiệt và dừng ở đó; vào thiếu dương thì còn có thể xuống kinh âm. [Bài 12 · 05:35](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=335s) 
+- Nhị dương bệnh phát ở tâm tỳ (huyết hư); các cặp kinh cùng bệnh sinh chứng riêng. [Bài 12 · 07:37](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=457s) [Bài 12 · 22:33](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=1353s) 
 
 ## So mạch nhân nghinh với thốn khẩu
-| Lớn hơn | Nhân nghinh (cổ) lớn: bệnh ở | Thốn khẩu lớn: bệnh ở |
-|---|---|---|
-| 1 lần | Thiếu dương | Quyết âm |
-| 2 lần | Thái dương | Thiếu âm |
-| 3 lần | Dương minh | Thái âm |
-| Từ 4 lần | Cách dương | Quan âm |
+| Lớn hơn | Nhân nghinh (cổ) lớn: bệnh ở | Thốn khẩu lớn: bệnh ở | Dẫn |
+|---|---|---|---|
+| 1 lần | Thiếu dương | Quyết âm | [Bài 15 · 21:43](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=1303s) [Bài 15 · 22:02](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=1322s)  |
+| 2 lần | Thái dương | Thiếu âm | [Bài 15 · 21:43](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=1303s) [Bài 15 · 22:02](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=1322s)  |
+| 3 lần | Dương minh | Thái âm | [Bài 15 · 21:43](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=1303s) [Bài 15 · 22:02](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=1322s)  |
+| Từ 4 lần | Cách dương | Quan âm | [Bài 15 · 21:43](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=1303s) [Bài 15 · 22:02](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=1322s)  |
 
-Cả hai cùng gấp bốn là quan cách, rất nguy. [B15 21:43](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=1303s) 
+Cả hai cùng gấp bốn là quan cách, rất nguy. [Bài 15 · 21:43](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=1303s) 
 
 ## Khí của người theo tháng âm lịch
-| Tháng | 1, 2 | 3, 4 | 5, 6 | 7, 8 | 9, 10 | 11, 12 |
-|---|---|---|---|---|---|---|
-| Khí ở | Can | Tỳ | Đầu | Phế | Tâm | Thận |
+| Tháng | 1, 2 | 3, 4 | 5, 6 | 7, 8 | 9, 10 | 11, 12 | Dẫn |
+|---|---|---|---|---|---|---|---|
+| Khí ở | Can | Tỳ | Đầu | Phế | Tâm | Thận | [Bài 21 · 09:36](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=576s) [Bài 21 · 10:58](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=658s)  |
 
-Theo thiên Chẩn Yếu Kinh Chung. [B21 09:09](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=549s) 
+Theo thiên Chẩn Yếu Kinh Chung.
 
 ## Dấu hiệu kinh khí tuyệt
 | Kinh | Dấu hiệu | Dẫn |
 |---|---|---|
-| Thái dương | Mắt trợn ngược, người uốn ra sau, mặt trắng, mồ hôi dầu cạn | [B22 01:55](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=115s)  |
-| Thiếu dương | Điếc, khớp rời, mắt đờ; mặt xanh trắng trước khi mất | [B22 04:56](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=296s)  |
-| Dương minh | Miệng mắt động loạn, hay sợ, nói sảng, mặt vàng | [B22 08:31](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=511s)  |
-| Thiếu âm | Mặt đen, răng như dài ra, bụng trướng, đại tiểu tiện bế | [B22 10:08](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=608s)  |
-| Thái âm | Bụng trướng, khó thở, nôn | [B22 10:08](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=608s)  |
-| Quyết âm | Nóng trong, đắng miệng khô họng, lưỡi co, tinh hoàn rút | [B22 13:27](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=807s)  |
+| Thái dương | Mắt trợn ngược, người uốn ra sau, mặt trắng, mồ hôi dầu cạn | [Bài 22 · 01:55](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=115s)  |
+| Thiếu dương | Điếc, khớp rời, mắt đờ; mặt xanh trắng trước khi mất | [Bài 22 · 04:56](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=296s)  |
+| Dương minh | Miệng mắt động loạn, hay sợ, nói sảng, mặt vàng | [Bài 22 · 08:31](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=511s)  |
+| Thiếu âm | Mặt đen, răng như dài ra, bụng trướng, đại tiểu tiện bế | [Bài 22 · 10:08](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=608s)  |
+| Thái âm | Bụng trướng, khó thở, nôn | [Bài 22 · 10:08](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=608s)  |
+| Quyết âm | Nóng trong, đắng miệng khô họng, lưỡi co, tinh hoàn rút | [Bài 22 · 13:27](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=807s)  |
 
 ## Huyệt được nhắc nhiều
-- 365 huyệt là nơi vệ khí dừng và ngoại tà trú; đau tại huyệt thường còn ở biểu. [B17 12:27](https://www.youtube.com/watch?v=DEj-blPPX08&t=747s) [B20 04:23](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=263s) 
-- Hợp cốc cùng thái xung để "mở tứ quan". [B17 11:47](https://www.youtube.com/watch?v=DEj-blPPX08&t=707s) 
-- Túc tam lý: cứu để giữ vị khí khi bắt đầu suy. [B2 15:21](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=921s) 
-- Quan nguyên, trung cực: cứu khi bụng dưới lạnh. [B18 06:28](https://www.youtube.com/watch?v=2znAXUz6QoE&t=388s) 
-- Bát tà, bát phong ở kẽ ngón tay, chân: chỗ khí tụ. [B16 20:02](https://www.youtube.com/watch?v=_rLorumysZ4&t=1202s) 
-- Thái xung, xung dương, thái khê: ba nơi bắt mạch ở chân. [B2 02:16](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=136s) 
+- 365 huyệt là nơi vệ khí dừng và ngoại tà trú; đau tại huyệt thường còn ở biểu. [Bài 17 · 12:27](https://www.youtube.com/watch?v=DEj-blPPX08&t=747s) [Bài 20 · 04:23](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=263s) 
+- Hợp cốc cùng thái xung để "mở tứ quan". [Bài 17 · 11:47](https://www.youtube.com/watch?v=DEj-blPPX08&t=707s) 
+- Túc tam lý: cứu để giữ vị khí khi bắt đầu suy. [Bài 2 · 15:21](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=921s) 
+- Quan nguyên, trung cực: cứu khi bụng dưới lạnh. [Bài 18 · 06:28](https://www.youtube.com/watch?v=2znAXUz6QoE&t=388s) 
+- Bát tà, bát phong ở kẽ ngón tay, chân: chỗ khí tụ. [Bài 16 · 20:02](https://www.youtube.com/watch?v=_rLorumysZ4&t=1202s) 
+- Thái xung, xung dương, thái khê: ba nơi bắt mạch ở chân. [Bài 2 · 02:16](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=136s) 
 
 
 # Nguyên nhân và đường đi của bệnh
@@ -244,138 +242,130 @@ Theo thiên Chẩn Yếu Kinh Chung. [B21 09:09](https://www.youtube.com/watch?v
 > Tà bên ngoài, tình chí bên trong, ăn uống, lao lực và cách bệnh truyền biến.
 
 ## Hai nguồn gốc
-- Ngoài là sáu khí của trời (phong, hàn, thử, thấp, táo, hoả); trong là tình chí. [B9 06:19](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=379s) 
-- Tà lọt vào chỗ đang hư, nhất là khi tinh thần bất ổn gặp thời tiết bất thường. [B3 17:10](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1030s) 
-- Tà của trời hại tạng, đồ ăn lạnh nóng bẩn hại phủ, thấp của đất hại da thịt gân mạch. [B10 09:10](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=550s) 
+- Ngoài là sáu khí của trời (phong, hàn, thử, thấp, táo, hoả); trong là tình chí. [Bài 9 · 06:19](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=379s) 
+- Tà lọt vào chỗ đang hư, nhất là khi tinh thần bất ổn gặp thời tiết bất thường. [Bài 3 · 17:10](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1030s) 
+- Tà của trời hại tạng, đồ ăn lạnh nóng bẩn hại phủ, thấp của đất hại da thịt gân mạch. [Bài 10 · 09:10](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=550s) 
 
 ## Ngoại tà
-- Phong là đầu mối trăm bệnh và biểu hiện bằng "động": run, lắc, đảo mắt. [B5 01:34](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=94s) [B9 03:53](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=233s) 
+- Phong là đầu mối trăm bệnh và biểu hiện bằng "động": run, lắc, đảo mắt. [Bài 5 · 01:34](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=94s) [Bài 9 · 03:53](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=233s) 
 | Tà thịnh | Biểu hiện | Dẫn |
 |---|---|---|
-| Phong | Động, co, run | [B9 02:14](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=134s)  |
-| Nhiệt | Sưng, đỏ | [B9 02:14](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=134s)  |
-| Táo | Khô | [B9 02:14](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=134s)  |
-| Hàn | Phù, trệ, nhợt | [B9 02:14](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=134s)  |
-| Thấp | Tiêu chảy, nặng nề | [B9 02:14](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=134s) [B4 14:33](https://www.youtube.com/watch?v=p91sMdfPAoM&t=873s)  |
+| Phong | Động, co, run | [Bài 9 · 02:14](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=134s)  |
+| Nhiệt | Sưng, đỏ | [Bài 9 · 02:14](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=134s)  |
+| Táo | Khô | [Bài 9 · 02:14](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=134s)  |
+| Hàn | Phù, trệ, nhợt | [Bài 9 · 02:14](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=134s)  |
+| Thấp | Tiêu chảy, nặng nề | [Bài 9 · 02:14](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=134s) [Bài 4 · 14:33](https://www.youtube.com/watch?v=p91sMdfPAoM&t=873s)  |
 
-- Theo thầy, hàn gây tích tụ, nhiều ung nhọt và khối u có gốc hàn. [B8 07:28](https://www.youtube.com/watch?v=PuLwKal9wlg&t=448s) [B25 28:17](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=1697s) 
+- Theo thầy, hàn gây tích tụ, nhiều ung nhọt và khối u có gốc hàn. [Bài 8 · 07:28](https://www.youtube.com/watch?v=PuLwKal9wlg&t=448s) [Bài 25 · 28:17](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=1697s) 
 
 ## Bệnh mùa này gieo từ mùa trước
-| Mùa nhiễm | Tà | Bệnh phát sau đó |
-|---|---|---|
-| Xuân | Phong | Mùa hạ tiêu chảy |
-| Hạ | Thử | Mùa thu sốt rét, ho |
-| Thu | Thấp | Ho |
-| Đông | Hàn | Mùa xuân bệnh ôn |
+| Mùa nhiễm | Tà | Bệnh phát sau đó | Dẫn |
+|---|---|---|---|
+| Xuân | Phong | Mùa hạ tiêu chảy | [Bài 5 · 18:02](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1082s) [Bài 9 · 11:32](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=692s)  |
+| Hạ | Thử | Mùa thu sốt rét, ho | [Bài 5 · 18:13](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1093s) [Bài 9 · 11:32](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=692s)  |
+| Thu | Thấp | Ho | [Bài 5 · 18:13](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1093s) [Bài 9 · 11:54](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=714s)  |
+| Đông | Hàn | Mùa xuân bệnh ôn | [Bài 5 · 18:25](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1105s) [Bài 26 · 00:00](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=0s)  |
 
-Hai bài nêu chi tiết hơi khác nhau về mùa phát. [B5 18:02](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1082s) [B9 11:22](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=682s) [B26 00:00](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=0s) 
+Hai bài nêu chi tiết hơi khác nhau về mùa phát. [Bài 5 · 18:02](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1082s) [Bài 9 · 11:22](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=682s) [Bài 26 · 00:00](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=0s) 
 
 ## Gió theo mùa vào đâu
-| Mùa | Tạng | Chỗ đau thường gặp |
-|---|---|---|
-| Xuân | Can | Đầu, cổ gáy |
-| Hạ | Tâm | Ngực sườn |
-| Trưởng hạ | Tỳ | Cột sống, tiêu chảy |
-| Thu | Phế | Vai lưng |
-| Đông | Thận | Thắt lưng, khớp tay chân |
-
-[B6 06:01](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=361s) [B6 06:43](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=403s) [B6 07:40](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=460s) 
+| Mùa | Tạng | Chỗ đau thường gặp | Dẫn |
+|---|---|---|---|
+| Xuân | Can | Đầu, cổ gáy | [Bài 6 · 06:30](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=390s) [Bài 6 · 07:51](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=471s)  |
+| Hạ | Tâm | Ngực sườn | [Bài 6 · 06:43](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=403s)  |
+| Trưởng hạ | Tỳ | Cột sống, tiêu chảy | [Bài 6 · 07:23](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=443s) [Bài 6 · 08:33](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=513s)  |
+| Thu | Phế | Vai lưng | [Bài 6 · 06:55](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=415s) [Bài 6 · 08:20](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=500s)  |
+| Đông | Thận | Thắt lưng, khớp tay chân | [Bài 6 · 07:09](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=429s) [Bài 6 · 08:20](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=500s)  |
 
 ## Tình chí
-- Bảy tình đều được có, quá độ mới gây bệnh: giận hại can, vui quá hại tâm, lo hại phế, sợ hại thận. [B1 22:59](https://www.youtube.com/watch?v=aMeQbD65qOI&t=1379s) [B9 07:22](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=442s) 
-- Hỷ nộ hại khí, hàn thử hại hình. [B9 07:22](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=442s) 
-- Giận làm khí huyết dồn lên đầu, có thể ngất. [B4 20:10](https://www.youtube.com/watch?v=p91sMdfPAoM&t=1210s) 
-- Sợ hãi quá độ cũng làm tán thần khí. [B23 11:14](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=674s) 
+- Bảy tình đều được có, quá độ mới gây bệnh: giận hại can, vui quá hại tâm, lo hại phế, sợ hại thận. [Bài 1 · 22:59](https://www.youtube.com/watch?v=aMeQbD65qOI&t=1379s) [Bài 9 · 07:22](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=442s) 
+- Hỷ nộ hại khí, hàn thử hại hình. [Bài 9 · 07:22](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=442s) 
+- Giận làm khí huyết dồn lên đầu, có thể ngất. [Bài 4 · 20:10](https://www.youtube.com/watch?v=p91sMdfPAoM&t=1210s) 
+- Sợ hãi quá độ cũng làm tán thần khí. [Bài 23 · 11:14](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=674s) 
 
 ## Năm vị thái quá
-| Vị | Theo Sinh Khí Thông Thiên | Theo Ngũ Tạng Sinh Thành |
-|---|---|---|
-| Chua | Hại tỳ | Thịt teo, môi vều |
-| Đắng | Tỳ khí khô trệ | Da khô, rụng lông |
-| Ngọt | Hại thận | Đau xương, rụng tóc |
-| Cay | Gân co | Hại gân và móng |
-| Mặn | Hại xương, đè tâm khí | Mạch ngưng, sắc sạm |
-
-[B5 21:06](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1266s) [B16 04:25](https://www.youtube.com/watch?v=_rLorumysZ4&t=265s) 
+| Vị | Theo Sinh Khí Thông Thiên | Theo Ngũ Tạng Sinh Thành | Dẫn |
+|---|---|---|---|
+| Chua | Hại tỳ | Thịt teo, môi vều | [Bài 5 · 21:06](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1266s) [Bài 16 · 05:11](https://www.youtube.com/watch?v=_rLorumysZ4&t=311s)  |
+| Đắng | Tỳ khí khô trệ | Da khô, rụng lông | [Bài 5 · 25:11](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1511s) [Bài 16 · 04:43](https://www.youtube.com/watch?v=_rLorumysZ4&t=283s)  |
+| Ngọt | Hại thận | Đau xương, rụng tóc | [Bài 5 · 23:03](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1383s) [Bài 16 · 05:27](https://www.youtube.com/watch?v=_rLorumysZ4&t=327s)  |
+| Cay | Gân co | Hại gân và móng | [Bài 5 · 25:11](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1511s) [Bài 16 · 05:11](https://www.youtube.com/watch?v=_rLorumysZ4&t=311s)  |
+| Mặn | Hại xương, đè tâm khí | Mạch ngưng, sắc sạm | [Bài 5 · 22:21](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1341s) [Bài 16 · 04:25](https://www.youtube.com/watch?v=_rLorumysZ4&t=265s)  |
 
 ## Lao lực, sinh hoạt
-- Rượu chè, ăn quá no, gắng sức mang nặng, buông thả đều hao chân nguyên. [B1 09:03](https://www.youtube.com/watch?v=aMeQbD65qOI&t=543s) [B5 14:24](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=864s) 
-- Mồ hôi gặp gió, thấp, lạnh sinh tý, rôm, mụn; nằm ngủ trúng gió làm huyết ngưng. [B4 22:25](https://www.youtube.com/watch?v=p91sMdfPAoM&t=1345s) [B17 10:08](https://www.youtube.com/watch?v=DEj-blPPX08&t=608s) [B18 08:00](https://www.youtube.com/watch?v=2znAXUz6QoE&t=480s) 
-- Lao lực quá độ làm dương khí ứ lại. [B4 18:15](https://www.youtube.com/watch?v=p91sMdfPAoM&t=1095s) 
+- Rượu chè, ăn quá no, gắng sức mang nặng, buông thả đều hao chân nguyên. [Bài 1 · 09:03](https://www.youtube.com/watch?v=aMeQbD65qOI&t=543s) [Bài 5 · 14:24](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=864s) 
+- Mồ hôi gặp gió, thấp, lạnh sinh tý, rôm, mụn; nằm ngủ trúng gió làm huyết ngưng. [Bài 4 · 22:25](https://www.youtube.com/watch?v=p91sMdfPAoM&t=1345s) [Bài 17 · 10:08](https://www.youtube.com/watch?v=DEj-blPPX08&t=608s) [Bài 18 · 08:00](https://www.youtube.com/watch?v=2znAXUz6QoE&t=480s) 
+- Lao lực quá độ làm dương khí ứ lại. [Bài 4 · 18:15](https://www.youtube.com/watch?v=p91sMdfPAoM&t=1095s) 
 
 ## Bệnh đi từ nông vào sâu
-- Da lông rồi cơ, gân, phủ; vào tới tạng thì nguy gấp bội. [B10 05:50](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=350s) [B10 08:22](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=502s) 
-- Truyền theo đường tương khắc; đã khắp năm tạng thì không cứu được. [B29 24:23](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1463s) [B29 20:51](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1251s) 
-- Sắc và mạch cho biết bệnh mới hay lâu. [B26 03:49](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=229s) 
+- Da lông rồi cơ, gân, phủ; vào tới tạng thì nguy gấp bội. [Bài 10 · 05:50](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=350s) [Bài 10 · 08:22](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=502s) 
+- Truyền theo đường tương khắc; đã khắp năm tạng thì không cứu được. [Bài 29 · 24:23](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1463s) [Bài 29 · 20:51](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1251s) 
+- Sắc và mạch cho biết bệnh mới hay lâu. [Bài 26 · 03:49](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=229s) 
 
 
 # Nhìn, nghe, hỏi
 
 > Vọng, văn, vấn: xem thần, sắc, mắt, nghe tiếng, hỏi giấc mộng và sinh hoạt.
 
-- Thứ bậc: nhìn mà biết là thần, nghe là thánh, hỏi là công, bắt mạch là xảo. [B26 21:34](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1294s) 
+- Thứ bậc: nhìn mà biết là thần, nghe là thánh, hỏi là công, bắt mạch là xảo. [Bài 26 · 21:34](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1294s) 
 
 ## Xem thần
-- Còn thần dễ chữa, mất thần khó chữa; xem trước hết ở ánh mắt. [B19 23:21](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=1401s) [B23 10:23](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=623s) 
-- Dấu suy kiệt: đầu gục mắt đờ, nhô vai mà thở, lưng không xoay, gối không co duỗi, đứng không vững. [B23 23:07](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=1387s) [B23 24:51](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=1491s) 
-- Khoẻ lại đột ngột ở người bệnh nặng có thể là "hồi quang phản chiếu". [B22 08:31](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=511s) [B28 00:00](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=0s) 
+- Còn thần dễ chữa, mất thần khó chữa; xem trước hết ở ánh mắt. [Bài 19 · 23:21](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=1401s) [Bài 23 · 10:23](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=623s) 
+- Dấu suy kiệt: đầu gục mắt đờ, nhô vai mà thở, lưng không xoay, gối không co duỗi, đứng không vững. [Bài 23 · 23:07](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=1387s) [Bài 23 · 24:51](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=1491s) 
+- Khoẻ lại đột ngột ở người bệnh nặng có thể là "hồi quang phản chiếu". [Bài 22 · 08:31](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=511s) [Bài 28 · 00:00](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=0s) 
 
 ## Xem sắc
-- Xanh, đen chủ đau; đỏ, vàng chủ nhiệt; trắng chủ hàn. [B7 00:48](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=48s) 
-- Màu nào cũng phải ánh nhuận; khô tối là sắc xấu. [B18 00:03](https://www.youtube.com/watch?v=2znAXUz6QoE&t=3s) [B23 06:31](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=391s) 
+- Xanh, đen chủ đau; đỏ, vàng chủ nhiệt; trắng chủ hàn. [Bài 7 · 00:48](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=48s) 
+- Màu nào cũng phải ánh nhuận; khô tối là sắc xấu. [Bài 18 · 00:03](https://www.youtube.com/watch?v=2znAXUz6QoE&t=3s) [Bài 23 · 06:31](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=391s) 
 
-| Sắc | Còn sống: tươi như | Nguy: giống như | 
-|---|---|---|
-| Xanh | Lông chim trả | Cỏ khô |
-| Đỏ | Mào gà | Máu đọng |
-| Vàng | Gạch cua | Chỉ thực |
-| Trắng | Mỡ lợn | Xương khô |
-| Đen | Lông quạ | Than muội |
+| Sắc | Còn sống: tươi như | Nguy: giống như | Dẫn |
+|---|---|---|---|
+| Xanh | Lông chim trả | Cỏ khô | [Bài 16 · 09:43](https://www.youtube.com/watch?v=_rLorumysZ4&t=583s) [Bài 16 · 10:34](https://www.youtube.com/watch?v=_rLorumysZ4&t=634s)  |
+| Đỏ | Mào gà | Máu đọng | [Bài 16 · 09:43](https://www.youtube.com/watch?v=_rLorumysZ4&t=583s) [Bài 16 · 10:34](https://www.youtube.com/watch?v=_rLorumysZ4&t=634s)  |
+| Vàng | Gạch cua | Chỉ thực | [Bài 16 · 09:43](https://www.youtube.com/watch?v=_rLorumysZ4&t=583s) [Bài 16 · 10:47](https://www.youtube.com/watch?v=_rLorumysZ4&t=647s)  |
+| Trắng | Mỡ lợn | Xương khô | [Bài 16 · 09:43](https://www.youtube.com/watch?v=_rLorumysZ4&t=583s) [Bài 16 · 10:47](https://www.youtube.com/watch?v=_rLorumysZ4&t=647s)  |
+| Đen | Lông quạ | Than muội | [Bài 16 · 09:43](https://www.youtube.com/watch?v=_rLorumysZ4&t=583s) [Bài 16 · 10:47](https://www.youtube.com/watch?v=_rLorumysZ4&t=647s)  |
 
-Chỗ sắc vàng, lời đọc trong video nghe như "đá từ thạch"; nguyên văn thiên Ngũ Tạng Sinh Thành là chỉ thực (枳實). [B16 09:43](https://www.youtube.com/watch?v=_rLorumysZ4&t=583s) [B16 10:34](https://www.youtube.com/watch?v=_rLorumysZ4&t=634s) 
+Chỗ sắc vàng, lời đọc trong video nghe như "đá từ thạch"; nguyên văn thiên Ngũ Tạng Sinh Thành là chỉ thực (枳實). [Bài 16 · 09:43](https://www.youtube.com/watch?v=_rLorumysZ4&t=583s) [Bài 16 · 10:34](https://www.youtube.com/watch?v=_rLorumysZ4&t=634s) 
 
-- Đúng mùa thấy đúng sắc là thường; thấy sắc của hành khắc là nặng. [B7 03:58](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=238s) [B23 08:54](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=534s) 
-- Còn sắc vàng nhuận của vị khí thì chưa chết. [B18 10:07](https://www.youtube.com/watch?v=2znAXUz6QoE&t=607s) 
-- Sắc bệnh nhạt chữa khoảng 10 ngày, đậm 21 ngày, rất đậm cả trăm ngày. Sắc đi lên là nặng thêm, đi xuống là lui. [B20 17:45](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=1065s) [B20 24:54](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=1494s) 
-- Mặt sưng thuộc phong, chân sưng thuộc thuỷ; bọng mắt như tằm nằm là ứ nước. [B28 04:36](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=276s) [B28 08:07](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=487s) 
+- Đúng mùa thấy đúng sắc là thường; thấy sắc của hành khắc là nặng. [Bài 7 · 03:58](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=238s) [Bài 23 · 08:54](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=534s) 
+- Còn sắc vàng nhuận của vị khí thì chưa chết. [Bài 18 · 10:07](https://www.youtube.com/watch?v=2znAXUz6QoE&t=607s) 
+- Sắc bệnh nhạt chữa khoảng 10 ngày, đậm 21 ngày, rất đậm cả trăm ngày. Sắc đi lên là nặng thêm, đi xuống là lui. [Bài 20 · 17:45](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=1065s) [Bài 20 · 24:54](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=1494s) 
+- Mặt sưng thuộc phong, chân sưng thuộc thuỷ; bọng mắt như tằm nằm là ứ nước. [Bài 28 · 04:36](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=276s) [Bài 28 · 08:07](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=487s) 
 
 ## Xem mắt, tay và các phần khác
-| Vùng ở mắt | Thuộc |
-|---|---|
-| Đồng tử | Thận |
-| Vòng quanh đồng tử | Tỳ |
-| Vòng ngoài | Can |
-| Lòng trắng | Phế |
-| Khoé trong | Tâm |
+| Vùng ở mắt | Thuộc | Dẫn |
+|---|---|---|
+| Đồng tử | Thận | [Bài 16 · 13:42](https://www.youtube.com/watch?v=_rLorumysZ4&t=822s)  |
+| Vòng quanh đồng tử | Tỳ | [Bài 16 · 14:15](https://www.youtube.com/watch?v=_rLorumysZ4&t=855s)  |
+| Vòng ngoài | Can | [Bài 16 · 14:34](https://www.youtube.com/watch?v=_rLorumysZ4&t=874s)  |
+| Lòng trắng | Phế | [Bài 16 · 15:09](https://www.youtube.com/watch?v=_rLorumysZ4&t=909s)  |
+| Khoé trong | Tâm | [Bài 16 · 17:55](https://www.youtube.com/watch?v=_rLorumysZ4&t=1075s)  |
 
-[B16 12:43](https://www.youtube.com/watch?v=_rLorumysZ4&t=763s) [B16 17:44](https://www.youtube.com/watch?v=_rLorumysZ4&t=1064s) 
-
-- Chiếu đèn mà đồng tử không co là dấu nguy kịch. [B16 16:11](https://www.youtube.com/watch?v=_rLorumysZ4&t=971s) 
-- Lòng bàn tay hồng nhạt là thường; đỏ sẫm gợi bệnh ở can. [B13 04:30](https://www.youtube.com/watch?v=4UdswqON8dw&t=270s) 
-- Quanh rốn có động khí: trái thuộc can, dưới thuộc tâm, phải thuộc phế, trên thuộc thận. [B9 03:01](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=181s) 
+- Chiếu đèn mà đồng tử không co là dấu nguy kịch. [Bài 16 · 16:11](https://www.youtube.com/watch?v=_rLorumysZ4&t=971s) 
+- Lòng bàn tay hồng nhạt là thường; đỏ sẫm gợi bệnh ở can. [Bài 13 · 04:30](https://www.youtube.com/watch?v=4UdswqON8dw&t=270s) 
+- Quanh rốn có động khí: trái thuộc can, dưới thuộc tâm, phải thuộc phế, trên thuộc thận. [Bài 9 · 03:01](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=181s) 
 
 ## Nghe
-- Tiếng phát từ đan điền là trung khí thông; tiếng nông, trầm đục là khí tắc. [B23 12:53](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=773s) 
-- Nói lặp đi lặp lại là khí bị đoạt; nói bậy, cuồng loạn là thần trí rối. [B23 14:27](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=867s) 
-- Nghe tiếng tiểu yếu cũng biết khí hoá kém. [B12 10:16](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=616s) 
+- Tiếng phát từ đan điền là trung khí thông; tiếng nông, trầm đục là khí tắc. [Bài 23 · 12:53](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=773s) 
+- Nói lặp đi lặp lại là khí bị đoạt; nói bậy, cuồng loạn là thần trí rối. [Bài 23 · 14:27](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=867s) 
+- Nghe tiếng tiểu yếu cũng biết khí hoá kém. [Bài 12 · 10:16](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=616s) 
 
 ## Hỏi
-- Hỏi đại tiểu tiện, ăn ngủ, tình chí, nếp sống. [B18 28:04](https://www.youtube.com/watch?v=2znAXUz6QoE&t=1684s) [B19 21:19](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=1279s) [B7 23:07](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=1387s) 
-- Hỏi trong phòng kín, để người bệnh nói thật, và khéo kéo câu chuyện về đúng trọng tâm. [B19 24:30](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=1470s) 
+- Hỏi đại tiểu tiện, ăn ngủ, tình chí, nếp sống. [Bài 18 · 28:04](https://www.youtube.com/watch?v=2znAXUz6QoE&t=1684s) [Bài 19 · 21:19](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=1279s) [Bài 7 · 23:07](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=1387s) 
+- Hỏi trong phòng kín, để người bệnh nói thật, và khéo kéo câu chuyện về đúng trọng tâm. [Bài 19 · 24:30](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=1470s) 
 
 ## Mộng chẩn
-| Mộng thấy | Gợi ý |
-|---|---|
-| Nước lớn | Âm thịnh |
-| Lửa cháy | Dương thịnh |
-| Giao tranh | Âm dương đều thịnh |
-| Bay | Trên thịnh |
-| Rơi | Dưới thịnh |
-| Cho đồ ăn, giành ăn | No quá, đói quá |
-| Giận dữ, khóc lóc | Can thịnh, phế thịnh |
-| Đám đông, ẩu đả | Có giun |
-
-[B24 08:48](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=528s) [B24 09:43](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=583s) 
+| Mộng thấy | Gợi ý | Dẫn |
+|---|---|---|
+| Nước lớn | Âm thịnh | [Bài 24 · 09:04](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=544s)  |
+| Lửa cháy | Dương thịnh | [Bài 24 · 09:12](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=552s)  |
+| Giao tranh | Âm dương đều thịnh | [Bài 24 · 09:12](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=552s)  |
+| Bay | Trên thịnh | [Bài 24 · 09:12](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=552s)  |
+| Rơi | Dưới thịnh | [Bài 24 · 09:12](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=552s) [Bài 24 · 09:27](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=567s)  |
+| Cho đồ ăn, giành ăn | No quá, đói quá | [Bài 24 · 09:43](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=583s)  |
+| Giận dữ, khóc lóc | Can thịnh, phế thịnh | [Bài 24 · 09:43](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=583s)  |
+| Đám đông, ẩu đả | Có giun | [Bài 24 · 09:43](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=583s) [Bài 24 · 10:09](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=609s)  |
 
 
 # Chẩn mạch
@@ -383,111 +373,99 @@ Chỗ sắc vàng, lời đọc trong video nghe như "đá từ thạch"; nguy�
 > Phần chiếm nhiều bài nhất: vị trí, nhịp chuẩn, vị khí, mạch bốn mùa và mạch nguy.
 
 ## Vị trí trên cổ tay
-- Xương nhô là bộ quan; phía trên là thốn (9 phân), phía dưới là xích (1 thốn), đo theo người bệnh. [B3 28:05](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1685s) [B18 04:10](https://www.youtube.com/watch?v=2znAXUz6QoE&t=250s) [B22 28:24](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=1704s) 
-| Bộ | Ứng vùng | Âm dương | Hơi thở |
-|---|---|---|---|
-| Thốn | Ngực: tâm, phế | Dương | Thở ra |
-| Quan | Hoành cách, tỳ vị | Giao nhau | Quãng nghỉ |
-| Xích | Bụng dưới: can, thận | Âm | Hít vào |
+- Xương nhô là bộ quan; phía trên là thốn (9 phân), phía dưới là xích (1 thốn), đo theo người bệnh. [Bài 3 · 28:05](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1685s) [Bài 18 · 04:10](https://www.youtube.com/watch?v=2znAXUz6QoE&t=250s) [Bài 22 · 28:24](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=1704s) 
+| Bộ | Ứng vùng | Âm dương | Hơi thở | Dẫn |
+|---|---|---|---|---|
+| Thốn | Ngực: tâm, phế | Dương | Thở ra | [Bài 4 · 02:48](https://www.youtube.com/watch?v=p91sMdfPAoM&t=168s) [Bài 11 · 18:58](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1138s)  |
+| Quan | Hoành cách, tỳ vị | Giao nhau | Quãng nghỉ | [Bài 4 · 03:17](https://www.youtube.com/watch?v=p91sMdfPAoM&t=197s) [Bài 11 · 18:42](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1122s)  |
+| Xích | Bụng dưới: can, thận | Âm | Hít vào | [Bài 4 · 02:48](https://www.youtube.com/watch?v=p91sMdfPAoM&t=168s) [Bài 11 · 19:17](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1157s)  |
 
-[B4 02:48](https://www.youtube.com/watch?v=p91sMdfPAoM&t=168s) [B11 18:28](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1108s) [B26 06:44](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=404s) 
-
-- Phía sát xương xem tạng, phía sát gân xem phủ. [B25 00:00](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=0s) 
-- Bệnh ngoài ấn nhẹ, bệnh trong ấn nặng. [B25 01:42](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=102s) 
+- Phía sát xương xem tạng, phía sát gân xem phủ. [Bài 25 · 00:00](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=0s) 
+- Bệnh ngoài ấn nhẹ, bệnh trong ấn nặng. [Bài 25 · 01:42](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=102s) 
 
 ## Điều kiện và nhịp chuẩn
-- Tốt nhất bắt lúc sáng sớm chưa ăn; người xem phải tĩnh tâm. [B22 22:00](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=1320s) [B25 00:00](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=0s) 
-- Người không bệnh: một hơi thở năm nhịp (hai ra, hai vào, một quãng nghỉ). Lấy hơi thở của thầy thuốc để đếm. [B27 02:10](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=130s) [B23 00:53](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=53s) 
-- Mạch phải xứng với thể trạng. [B23 01:35](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=95s) 
+- Tốt nhất bắt lúc sáng sớm chưa ăn; người xem phải tĩnh tâm. [Bài 22 · 22:00](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=1320s) [Bài 25 · 00:00](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=0s) 
+- Người không bệnh: một hơi thở năm nhịp (hai ra, hai vào, một quãng nghỉ). Lấy hơi thở của thầy thuốc để đếm. [Bài 27 · 02:10](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=130s) [Bài 23 · 00:53](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=53s) 
+- Mạch phải xứng với thể trạng. [Bài 23 · 01:35](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=95s) 
 
 ## Vị khí
-- Vị khí là cái hoà hoãn, có lực và đều trong mọi mạch; còn thì sống, mất thì chết. [B27 06:37](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=397s) [B11 28:09](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1689s) 
-- Lấy vị mạch ở quan tay phải làm chuẩn để so các bộ. [B11 23:32](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1412s) [B11 25:04](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1504s) 
+- Vị khí là cái hoà hoãn, có lực và đều trong mọi mạch; còn thì sống, mất thì chết. [Bài 27 · 06:37](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=397s) [Bài 11 · 28:09](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1689s) 
+- Lấy vị mạch ở quan tay phải làm chuẩn để so các bộ. [Bài 11 · 23:32](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1412s) [Bài 11 · 25:04](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1504s) 
 
 ## Mạch bốn mùa
-| Mùa | Tạng | Bình thường | Dạng |
-|---|---|---|---|
-| Xuân | Can | Hơi huyền | Căng như dây đàn |
-| Hạ | Tâm | Hơi câu (hồng) | Đến mạnh, đi yếu |
-| Trưởng hạ | Tỳ | Hơi mềm (hoãn) | Hoà dịu |
-| Thu | Phế | Hơi mao (phù) | Nhẹ như sống lông chim |
-| Đông | Thận | Hơi thạch (trầm) | Chìm sát xương, có lực |
+| Mùa | Tạng | Bình thường | Dạng | Dẫn |
+|---|---|---|---|---|
+| Xuân | Can | Hơi huyền | Căng như dây đàn | [Bài 11 · 28:47](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1727s) [Bài 27 · 07:21](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=441s)  |
+| Hạ | Tâm | Hơi câu (hồng) | Đến mạnh, đi yếu | [Bài 27 · 09:33](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=573s) [Bài 29 · 01:06](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=66s)  |
+| Trưởng hạ | Tỳ | Hơi mềm (hoãn) | Hoà dịu | [Bài 11 · 29:07](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1747s) [Bài 27 · 11:22](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=682s)  |
+| Thu | Phế | Hơi mao (phù) | Nhẹ như sống lông chim | [Bài 11 · 28:47](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1727s) [Bài 27 · 12:40](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=760s)  |
+| Đông | Thận | Hơi thạch (trầm) | Chìm sát xương, có lực | [Bài 27 · 13:41](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=821s) [Bài 29 · 10:25](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=625s)  |
 
-[B11 28:39](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1719s) [B27 06:53](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=413s) [B27 12:21](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=741s) [B29 00:48](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=48s) 
-
-- Mùa này mà lẫn mạch mùa khác thì dự báo bệnh phát vào mùa đó. [B27 07:36](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=456s) [B24 06:21](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=381s) [B23 28:32](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=1712s) 
+- Mùa này mà lẫn mạch mùa khác thì dự báo bệnh phát vào mùa đó. [Bài 27 · 07:36](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=456s) [Bài 24 · 06:21](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=381s) [Bài 23 · 28:32](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=1712s) 
 
 ## Bình thường, bệnh, nguy của năm tạng
-| Tạng | Bình | Bệnh | Nguy |
-|---|---|---|---|
-| Tâm | Liền như chuỗi hạt ngọc | Dồn, cong | Móc cứng |
-| Phế | Nhẹ như lông chim | Như lông gà bị gió thổi | Nổi bồng bềnh, loạn nhịp |
-| Can | Mềm như cành liễu | Thực, trơn, cứng | Căng như dây cung |
-| Tỳ | Đều như chim mổ hạt | Nhọn, gắt | Nhỏ giọt như nhà dột |
-| Thận | Trầm, hoà | Dồn, bật tay | Cứng như đá |
-
-[B28 17:45](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1065s) [B28 19:53](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1193s) [B28 21:26](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1286s) 
+| Tạng | Bình | Bệnh | Nguy | Dẫn |
+|---|---|---|---|---|
+| Tâm | Liền như chuỗi hạt ngọc | Dồn, cong | Móc cứng | [Bài 28 · 18:04](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1084s) [Bài 28 · 19:33](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1173s)  |
+| Phế | Nhẹ như lông chim | Như lông gà bị gió thổi | Nổi bồng bềnh, loạn nhịp | [Bài 28 · 19:53](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1193s) [Bài 28 · 20:18](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1218s)  |
+| Can | Mềm như cành liễu | Thực, trơn, cứng | Căng như dây cung | [Bài 28 · 20:50](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1250s) [Bài 28 · 21:08](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1268s)  |
+| Tỳ | Đều như chim mổ hạt | Nhọn, gắt | Nhỏ giọt như nhà dột | [Bài 28 · 21:26](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1286s) [Bài 28 · 21:39](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1299s)  |
+| Thận | Trầm, hoà | Dồn, bật tay | Cứng như đá | [Bài 28 · 21:57](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1317s) [Bài 28 · 22:25](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1345s)  |
 
 ## Thái quá và bất cập
-| Tạng | Thái quá (bệnh ở ngoài) | Bất cập (bệnh ở trong) |
-|---|---|---|
-| Can | Hay quên, chóng mặt, co giật | Đau ngực lan lưng, sườn đầy |
-| Tâm | Sốt, da nóng rát | Bứt rứt, ho đờm, tiêu chảy |
-| Phế | Khí nghịch, đau lưng, buồn nôn | Suyễn, hụt hơi, ho ra máu |
-| Thận | Mỏi mệt, đau cột sống, ít muốn nói | Như đói, lưng lạnh, bụng dưới đầy |
-| Tỳ | Tay chân nặng, đau | Chín khiếu bế tắc |
-
-[B28 22:42](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1362s) [B29 02:40](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=160s) [B29 03:58](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=238s) [B29 10:25](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=625s) [B29 14:36](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=876s) 
+| Tạng | Thái quá (bệnh ở ngoài) | Bất cập (bệnh ở trong) | Dẫn |
+|---|---|---|---|
+| Can | Hay quên, chóng mặt, co giật | Đau ngực lan lưng, sườn đầy | [Bài 28 · 24:05](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1445s) [Bài 29 · 00:20](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=20s)  |
+| Tâm | Sốt, da nóng rát | Bứt rứt, ho đờm, tiêu chảy | [Bài 28 · 26:28](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1588s) [Bài 29 · 02:40](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=160s)  |
+| Phế | Khí nghịch, đau lưng, buồn nôn | Suyễn, hụt hơi, ho ra máu | [Bài 28 · 27:45](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1665s) [Bài 29 · 05:28](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=328s)  |
+| Thận | Mỏi mệt, đau cột sống, ít muốn nói | Như đói, lưng lạnh, bụng dưới đầy | [Bài 29 · 12:18](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=738s) [Bài 29 · 12:40](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=760s)  |
+| Tỳ | Tay chân nặng, đau | Chín khiếu bế tắc | [Bài 28 · 29:36](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1776s) [Bài 29 · 15:46](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=946s)  |
 
 ## Mạch năm tạng cứng dài hay mềm tán
-| Mạch | Cứng, dài | Mềm, tán |
-|---|---|---|
-| Tâm | Lưỡi co khó nói | Tiêu khát |
-| Phế | Ho ra máu | Vã mồ hôi không dứt |
-| Can | Mặt xanh: bệnh can; không xanh: chấn thương | Dật ẩm |
-| Vị | Mặt đỏ | Tiêu hoá kém |
-| Tỳ | Thiểu khí | Sắc không tươi |
-| Thận | Đau lưng dữ | Thiếu huyết |
-
-[B25 02:55](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=175s) [B25 03:52](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=232s) [B25 06:19](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=379s) [B25 09:24](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=564s) [B25 11:14](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=674s) [B25 13:31](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=811s) [B25 14:24](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=864s) 
+| Mạch | Cứng, dài | Mềm, tán | Dẫn |
+|---|---|---|---|
+| Tâm | Lưỡi co khó nói | Tiêu khát | [Bài 25 · 02:55](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=175s) [Bài 25 · 03:21](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=201s)  |
+| Phế | Ho ra máu | Vã mồ hôi không dứt | [Bài 25 · 04:05](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=245s) [Bài 25 · 04:27](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=267s)  |
+| Can | Mặt xanh: bệnh can; không xanh: chấn thương | Dật ẩm | [Bài 25 · 06:19](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=379s) [Bài 25 · 09:24](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=564s)  |
+| Vị | Mặt đỏ | Tiêu hoá kém | [Bài 25 · 11:14](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=674s) [Bài 25 · 12:45](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=765s)  |
+| Tỳ | Thiểu khí | Sắc không tươi | [Bài 25 · 13:47](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=827s) [Bài 25 · 14:24](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=864s)  |
+| Thận | Đau lưng dữ | Thiếu huyết | [Bài 25 · 14:46](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=886s) [Bài 25 · 15:13](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=913s)  |
 
 ## Các dạng mạch thường gặp
 | Mạch | Cảm nhận | Gợi ý | Dẫn |
 |---|---|---|---|
-| Phù | Chạm nhẹ đã thấy | Biểu, dương | [B17 14:18](https://www.youtube.com/watch?v=DEj-blPPX08&t=858s)  |
-| Trầm | Ấn sát xương mới thấy | Lý, âm | [B17 15:18](https://www.youtube.com/watch?v=DEj-blPPX08&t=918s)  |
-| Hoạt | Trơn, cuồn cuộn | Âm thừa; phong; thai | [B26 19:21](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1161s) [B27 03:23](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=203s)  |
-| Sáp (rít) | Ngắc ngứ, không nảy | Âm huyết thiếu; đau tim; tý | [B26 19:21](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1161s) [B23 03:12](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=192s)  |
-| Sác | Quá năm nhịp | Nhiệt | [B23 00:53](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=53s)  |
-| Trì | Chậm | Âm | [B12 01:44](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=104s)  |
-| Đại | To, thất thường | Bệnh đang tiến | [B23 01:35](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=95s) [B23 03:12](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=192s)  |
-| Tế | Nhỏ như sợi | Thiếu khí | [B23 03:12](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=192s)  |
-| Hư | Ấn sâu mất | Mất huyết, hư | [B21 02:30](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=150s) [B26 13:51](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=831s)  |
-| Thực | Ấn sâu vẫn đập | Có tích | [B26 13:51](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=831s)  |
-| Dài, ngắn | Quá hay không đủ 1 thốn 9 phân | Khí điều hoà hay khí bệnh | [B22 28:24](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=1704s)  |
+| Phù | Chạm nhẹ đã thấy | Biểu, dương | [Bài 17 · 14:18](https://www.youtube.com/watch?v=DEj-blPPX08&t=858s)  |
+| Trầm | Ấn sát xương mới thấy | Lý, âm | [Bài 17 · 15:18](https://www.youtube.com/watch?v=DEj-blPPX08&t=918s)  |
+| Hoạt | Trơn, cuồn cuộn | Âm thừa; phong; thai | [Bài 26 · 19:21](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1161s) [Bài 27 · 03:23](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=203s)  |
+| Sáp (rít) | Ngắc ngứ, không nảy | Âm huyết thiếu; đau tim; tý | [Bài 26 · 19:21](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1161s) [Bài 23 · 03:12](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=192s)  |
+| Sác | Quá năm nhịp | Nhiệt | [Bài 23 · 00:53](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=53s)  |
+| Trì | Chậm | Âm | [Bài 12 · 01:44](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=104s)  |
+| Đại | To, thất thường | Bệnh đang tiến | [Bài 23 · 01:35](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=95s) [Bài 23 · 03:12](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=192s)  |
+| Tế | Nhỏ như sợi | Thiếu khí | [Bài 23 · 03:12](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=192s)  |
+| Hư | Ấn sâu mất | Mất huyết, hư | [Bài 21 · 02:30](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=150s) [Bài 26 · 13:51](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=831s)  |
+| Thực | Ấn sâu vẫn đập | Có tích | [Bài 26 · 13:51](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=831s)  |
+| Dài, ngắn | Quá hay không đủ 1 thốn 9 phân | Khí điều hoà hay khí bệnh | [Bài 22 · 28:24](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=1704s)  |
 
 ## Mạch thốn khẩu
-| Dạng | Gợi ý |
-|---|---|
-| Ngắn | Đau đầu |
-| Dài | Đau cẳng chân |
-| Gấp, hướng lên | Đau vai lưng |
-| Chìm, chắc | Bệnh ở trong |
-| Nổi, thịnh | Bệnh ở ngoài |
-| Chạy ngang | Tích tụ, khối u |
-
-[B27 19:58](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=1198s) [B27 22:35](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=1355s) [B27 25:26](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=1526s) 
+| Dạng | Gợi ý | Dẫn |
+|---|---|---|
+| Ngắn | Đau đầu | [Bài 27 · 19:58](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=1198s)  |
+| Dài | Đau cẳng chân | [Bài 27 · 20:46](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=1246s)  |
+| Gấp, hướng lên | Đau vai lưng | [Bài 27 · 22:09](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=1329s) [Bài 27 · 22:35](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=1355s)  |
+| Chìm, chắc | Bệnh ở trong | [Bài 27 · 22:49](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=1369s)  |
+| Nổi, thịnh | Bệnh ở ngoài | [Bài 27 · 23:05](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=1385s)  |
+| Chạy ngang | Tích tụ, khối u | [Bài 27 · 25:47](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=1547s)  |
 
 ## Mạch nguy
-- Dật (vọt lên bàn tay) và phúc (tràn xuống quá xích): âm dương chia lìa. [B11 26:28](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1588s) [B12 00:00](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=0s) 
-- Chân tạng mạch: cứng, mất hẳn vị khí; cổ thư nêu cả ngày khắc để tính lúc nguy. [B28 14:31](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=871s) [B28 03:21](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=201s) 
-- Chín, mười nhịp hoặc một, hai nhịp mỗi hơi thở; loạn nhịp, đứt quãng. [B27 04:38](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=278s) [B13 11:52](https://www.youtube.com/watch?v=4UdswqON8dw&t=712s) 
-- Trung khí đập dưới vú trái mà mất hẳn là hết đường chữa. [B27 15:49](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=949s) [B27 18:03](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=1083s) 
+- Dật (vọt lên bàn tay) và phúc (tràn xuống quá xích): âm dương chia lìa. [Bài 11 · 26:28](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1588s) [Bài 12 · 00:00](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=0s) 
+- Chân tạng mạch: cứng, mất hẳn vị khí; cổ thư nêu cả ngày khắc để tính lúc nguy. [Bài 28 · 14:31](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=871s) [Bài 28 · 03:21](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=201s) 
+- Chín, mười nhịp hoặc một, hai nhịp mỗi hơi thở; loạn nhịp, đứt quãng. [Bài 27 · 04:38](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=278s) [Bài 13 · 11:52](https://www.youtube.com/watch?v=4UdswqON8dw&t=712s) 
+- Trung khí đập dưới vú trái mà mất hẳn là hết đường chữa. [Bài 27 · 15:49](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=949s) [Bài 27 · 18:03](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=1083s) 
 
 ## Khi mạch và chứng không khớp
-- Hợp nhau thì dễ trị, trái nhau thì khó. [B20 23:36](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=1416s) [B28 11:21](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=681s) 
-- Mạch dễ đổi theo cảm xúc; nhìn, nghe, hỏi đã rõ mà mạch trái thì lấy chứng làm gốc. [B26 21:34](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1294s) 
-- Phải đặt mạch vào mùa và đối chiếu sắc mặt. [B17 24:40](https://www.youtube.com/watch?v=DEj-blPPX08&t=1480s) 
+- Hợp nhau thì dễ trị, trái nhau thì khó. [Bài 20 · 23:36](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=1416s) [Bài 28 · 11:21](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=681s) 
+- Mạch dễ đổi theo cảm xúc; nhìn, nghe, hỏi đã rõ mà mạch trái thì lấy chứng làm gốc. [Bài 26 · 21:34](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1294s) 
+- Phải đặt mạch vào mùa và đối chiếu sắc mặt. [Bài 17 · 24:40](https://www.youtube.com/watch?v=DEj-blPPX08&t=1480s) 
 
 
 # Nguyên tắc chữa bệnh
@@ -495,65 +473,63 @@ Chỗ sắc vàng, lời đọc trong video nghe như "đá từ thạch"; nguy�
 > Chữa sớm, chữa đúng gốc, tuỳ nơi, tuỳ lúc, và chuyện giữa thầy với người bệnh.
 
 ## Chữa sớm
-- Thánh nhân chữa khi chưa bệnh. [B3 27:55](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1675s) 
-- Bậc thượng công chữa khi tà còn ở da lông, và giữ trước tạng sắp bị truyền. [B10 05:50](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=350s) [B10 15:19](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=919s) [B20 04:23](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=263s) 
+- Thánh nhân chữa khi chưa bệnh. [Bài 3 · 27:55](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1675s) 
+- Bậc thượng công chữa khi tà còn ở da lông, và giữ trước tạng sắp bị truyền. [Bài 10 · 05:50](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=350s) [Bài 10 · 15:19](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=919s) [Bài 20 · 04:23](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=263s) 
 
 ## Phép theo vị trí bệnh
 | Bệnh ở | Phép | Dẫn |
 |---|---|---|
-| Biểu (da, ngoài) | Phát hãn, cho ra mồ hôi | [B11 00:00](https://www.youtube.com/watch?v=6pjxyU22e5M&t=0s) [B22 11:49](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=709s)  |
-| Trên cao | Cho nôn | [B10 25:57](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=1557s)  |
-| Dưới, đầy trướng | Tả hạ, lợi tiểu | [B11 00:00](https://www.youtube.com/watch?v=6pjxyU22e5M&t=0s)  |
-| Khoảng giữa | Hoà giải | [B22 11:49](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=709s)  |
-| Đau cấp | Xoa bóp, bấm huyệt cùng châm | [B11 01:44](https://www.youtube.com/watch?v=6pjxyU22e5M&t=104s)  |
-| Ứ huyết | Trích xả | [B11 04:02](https://www.youtube.com/watch?v=6pjxyU22e5M&t=242s)  |
-| Khí hư | Dẫn khí, bổ mẹ | [B11 04:02](https://www.youtube.com/watch?v=6pjxyU22e5M&t=242s)  |
+| Biểu (da, ngoài) | Phát hãn, cho ra mồ hôi | [Bài 11 · 00:00](https://www.youtube.com/watch?v=6pjxyU22e5M&t=0s) [Bài 22 · 11:49](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=709s)  |
+| Trên cao | Cho nôn | [Bài 10 · 25:57](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=1557s)  |
+| Dưới, đầy trướng | Tả hạ, lợi tiểu | [Bài 11 · 00:00](https://www.youtube.com/watch?v=6pjxyU22e5M&t=0s)  |
+| Khoảng giữa | Hoà giải | [Bài 22 · 11:49](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=709s)  |
+| Đau cấp | Xoa bóp, bấm huyệt cùng châm | [Bài 11 · 01:44](https://www.youtube.com/watch?v=6pjxyU22e5M&t=104s)  |
+| Ứ huyết | Trích xả | [Bài 11 · 04:02](https://www.youtube.com/watch?v=6pjxyU22e5M&t=242s)  |
+| Khí hư | Dẫn khí, bổ mẹ | [Bài 11 · 04:02](https://www.youtube.com/watch?v=6pjxyU22e5M&t=242s)  |
 
-- Hư thì bổ: thiếu khí dùng vị tính ôn, thiếu tinh dùng vị đậm. [B10 25:57](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=1557s) 
-- Đang biểu hư vã mồ hôi thì không phát hãn thêm. [B25 05:28](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=328s) 
-- Táo bón do thận suy thì không công hạ. [B22 12:02](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=722s) 
+- Hư thì bổ: thiếu khí dùng vị tính ôn, thiếu tinh dùng vị đậm. [Bài 10 · 25:57](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=1557s) 
+- Đang biểu hư vã mồ hôi thì không phát hãn thêm. [Bài 25 · 05:28](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=328s) 
+- Táo bón do thận suy thì không công hạ. [Bài 22 · 12:02](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=722s) 
 
 ## Biện chứng
-- Tám cương: âm dương, biểu lý, hư thực, hàn nhiệt. [B25 20:14](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=1214s) 
-- Nhiệt dùng hàn, hàn dùng nhiệt; nhưng cẩn thận chứng giả: nhiệt cực sinh hàn. [B23 16:01](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=961s) [B8 04:59](https://www.youtube.com/watch?v=PuLwKal9wlg&t=299s) 
-- Cùng chứng thì cùng trị, không câu nệ tên bệnh (quan điểm của thầy). [B9 28:15](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=1695s) 
+- Tám cương: âm dương, biểu lý, hư thực, hàn nhiệt. [Bài 25 · 20:14](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=1214s) 
+- Nhiệt dùng hàn, hàn dùng nhiệt; nhưng cẩn thận chứng giả: nhiệt cực sinh hàn. [Bài 23 · 16:01](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=961s) [Bài 8 · 04:59](https://www.youtube.com/watch?v=PuLwKal9wlg&t=299s) 
+- Cùng chứng thì cùng trị, không câu nệ tên bệnh (quan điểm của thầy). [Bài 9 · 28:15](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=1695s) 
 
 ## Thời cơ
-- Tà đang hăng thì giữ nguyên khí, đợi suy mới công; công thì dứt khoát. [B10 23:20](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=1400s) 
-- Chữa can nên nhằm lúc tỳ khí vượng. [B10 23:20](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=1400s) 
-- Dấu hồi phục: nhịp mạch về năm; thấy đói trở lại (bệnh ở phủ lúc trưa, ở tạng lúc nửa đêm). [B23 04:47](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=287s) [B18 10:07](https://www.youtube.com/watch?v=2znAXUz6QoE&t=607s) [B27 15:08](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=908s) 
+- Tà đang hăng thì giữ nguyên khí, đợi suy mới công; công thì dứt khoát. [Bài 10 · 23:20](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=1400s) 
+- Chữa can nên nhằm lúc tỳ khí vượng. [Bài 10 · 23:20](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=1400s) 
+- Dấu hồi phục: nhịp mạch về năm; thấy đói trở lại (bệnh ở phủ lúc trưa, ở tạng lúc nửa đêm). [Bài 23 · 04:47](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=287s) [Bài 18 · 10:07](https://www.youtube.com/watch?v=2znAXUz6QoE&t=607s) [Bài 27 · 15:08](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=908s) 
 
 ## Tuỳ địa phương
-| Vùng | Người và bệnh | Phép hợp |
-|---|---|---|
-| Đông | Ven biển, ăn cá mặn, mụn nhọt | Biếm thạch |
-| Tây | Núi lạnh, ăn béo, bệnh từ trong | Thuốc mạnh, có độc |
-| Bắc | Lạnh, nội hàn | Ngải cứu |
-| Nam | Ẩm nóng, co quắp tê | Châm kim nhỏ |
-| Trung ương | Ẩm, ít lao động, yếu mềm | Đạo dẫn, xoa bóp |
-
-[B19 02:17](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=137s) [B19 03:59](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=239s) [B19 07:07](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=427s) [B19 07:51](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=471s) 
+| Vùng | Người và bệnh | Phép hợp | Dẫn |
+|---|---|---|---|
+| Đông | Ven biển, ăn cá mặn, mụn nhọt | Biếm thạch | [Bài 19 · 02:03](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=123s) [Bài 19 · 03:22](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=202s)  |
+| Tây | Núi lạnh, ăn béo, bệnh từ trong | Thuốc mạnh, có độc | [Bài 19 · 03:59](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=239s) [Bài 19 · 04:36](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=276s)  |
+| Bắc | Lạnh, nội hàn | Ngải cứu | [Bài 19 · 07:07](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=427s) [Bài 19 · 07:17](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=437s)  |
+| Nam | Ẩm nóng, co quắp tê | Châm kim nhỏ | [Bài 19 · 08:14](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=494s) [Bài 19 · 08:40](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=520s)  |
+| Trung ương | Ẩm, ít lao động, yếu mềm | Đạo dẫn, xoa bóp | [Bài 19 · 09:17](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=557s) [Bài 19 · 09:45](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=585s)  |
 
 ## Châm cứu
-- Xuân hạ châm nông, thu đông châm sâu; bệnh nhẹ nông, nặng sâu. [B21 13:20](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=800s) [B21 18:29](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=1109s) 
-- Châm chưa tới hay quá sâu đều làm loạn khí. [B21 15:04](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=904s) 
-- Cự thích: bệnh bên trái châm bên phải. [B10 09:54](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=594s) 
-- Ngực, lưng, bụng phải tránh tạng. [B21 19:35](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=1175s) 
-- Chỉ lắc kim ở chỗ sưng ứ. [B21 23:57](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=1437s) 
-- Tránh mạch máu. [B2 02:16](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=136s) 
+- Xuân hạ châm nông, thu đông châm sâu; bệnh nhẹ nông, nặng sâu. [Bài 21 · 13:20](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=800s) [Bài 21 · 18:29](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=1109s) 
+- Châm chưa tới hay quá sâu đều làm loạn khí. [Bài 21 · 15:04](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=904s) 
+- Cự thích: bệnh bên trái châm bên phải. [Bài 10 · 09:54](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=594s) 
+- Ngực, lưng, bụng phải tránh tạng. [Bài 21 · 19:35](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=1175s) 
+- Chỉ lắc kim ở chỗ sưng ứ. [Bài 21 · 23:57](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=1437s) 
+- Tránh mạch máu. [Bài 2 · 02:16](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=136s) 
 
 ## Thuốc
-- Hình, sắc, khí, vị và tượng số cho biết dược tính; vị nhạt vào khí phận, vị đậm vào huyết phận. [B7 02:24](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=144s) [B8 11:42](https://www.youtube.com/watch?v=PuLwKal9wlg&t=702s) 
-- Cay ngọt phát tán thuộc dương; chua đắng làm nôn, tả thuộc âm. [B8 17:46](https://www.youtube.com/watch?v=PuLwKal9wlg&t=1066s) 
-- Phối theo quân, thần, tá, sứ và vị dẫn kinh. [B25 08:09](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=489s) 
-- Ăn dùng vị thanh, thuốc mới dùng vị nồng. [B5 25:30](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1530s) 
-- Phép xưa: thang 10 ngày, chưa khỏi mới thêm ngâm rửa ngoài; rượu thuốc nấu từ gạo. [B19 19:32](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=1172s) [B19 27:08](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=1628s) 
+- Hình, sắc, khí, vị và tượng số cho biết dược tính; vị nhạt vào khí phận, vị đậm vào huyết phận. [Bài 7 · 02:24](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=144s) [Bài 8 · 11:42](https://www.youtube.com/watch?v=PuLwKal9wlg&t=702s) 
+- Cay ngọt phát tán thuộc dương; chua đắng làm nôn, tả thuộc âm. [Bài 8 · 17:46](https://www.youtube.com/watch?v=PuLwKal9wlg&t=1066s) 
+- Phối theo quân, thần, tá, sứ và vị dẫn kinh. [Bài 25 · 08:09](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=489s) 
+- Ăn dùng vị thanh, thuốc mới dùng vị nồng. [Bài 5 · 25:30](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1530s) 
+- Phép xưa: thang 10 ngày, chưa khỏi mới thêm ngâm rửa ngoài; rượu thuốc nấu từ gạo. [Bài 19 · 19:32](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=1172s) [Bài 19 · 27:08](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=1628s) 
 
 ## Thầy và người bệnh
-- Không tin, không hợp tác thì thuốc khó tới. [B20 02:29](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=149s) [B19 00:00](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=0s) 
-- Người bệnh là gốc, thầy là ngọn. [B20 05:56](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=356s) 
-- Trấn an trước khi chữa. [B23 11:14](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=674s) 
-- Dù mạch báo nguy vẫn phải hết lòng, và giữ lời nói trước người sắp mất. [B27 04:38](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=278s) [B24 00:00](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=0s) 
+- Không tin, không hợp tác thì thuốc khó tới. [Bài 20 · 02:29](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=149s) [Bài 19 · 00:00](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=0s) 
+- Người bệnh là gốc, thầy là ngọn. [Bài 20 · 05:56](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=356s) 
+- Trấn an trước khi chữa. [Bài 23 · 11:14](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=674s) 
+- Dù mạch báo nguy vẫn phải hết lòng, và giữ lời nói trước người sắp mất. [Bài 27 · 04:38](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=278s) [Bài 24 · 00:00](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=0s) 
 
 
 # Dưỡng sinh
@@ -561,181 +537,177 @@ Chỗ sắc vàng, lời đọc trong video nghe như "đá từ thạch"; nguy�
 > Thuận trời, giữ tinh thần, tiết độ: phần thầy khuyên dùng hằng ngày.
 
 ## Nền tảng
-- Người biết đạo phỏng theo âm dương, điều hoà theo thuật số. [B1 05:01](https://www.youtube.com/watch?v=aMeQbD65qOI&t=301s) 
-- Dưỡng cả hình lẫn thần. [B1 08:23](https://www.youtube.com/watch?v=aMeQbD65qOI&t=503s) 
-- Ít ham muốn, lòng không sợ, lao động mà không kiệt. [B1 25:56](https://www.youtube.com/watch?v=aMeQbD65qOI&t=1556s) 
-- Ba bậc: chân nhân, thánh nhân, hiền nhân. [B2 29:35](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1775s) [B3 00:00](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=0s) 
+- Người biết đạo phỏng theo âm dương, điều hoà theo thuật số. [Bài 1 · 05:01](https://www.youtube.com/watch?v=aMeQbD65qOI&t=301s) 
+- Dưỡng cả hình lẫn thần. [Bài 1 · 08:23](https://www.youtube.com/watch?v=aMeQbD65qOI&t=503s) 
+- Ít ham muốn, lòng không sợ, lao động mà không kiệt. [Bài 1 · 25:56](https://www.youtube.com/watch?v=aMeQbD65qOI&t=1556s) 
+- Ba bậc: chân nhân, thánh nhân, hiền nhân. [Bài 2 · 29:35](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1775s) [Bài 3 · 00:00](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=0s) 
 
 ## Bốn mùa
-| Mùa | Ngủ dậy | Nên | Tránh | Làm trái thì |
-|---|---|---|---|---|
-| Xuân | Ngủ muộn, dậy sớm | Đi dạo thong thả, rộng lượng | Giận, trừng phạt | Hại can |
-| Hạ | Ngủ muộn, dậy sớm | Để mồ hôi ra, giữ lòng vui | Vào phòng lạnh khi đang vã mồ hôi | Hại tâm |
-| Thu | Ngủ sớm, dậy sớm | Thu liễm tinh thần | Tâm trạng thất thường | Hại phế |
-| Đông | Ngủ sớm, dậy muộn | Giữ ấm, cất giữ | Vận động vã mồ hôi | Hại thận |
+| Mùa | Ngủ dậy | Nên | Tránh | Làm trái thì | Dẫn |
+|---|---|---|---|---|---|
+| Xuân | Ngủ muộn, dậy sớm | Đi dạo thong thả, rộng lượng | Giận, trừng phạt | Hại can | [Bài 3 · 04:41](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=281s) [Bài 3 · 06:26](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=386s)  |
+| Hạ | Ngủ muộn, dậy sớm | Để mồ hôi ra, giữ lòng vui | Vào phòng lạnh khi đang vã mồ hôi | Hại tâm | [Bài 3 · 07:44](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=464s) [Bài 3 · 08:57](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=537s)  |
+| Thu | Ngủ sớm, dậy sớm | Thu liễm tinh thần | Tâm trạng thất thường | Hại phế | [Bài 3 · 10:07](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=607s) [Bài 3 · 11:39](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=699s)  |
+| Đông | Ngủ sớm, dậy muộn | Giữ ấm, cất giữ | Vận động vã mồ hôi | Hại thận | [Bài 3 · 12:43](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=763s) [Bài 3 · 16:14](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=974s)  |
 
-[B3 04:41](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=281s) [B3 07:44](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=464s) [B3 10:07](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=607s) [B3 12:06](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=726s) [B3 16:14](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=974s) 
-
-- Xuân hạ dưỡng dương, thu đông dưỡng âm. [B3 24:22](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1462s) 
+- Xuân hạ dưỡng dương, thu đông dưỡng âm. [Bài 3 · 24:22](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1462s) 
 
 ## Chu kỳ đời người
-| Tuổi nữ | Biến đổi |
-|---|---|
-| 7 | Thay răng, tóc dài |
-| 14 | Có kinh |
-| 21 | Mọc răng khôn, hết cao |
-| 28 | Thịnh nhất |
-| 35 | Dương minh suy, mặt sạm, rụng tóc |
-| 42 | Ba kinh dương suy, tóc bạc |
-| 49 | Hết sinh đẻ |
+| Tuổi nữ | Biến đổi | Dẫn |
+|---|---|---|
+| 7 | Thay răng, tóc dài | [Bài 2 · 00:00](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=0s)  |
+| 14 | Có kinh | [Bài 2 · 00:19](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=19s)  |
+| 21 | Mọc răng khôn, hết cao | [Bài 2 · 11:49](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=709s)  |
+| 28 | Thịnh nhất | [Bài 2 · 14:50](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=890s)  |
+| 35 | Dương minh suy, mặt sạm, rụng tóc | [Bài 2 · 15:21](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=921s)  |
+| 42 | Ba kinh dương suy, tóc bạc | [Bài 2 · 16:19](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=979s)  |
+| 49 | Hết sinh đẻ | [Bài 2 · 16:56](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1016s) [Bài 2 · 17:10](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1030s)  |
 
-| Tuổi nam | Biến đổi |
-|---|---|
-| 8 | Thay răng |
-| 16 | Thiên quý đến |
-| 24 | Hết cao, gân xương rắn |
-| 32 | Gân cơ thịnh nhất |
-| 40 | Thận khí suy |
-| 48 | Dương khí trên cạn, tóc bạc |
-| 56 | Can khí suy, gân cứng |
-| 64 | Răng tóc rụng |
-
-[B2 00:00](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=0s) [B2 11:49](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=709s) [B2 14:50](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=890s) [B2 15:21](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=921s) [B2 16:36](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=996s) [B2 19:08](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1148s) [B2 21:57](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1317s) 
+| Tuổi nam | Biến đổi | Dẫn |
+|---|---|---|
+| 8 | Thay răng | [Bài 2 · 19:27](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1167s)  |
+| 16 | Thiên quý đến | [Bài 2 · 19:43](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1183s)  |
+| 24 | Hết cao, gân xương rắn | [Bài 2 · 20:29](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1229s)  |
+| 32 | Gân cơ thịnh nhất | [Bài 2 · 21:40](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1300s)  |
+| 40 | Thận khí suy | [Bài 2 · 21:40](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1300s) [Bài 2 · 21:57](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1317s)  |
+| 48 | Dương khí trên cạn, tóc bạc | [Bài 2 · 22:31](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1351s)  |
+| 56 | Can khí suy, gân cứng | [Bài 2 · 22:31](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1351s)  |
+| 64 | Răng tóc rụng | [Bài 2 · 23:27](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1407s)  |
 
 ## Ăn uống
-- Không quá no, không ăn vội; năm vị điều hoà. [B2 28:56](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1736s) [B6 01:43](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=103s) [B15 20:30](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=1230s) 
-- Rượu chè quá độ hao chân nguyên. [B1 09:03](https://www.youtube.com/watch?v=aMeQbD65qOI&t=543s) 
-- Thầy khuyên không ăn đêm. [B25 19:23](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=1163s) 
+- Không quá no, không ăn vội; năm vị điều hoà. [Bài 2 · 28:56](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1736s) [Bài 6 · 01:43](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=103s) [Bài 15 · 20:30](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=1230s) 
+- Rượu chè quá độ hao chân nguyên. [Bài 1 · 09:03](https://www.youtube.com/watch?v=aMeQbD65qOI&t=543s) 
+- Thầy khuyên không ăn đêm. [Bài 25 · 19:23](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=1163s) 
 
 ## Ngủ và giữ ấm
-- Ngủ sâu để huyết về can. [B17 01:48](https://www.youtube.com/watch?v=DEj-blPPX08&t=108s) 
-- Đắp thân mình, để hở bàn chân; tránh gió lùa, quạt thổi thẳng. [B17 07:41](https://www.youtube.com/watch?v=DEj-blPPX08&t=461s) [B17 10:08](https://www.youtube.com/watch?v=DEj-blPPX08&t=608s) [B28 08:07](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=487s) 
-- Ra mồ hôi thì lau khô, thay áo. [B4 22:25](https://www.youtube.com/watch?v=p91sMdfPAoM&t=1345s) [B6 11:34](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=694s) 
+- Ngủ sâu để huyết về can. [Bài 17 · 01:48](https://www.youtube.com/watch?v=DEj-blPPX08&t=108s) 
+- Đắp thân mình, để hở bàn chân; tránh gió lùa, quạt thổi thẳng. [Bài 17 · 07:41](https://www.youtube.com/watch?v=DEj-blPPX08&t=461s) [Bài 17 · 10:08](https://www.youtube.com/watch?v=DEj-blPPX08&t=608s) [Bài 28 · 08:07](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=487s) 
+- Ra mồ hôi thì lau khô, thay áo. [Bài 4 · 22:25](https://www.youtube.com/watch?v=p91sMdfPAoM&t=1345s) [Bài 6 · 11:34](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=694s) 
 
 ## Vận động và tinh thần
-- Đi bộ là phép thầy khuyên nhất; không chạy quá sức. [B1 27:29](https://www.youtube.com/watch?v=aMeQbD65qOI&t=1649s) [B23 27:07](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=1627s) [B27 18:36](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=1116s) 
-- Vận động buổi sáng, tối không tập nặng. [B4 24:51](https://www.youtube.com/watch?v=p91sMdfPAoM&t=1491s) 
-- Giữ lòng vui, biết đủ, không để tình chí quá đà. [B3 01:33](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=93s) [B3 19:26](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1166s) 
-- Tĩnh toạ, khí công giúp tạng phủ vững. [B23 27:07](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=1627s) 
+- Đi bộ là phép thầy khuyên nhất; không chạy quá sức. [Bài 1 · 27:29](https://www.youtube.com/watch?v=aMeQbD65qOI&t=1649s) [Bài 23 · 27:07](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=1627s) [Bài 27 · 18:36](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=1116s) 
+- Vận động buổi sáng, tối không tập nặng. [Bài 4 · 24:51](https://www.youtube.com/watch?v=p91sMdfPAoM&t=1491s) 
+- Giữ lòng vui, biết đủ, không để tình chí quá đà. [Bài 3 · 01:33](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=93s) [Bài 3 · 19:26](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1166s) 
+- Tĩnh toạ, khí công giúp tạng phủ vững. [Bài 23 · 27:07](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=1627s) 
 
 ## Mẹo thầy nêu
-- Lát chanh cả vỏ ngâm nước. [B7 07:53](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=473s) 
-- Xối nước mát vào chân 1 đến 2 phút cho chân tự ấm (không dành cho người bệnh tim tự ý làm; xem trang Cần thận trọng). [B3 14:26](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=866s) 
-- Sáng dậy uống nước đun sôi để nguội. [B22 24:14](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=1454s) 
+- Lát chanh cả vỏ ngâm nước. [Bài 7 · 07:53](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=473s) 
+- Xối nước mát vào chân 1 đến 2 phút cho chân tự ấm (không dành cho người bệnh tim tự ý làm; xem trang Cần thận trọng). [Bài 3 · 14:26](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=866s) 
+- Sáng dậy uống nước đun sôi để nguội. [Bài 22 · 24:14](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=1454s) 
 
 
 # Tóm tắt theo thiên
 
 ## Thiên 1. Thượng Cổ Thiên Chân Luận
 
-- Trăm tuổi là tuổi thọ chuẩn; người biết đạo theo âm dương nên không suy sớm. [B1 01:00](https://www.youtube.com/watch?v=aMeQbD65qOI&t=60s) [B1 05:01](https://www.youtube.com/watch?v=aMeQbD65qOI&t=301s) 
-- Dưỡng cả hình và thần: ít ham muốn, không sợ, lao động vừa sức. [B1 08:23](https://www.youtube.com/watch?v=aMeQbD65qOI&t=503s) [B1 25:56](https://www.youtube.com/watch?v=aMeQbD65qOI&t=1556s) 
-- Đời người đi theo chu kỳ bảy (nữ) và tám (nam), thận khí quyết định thịnh suy. [B2 00:00](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=0s) [B2 19:08](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1148s) [B2 23:27](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1407s) 
-- Chân nhân, thánh nhân, hiền nhân là ba bậc dưỡng sinh. [B2 29:35](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1775s) [B3 00:42](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=42s) 
+- Trăm tuổi là tuổi thọ chuẩn; người biết đạo theo âm dương nên không suy sớm. [Bài 1 · 01:00](https://www.youtube.com/watch?v=aMeQbD65qOI&t=60s) [Bài 1 · 05:01](https://www.youtube.com/watch?v=aMeQbD65qOI&t=301s) 
+- Dưỡng cả hình và thần: ít ham muốn, không sợ, lao động vừa sức. [Bài 1 · 08:23](https://www.youtube.com/watch?v=aMeQbD65qOI&t=503s) [Bài 1 · 25:56](https://www.youtube.com/watch?v=aMeQbD65qOI&t=1556s) 
+- Đời người đi theo chu kỳ bảy (nữ) và tám (nam), thận khí quyết định thịnh suy. [Bài 2 · 00:00](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=0s) [Bài 2 · 19:08](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1148s) [Bài 2 · 23:27](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1407s) 
+- Chân nhân, thánh nhân, hiền nhân là ba bậc dưỡng sinh. [Bài 2 · 29:35](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1775s) [Bài 3 · 00:42](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=42s) 
 
 ## Thiên 2. Tứ Khí Điều Thần Đại Luận
 
-- Sinh hoạt thuận xuân sinh, hạ trưởng, thu thu, đông tàng. [B3 03:14](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=194s) 
-- Mỗi mùa có cách ngủ dậy và giữ tinh thần riêng; trái thì hại tạng và gieo bệnh mùa sau. [B3 04:41](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=281s) [B3 07:44](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=464s) [B3 10:07](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=607s) [B3 12:06](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=726s) 
-- Âm dương bốn mùa là gốc vạn vật: xuân hạ dưỡng dương, thu đông dưỡng âm; chữa khi chưa bệnh. [B3 24:22](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1462s) [B3 27:55](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1675s) 
-- Đoạn cuối bàn chứng nội cách, mạch vượt ngoài bộ. [B4 00:00](https://www.youtube.com/watch?v=p91sMdfPAoM&t=0s) 
+- Sinh hoạt thuận xuân sinh, hạ trưởng, thu thu, đông tàng. [Bài 3 · 03:14](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=194s) 
+- Mỗi mùa có cách ngủ dậy và giữ tinh thần riêng; trái thì hại tạng và gieo bệnh mùa sau. [Bài 3 · 04:41](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=281s) [Bài 3 · 07:44](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=464s) [Bài 3 · 10:07](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=607s) [Bài 3 · 12:06](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=726s) 
+- Âm dương bốn mùa là gốc vạn vật: xuân hạ dưỡng dương, thu đông dưỡng âm; chữa khi chưa bệnh. [Bài 3 · 24:22](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1462s) [Bài 3 · 27:55](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1675s) 
+- Đoạn cuối bàn chứng nội cách, mạch vượt ngoài bộ. [Bài 4 · 00:00](https://www.youtube.com/watch?v=p91sMdfPAoM&t=0s) 
 
 ## Thiên 3. Sinh Khí Thông Thiên Luận
 
-- Gốc sống thông với khí trời; dương khí như mặt trời. [B4 04:32](https://www.youtube.com/watch?v=p91sMdfPAoM&t=272s) [B4 08:10](https://www.youtube.com/watch?v=p91sMdfPAoM&t=490s) 
-- Dương khí tổn vì hàn, thử, thấp, khí; lao lực và giận làm nó ứ, nghịch. [B4 12:09](https://www.youtube.com/watch?v=p91sMdfPAoM&t=729s) [B4 15:49](https://www.youtube.com/watch?v=p91sMdfPAoM&t=949s) [B4 18:15](https://www.youtube.com/watch?v=p91sMdfPAoM&t=1095s) [B4 20:10](https://www.youtube.com/watch?v=p91sMdfPAoM&t=1210s) 
-- Phong là đầu mối trăm bệnh; âm dương kín và cân bằng thì tinh thần yên. [B5 01:34](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=94s) [B5 16:41](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1001s) 
-- Tà mùa này phát bệnh mùa sau; năm vị quá độ hại năm tạng. [B5 18:02](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1082s) [B5 21:06](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1266s) 
+- Gốc sống thông với khí trời; dương khí như mặt trời. [Bài 4 · 04:32](https://www.youtube.com/watch?v=p91sMdfPAoM&t=272s) [Bài 4 · 08:10](https://www.youtube.com/watch?v=p91sMdfPAoM&t=490s) 
+- Dương khí tổn vì hàn, thử, thấp, khí; lao lực và giận làm nó ứ, nghịch. [Bài 4 · 12:09](https://www.youtube.com/watch?v=p91sMdfPAoM&t=729s) [Bài 4 · 15:49](https://www.youtube.com/watch?v=p91sMdfPAoM&t=949s) [Bài 4 · 18:15](https://www.youtube.com/watch?v=p91sMdfPAoM&t=1095s) [Bài 4 · 20:10](https://www.youtube.com/watch?v=p91sMdfPAoM&t=1210s) 
+- Phong là đầu mối trăm bệnh; âm dương kín và cân bằng thì tinh thần yên. [Bài 5 · 01:34](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=94s) [Bài 5 · 16:41](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1001s) 
+- Tà mùa này phát bệnh mùa sau; năm vị quá độ hại năm tạng. [Bài 5 · 18:02](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1082s) [Bài 5 · 21:06](https://www.youtube.com/watch?v=QEUBp2WP8Zs&t=1266s) 
 
 ## Thiên 4. Kim Quỹ Chân Ngôn Luận
 
-- Gió tám phương ứng năm phong trong tạng; mỗi mùa bệnh phát một vùng. [B6 04:25](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=265s) [B6 07:40](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=460s) 
-- Xếp âm dương cho lưng bụng, trên dưới, tạng phủ. [B6 13:25](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=805s) [B6 22:00](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=1320s) 
-- Năm phương, sắc, vị, số, vật loại quy về năm tạng. [B6 25:20](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=1520s) [B7 05:31](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=331s) [B7 16:34](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=994s) [B7 23:07](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=1387s) 
+- Gió tám phương ứng năm phong trong tạng; mỗi mùa bệnh phát một vùng. [Bài 6 · 04:25](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=265s) [Bài 6 · 07:40](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=460s) 
+- Xếp âm dương cho lưng bụng, trên dưới, tạng phủ. [Bài 6 · 13:25](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=805s) [Bài 6 · 22:00](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=1320s) 
+- Năm phương, sắc, vị, số, vật loại quy về năm tạng. [Bài 6 · 25:20](https://www.youtube.com/watch?v=fG4ZdWnqNes&t=1520s) [Bài 7 · 05:31](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=331s) [Bài 7 · 16:34](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=994s) [Bài 7 · 23:07](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=1387s) 
 
 ## Thiên 5. Âm Dương Ứng Tượng Đại Luận
 
-- Âm dương là đạo của trời đất; thanh dương lên, trọc âm xuống. [B7 29:06](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=1746s) [B8 00:41](https://www.youtube.com/watch?v=PuLwKal9wlg&t=41s) 
-- Cực thì chuyển hoá; thịnh bên nào bệnh theo bên ấy. [B8 04:59](https://www.youtube.com/watch?v=PuLwKal9wlg&t=299s) [B9 00:03](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=3s) 
-- Nguyên nhân gồm ngoại khí và tình chí; người ứng với trời đất. [B9 06:19](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=379s) [B10 02:02](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=122s) 
-- Phép trị: chữa sớm, theo vị trí, theo âm dương, hư thì bổ, thực thì tả. [B10 05:50](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=350s) [B10 25:57](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=1557s) [B11 00:00](https://www.youtube.com/watch?v=6pjxyU22e5M&t=0s) [B11 03:08](https://www.youtube.com/watch?v=6pjxyU22e5M&t=188s) 
+- Âm dương là đạo của trời đất; thanh dương lên, trọc âm xuống. [Bài 7 · 29:06](https://www.youtube.com/watch?v=RycEAR0TTqQ&t=1746s) [Bài 8 · 00:41](https://www.youtube.com/watch?v=PuLwKal9wlg&t=41s) 
+- Cực thì chuyển hoá; thịnh bên nào bệnh theo bên ấy. [Bài 8 · 04:59](https://www.youtube.com/watch?v=PuLwKal9wlg&t=299s) [Bài 9 · 00:03](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=3s) 
+- Nguyên nhân gồm ngoại khí và tình chí; người ứng với trời đất. [Bài 9 · 06:19](https://www.youtube.com/watch?v=Nug4pbaIzIE&t=379s) [Bài 10 · 02:02](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=122s) 
+- Phép trị: chữa sớm, theo vị trí, theo âm dương, hư thì bổ, thực thì tả. [Bài 10 · 05:50](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=350s) [Bài 10 · 25:57](https://www.youtube.com/watch?v=UnL6XqU4E9o&t=1557s) [Bài 11 · 00:00](https://www.youtube.com/watch?v=6pjxyU22e5M&t=0s) [Bài 11 · 03:08](https://www.youtube.com/watch?v=6pjxyU22e5M&t=188s) 
 
 ## Thiên 6. Âm Dương Ly Hợp Luận
 
-- Ba dương, ba âm: mỗi bên có kinh mở, kinh đóng, kinh bản lề, phối hợp thành một. [B11 10:15](https://www.youtube.com/watch?v=6pjxyU22e5M&t=615s) [B11 12:45](https://www.youtube.com/watch?v=6pjxyU22e5M&t=765s) 
+- Ba dương, ba âm: mỗi bên có kinh mở, kinh đóng, kinh bản lề, phối hợp thành một. [Bài 11 · 10:15](https://www.youtube.com/watch?v=6pjxyU22e5M&t=615s) [Bài 11 · 12:45](https://www.youtube.com/watch?v=6pjxyU22e5M&t=765s) 
 
 ## Thiên 7. Âm Dương Biệt Luận
 
-- Mạch mang âm dương: lấy vị mạch làm gốc, phân biệt mạch đến đi, nhanh chậm. [B11 15:24](https://www.youtube.com/watch?v=6pjxyU22e5M&t=924s) [B11 23:32](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1412s) [B12 01:44](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=104s) 
-- Các cặp kinh phát bệnh có chứng riêng. [B12 07:37](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=457s) [B12 22:33](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=1353s) 
-- Sinh dương, tử âm, các chứng kết và những mạch báo kỳ hạn nguy. [B13 09:52](https://www.youtube.com/watch?v=4UdswqON8dw&t=592s) [B13 17:40](https://www.youtube.com/watch?v=4UdswqON8dw&t=1060s) [B13 27:32](https://www.youtube.com/watch?v=4UdswqON8dw&t=1652s) 
+- Mạch mang âm dương: lấy vị mạch làm gốc, phân biệt mạch đến đi, nhanh chậm. [Bài 11 · 15:24](https://www.youtube.com/watch?v=6pjxyU22e5M&t=924s) [Bài 11 · 23:32](https://www.youtube.com/watch?v=6pjxyU22e5M&t=1412s) [Bài 12 · 01:44](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=104s) 
+- Các cặp kinh phát bệnh có chứng riêng. [Bài 12 · 07:37](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=457s) [Bài 12 · 22:33](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=1353s) 
+- Sinh dương, tử âm, các chứng kết và những mạch báo kỳ hạn nguy. [Bài 13 · 09:52](https://www.youtube.com/watch?v=4UdswqON8dw&t=592s) [Bài 13 · 17:40](https://www.youtube.com/watch?v=4UdswqON8dw&t=1060s) [Bài 13 · 27:32](https://www.youtube.com/watch?v=4UdswqON8dw&t=1652s) 
 
 ## Thiên 8. Linh Lan Bí Điển Luận
 
-- Mười hai tạng phủ như triều đình, tâm làm vua; tâm sáng thì tất cả yên. [B14 00:48](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=48s) [B14 07:34](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=454s) [B14 10:41](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=641s) 
+- Mười hai tạng phủ như triều đình, tâm làm vua; tâm sáng thì tất cả yên. [Bài 14 · 00:48](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=48s) [Bài 14 · 07:34](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=454s) [Bài 14 · 10:41](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=641s) 
 
 ## Thiên 9. Lục Tiết Tạng Tượng Luận
 
-- Chu kỳ lịch (60 ngày, hậu, khí, mùa) và thái quá, bất cập của khí trời. [B14 17:10](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=1030s) [B14 22:39](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=1359s) [B15 00:00](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=0s) 
-- Trời nuôi bằng năm khí, đất nuôi bằng năm vị. [B15 08:06](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=486s) 
-- Tạng tượng: mỗi tạng hiện ra ngoài ở đâu, thông mùa nào. [B15 10:16](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=616s) [B15 15:53](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=953s) [B15 19:06](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=1146s) 
-- So mạch nhân nghinh và thốn khẩu; quan cách. [B15 21:43](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=1303s) [B16 00:00](https://www.youtube.com/watch?v=_rLorumysZ4&t=0s) 
+- Chu kỳ lịch (60 ngày, hậu, khí, mùa) và thái quá, bất cập của khí trời. [Bài 14 · 17:10](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=1030s) [Bài 14 · 22:39](https://www.youtube.com/watch?v=DY0wGGFGW3s&t=1359s) [Bài 15 · 00:00](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=0s) 
+- Trời nuôi bằng năm khí, đất nuôi bằng năm vị. [Bài 15 · 08:06](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=486s) 
+- Tạng tượng: mỗi tạng hiện ra ngoài ở đâu, thông mùa nào. [Bài 15 · 10:16](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=616s) [Bài 15 · 15:53](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=953s) [Bài 15 · 19:06](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=1146s) 
+- So mạch nhân nghinh và thốn khẩu; quan cách. [Bài 15 · 21:43](https://www.youtube.com/watch?v=Jy-Mh719N0M&t=1303s) [Bài 16 · 00:00](https://www.youtube.com/watch?v=_rLorumysZ4&t=0s) 
 
 ## Thiên 10. Ngũ Tạng Sinh Thành
 
-- Chỗ hợp, vẻ tươi, tạng chế; ăn lệch năm vị. [B16 02:32](https://www.youtube.com/watch?v=_rLorumysZ4&t=152s) [B16 04:25](https://www.youtube.com/watch?v=_rLorumysZ4&t=265s) 
-- Năm sắc sống chết, xem mắt. [B16 09:43](https://www.youtube.com/watch?v=_rLorumysZ4&t=583s) [B16 12:43](https://www.youtube.com/watch?v=_rLorumysZ4&t=763s) 
-- Ngủ thì huyết về can; trúng gió sinh tý; đau đầu xét trên dưới hư thực. [B17 00:00](https://www.youtube.com/watch?v=DEj-blPPX08&t=0s) [B17 10:08](https://www.youtube.com/watch?v=DEj-blPPX08&t=608s) [B17 15:18](https://www.youtube.com/watch?v=DEj-blPPX08&t=918s) 
-- Hợp sắc với mạch; còn vị khí thì còn sống. [B17 25:34](https://www.youtube.com/watch?v=DEj-blPPX08&t=1534s) [B18 10:07](https://www.youtube.com/watch?v=2znAXUz6QoE&t=607s) 
+- Chỗ hợp, vẻ tươi, tạng chế; ăn lệch năm vị. [Bài 16 · 02:32](https://www.youtube.com/watch?v=_rLorumysZ4&t=152s) [Bài 16 · 04:25](https://www.youtube.com/watch?v=_rLorumysZ4&t=265s) 
+- Năm sắc sống chết, xem mắt. [Bài 16 · 09:43](https://www.youtube.com/watch?v=_rLorumysZ4&t=583s) [Bài 16 · 12:43](https://www.youtube.com/watch?v=_rLorumysZ4&t=763s) 
+- Ngủ thì huyết về can; trúng gió sinh tý; đau đầu xét trên dưới hư thực. [Bài 17 · 00:00](https://www.youtube.com/watch?v=DEj-blPPX08&t=0s) [Bài 17 · 10:08](https://www.youtube.com/watch?v=DEj-blPPX08&t=608s) [Bài 17 · 15:18](https://www.youtube.com/watch?v=DEj-blPPX08&t=918s) 
+- Hợp sắc với mạch; còn vị khí thì còn sống. [Bài 17 · 25:34](https://www.youtube.com/watch?v=DEj-blPPX08&t=1534s) [Bài 18 · 10:07](https://www.youtube.com/watch?v=2znAXUz6QoE&t=607s) 
 
 ## Thiên 11. Ngũ Tạng Biệt Luận
 
-- Phân phủ kỳ hằng (tàng mà không tả) và phủ truyền hoá (tả mà không tàng). [B18 15:36](https://www.youtube.com/watch?v=2znAXUz6QoE&t=936s) [B18 19:26](https://www.youtube.com/watch?v=2znAXUz6QoE&t=1166s) 
-- Mạch khí khẩu phản ánh năm tạng; chữa bệnh phải xem đại tiểu tiện, tình chí. [B18 25:30](https://www.youtube.com/watch?v=2znAXUz6QoE&t=1530s) [B18 28:04](https://www.youtube.com/watch?v=2znAXUz6QoE&t=1684s) 
+- Phân phủ kỳ hằng (tàng mà không tả) và phủ truyền hoá (tả mà không tàng). [Bài 18 · 15:36](https://www.youtube.com/watch?v=2znAXUz6QoE&t=936s) [Bài 18 · 19:26](https://www.youtube.com/watch?v=2znAXUz6QoE&t=1166s) 
+- Mạch khí khẩu phản ánh năm tạng; chữa bệnh phải xem đại tiểu tiện, tình chí. [Bài 18 · 25:30](https://www.youtube.com/watch?v=2znAXUz6QoE&t=1530s) [Bài 18 · 28:04](https://www.youtube.com/watch?v=2znAXUz6QoE&t=1684s) 
 
 ## Thiên 12. Dị Pháp Phương Nghi Luận
 
-- Một bệnh nhiều phép chữa vì đất đai, nếp ăn khác nhau. [B19 01:30](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=90s) [B19 02:17](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=137s) [B19 07:07](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=427s) 
+- Một bệnh nhiều phép chữa vì đất đai, nếp ăn khác nhau. [Bài 19 · 01:30](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=90s) [Bài 19 · 02:17](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=137s) [Bài 19 · 07:07](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=427s) 
 
 ## Thiên 13. Di Tinh Biến Khí Luận
 
-- Người xưa bệnh nông, chỉ cần di tinh biến khí; người nay lo toan nên bệnh sâu. [B19 10:52](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=652s) [B19 14:07](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=847s) 
-- Cốt yếu là sắc, mạch và thần. [B19 15:24](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=924s) [B19 23:21](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=1401s) 
+- Người xưa bệnh nông, chỉ cần di tinh biến khí; người nay lo toan nên bệnh sâu. [Bài 19 · 10:52](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=652s) [Bài 19 · 14:07](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=847s) 
+- Cốt yếu là sắc, mạch và thần. [Bài 19 · 15:24](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=924s) [Bài 19 · 23:21](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=1401s) 
 
 ## Thiên 14. Thang Dịch Lao Lễ Luận
 
-- Thang dịch, rượu thuốc làm từ ngũ cốc. [B19 27:08](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=1628s) [B20 00:00](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=0s) 
-- Bệnh không lui vì người bệnh không tin, thần không hợp tác. [B20 02:29](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=149s) [B20 03:59](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=239s) 
-- Chứng ứ nước: điều âm dương, trừ ứ, ra mồ hôi, thông tiểu tiện. [B20 07:36](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=456s) [B20 09:14](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=554s) 
+- Thang dịch, rượu thuốc làm từ ngũ cốc. [Bài 19 · 27:08](https://www.youtube.com/watch?v=dNZtNCUZL2w&t=1628s) [Bài 20 · 00:00](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=0s) 
+- Bệnh không lui vì người bệnh không tin, thần không hợp tác. [Bài 20 · 02:29](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=149s) [Bài 20 · 03:59](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=239s) 
+- Chứng ứ nước: điều âm dương, trừ ứ, ra mồ hôi, thông tiểu tiện. [Bài 20 · 07:36](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=456s) [Bài 20 · 09:14](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=554s) 
 
 ## Thiên 15. Ngọc Bản Luận Yếu
 
-- Quy độ và kỳ hằng: đo nông sâu qua sắc trên mặt và mạch. [B20 13:32](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=812s) [B20 17:45](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=1065s) [B20 24:54](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=1494s) 
-- Thuận nghịch của sắc, cô mạch và hư mạch. [B21 00:00](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=0s) [B21 02:30](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=150s) 
+- Quy độ và kỳ hằng: đo nông sâu qua sắc trên mặt và mạch. [Bài 20 · 13:32](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=812s) [Bài 20 · 17:45](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=1065s) [Bài 20 · 24:54](https://www.youtube.com/watch?v=wPvrdRRqU1I&t=1494s) 
+- Thuận nghịch của sắc, cô mạch và hư mạch. [Bài 21 · 00:00](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=0s) [Bài 21 · 02:30](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=150s) 
 
 ## Thiên 16. Chẩn Yếu Kinh Chung Luận
 
-- Khí người theo tháng; châm nông sâu theo mùa và tránh phạm tạng. [B21 09:09](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=549s) [B21 13:20](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=800s) [B21 19:35](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=1175s) 
-- Dấu hiệu các kinh tuyệt khí. [B22 01:55](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=115s) [B22 08:31](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=511s) [B22 13:27](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=807s) 
+- Khí người theo tháng; châm nông sâu theo mùa và tránh phạm tạng. [Bài 21 · 09:09](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=549s) [Bài 21 · 13:20](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=800s) [Bài 21 · 19:35](https://www.youtube.com/watch?v=J6-g-Mrso_s&t=1175s) 
+- Dấu hiệu các kinh tuyệt khí. [Bài 22 · 01:55](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=115s) [Bài 22 · 08:31](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=511s) [Bài 22 · 13:27](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=807s) 
 
 ## Thiên 17. Mạch Yếu Tinh Vi Luận
 
-- Chẩn lúc sáng sớm; mạch dài ngắn, nhanh chậm, to nhỏ. [B22 22:00](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=1320s) [B22 28:24](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=1704s) [B23 02:30](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=150s) 
-- Sắc là hoa của khí; xem thần; tạng không giữ được là nguy. [B23 06:31](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=391s) [B23 10:23](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=623s) [B23 16:01](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=961s) 
-- Mạch bốn mùa và mộng chẩn. [B24 03:08](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=188s) [B24 08:48](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=528s) 
-- Mạch năm tạng và các biến chứng của bệnh. [B25 02:55](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=175s) [B25 19:23](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=1163s) 
-- Vị trí các bộ, hư thực, phép đẩy mạch. [B26 06:44](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=404s) [B26 13:51](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=831s) [B26 25:46](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1546s) 
+- Chẩn lúc sáng sớm; mạch dài ngắn, nhanh chậm, to nhỏ. [Bài 22 · 22:00](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=1320s) [Bài 22 · 28:24](https://www.youtube.com/watch?v=Vys8O0YCJMY&t=1704s) [Bài 23 · 02:30](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=150s) 
+- Sắc là hoa của khí; xem thần; tạng không giữ được là nguy. [Bài 23 · 06:31](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=391s) [Bài 23 · 10:23](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=623s) [Bài 23 · 16:01](https://www.youtube.com/watch?v=CYMiP5t6U0Q&t=961s) 
+- Mạch bốn mùa và mộng chẩn. [Bài 24 · 03:08](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=188s) [Bài 24 · 08:48](https://www.youtube.com/watch?v=9tMYOsjs2Ro&t=528s) 
+- Mạch năm tạng và các biến chứng của bệnh. [Bài 25 · 02:55](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=175s) [Bài 25 · 19:23](https://www.youtube.com/watch?v=bXDYwF8T_SE&t=1163s) 
+- Vị trí các bộ, hư thực, phép đẩy mạch. [Bài 26 · 06:44](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=404s) [Bài 26 · 13:51](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=831s) [Bài 26 · 25:46](https://www.youtube.com/watch?v=W8ZqKtJk1QM&t=1546s) 
 
 ## Thiên 18. Bình Nhân Khí Tượng Luận
 
-- Chuẩn năm nhịp một hơi; vị khí quyết định sống chết. [B27 02:10](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=130s) [B27 06:37](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=397s) 
-- Mạch bốn mùa lẫn nhau báo mùa phát bệnh. [B27 06:53](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=413s) [B27 09:22](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=562s) [B27 12:21](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=741s) 
-- Mạch thốn khẩu, mạch trái chứng, mạch bình bệnh tử của năm tạng. [B27 19:58](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=1198s) [B28 11:21](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=681s) [B28 17:45](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1065s) 
+- Chuẩn năm nhịp một hơi; vị khí quyết định sống chết. [Bài 27 · 02:10](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=130s) [Bài 27 · 06:37](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=397s) 
+- Mạch bốn mùa lẫn nhau báo mùa phát bệnh. [Bài 27 · 06:53](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=413s) [Bài 27 · 09:22](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=562s) [Bài 27 · 12:21](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=741s) 
+- Mạch thốn khẩu, mạch trái chứng, mạch bình bệnh tử của năm tạng. [Bài 27 · 19:58](https://www.youtube.com/watch?v=xsc_CZ7-MpE&t=1198s) [Bài 28 · 11:21](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=681s) [Bài 28 · 17:45](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1065s) 
 
 ## Thiên 19. Ngọc Cơ Chân Tạng Luận
 
-- Mạch bốn mùa thái quá, bất cập và triệu chứng đi kèm. [B28 22:42](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1362s) [B29 00:48](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=48s) [B29 10:25](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=625s) 
-- Khí vận một chiều theo tương sinh; bệnh truyền theo tương khắc, chữa phải chặn trước. [B29 17:51](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1071s) [B29 24:23](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1463s) 
+- Mạch bốn mùa thái quá, bất cập và triệu chứng đi kèm. [Bài 28 · 22:42](https://www.youtube.com/watch?v=OeBgMqWY5Eo&t=1362s) [Bài 29 · 00:48](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=48s) [Bài 29 · 10:25](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=625s) 
+- Khí vận một chiều theo tương sinh; bệnh truyền theo tương khắc, chữa phải chặn trước. [Bài 29 · 17:51](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1071s) [Bài 29 · 24:23](https://www.youtube.com/watch?v=zEBG1vmOQMM&t=1463s) 
 
 # Ý chính từng bài
 

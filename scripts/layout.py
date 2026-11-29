@@ -8,7 +8,7 @@ from transcript import ROOT
 DOCS = ROOT / "docs"
 CHANNEL_URL = "https://www.youtube.com/@Coyky"
 SITE_NAME = "Hoàng Đế Nội Kinh"
-SITE_SUB = "Bản chép lời bài giảng của thầy Ni Hải Hạ"
+SITE_SUB = "Bài giảng của thầy Ni Hải Hạ"
 DISCLAIMER = (
     "Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, "
     "không thay thế việc khám và chữa bệnh."
@@ -54,10 +54,10 @@ def page(title, body, depth=0, active="", scripts=()):
     nav = "".join(
         f'<a href="{base}{href}"{" aria-current=page" if key == active else ""}>{label}</a>'
         for key, href, label in (
-            ("home", "index.html", "Mục lục"),
-            ("summary", "tong-hop.html", "Tổng hợp"),
-            ("search", "tim-kiem.html", "Tìm kiếm"),
-            ("terms", "thuat-ngu.html", "Thuật ngữ"),
+            ("start", "index.html", "Bắt đầu"),
+            ("topics", "chuyen-de.html", "Chuyên đề"),
+            ("lessons", "bai-giang.html", "Bài giảng"),
+            ("lookup", "tra-cuu.html", "Tra cứu"),
         )
     )
     tags = "".join(f'<script src="{base}assets/{s}" defer></script>' for s in scripts)
@@ -87,6 +87,26 @@ def page(title, body, depth=0, active="", scripts=()):
 </body>
 </html>
 """
+
+
+def write_redirect(path, target):
+    """Trang giữ đường dẫn cũ: chuyển ngay sang trang mới, giữ nguyên "?..." và "#..."."""
+    write(path, f"""<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<title>{SITE_NAME}</title>
+<script>location.replace("{target}" + location.search + location.hash)</script>
+<meta http-equiv="refresh" content="0; url={target}">
+</head>
+<body>
+<p><a href="{target}">Chuyển sang trang mới</a></p>
+</body>
+</html>
+""")
 
 
 def watch_url(video_id, seconds):

@@ -2,11 +2,11 @@
 > Ba âm ba dương, đường truyền bệnh và dấu hiệu kinh khí cạn.
 
 ## Khai, hợp, khu
-| Vai trò | Ba kinh dương | Ba kinh âm |
-|---|---|---|
-| Mở ra | Thái dương | Thái âm |
-| Đóng lại | Dương minh | Quyết âm |
-| Bản lề | Thiếu dương | Thiếu âm |
+| Vai trò | Ba kinh dương | Ba kinh âm | Dẫn |
+|---|---|---|---|
+| Mở ra | Thái dương | Thái âm | {11:615}{11:794} |
+| Đóng lại | Dương minh | Quyết âm | {11:664}{11:794} |
+| Bản lề | Thiếu dương | Thiếu âm | {11:639}{11:794} |
 
 - Ví như ngày sống: sáng mở mắt, ngày hoạt động, tối khép mắt. Mỗi bộ ba phối hợp thành một khối. {11:615}{11:765}
 - Khi bệnh: mở mắt không khép được là chuyện của dương minh, mở không ra là thái dương. Mồ hôi cũng đóng mở theo ba kinh này. {12:239}{18:480}
@@ -17,21 +17,21 @@
 - Nhị dương bệnh phát ở tâm tỳ (huyết hư); các cặp kinh cùng bệnh sinh chứng riêng. {12:455}{12:1353}
 
 ## So mạch nhân nghinh với thốn khẩu
-| Lớn hơn | Nhân nghinh (cổ) lớn: bệnh ở | Thốn khẩu lớn: bệnh ở |
-|---|---|---|
-| 1 lần | Thiếu dương | Quyết âm |
-| 2 lần | Thái dương | Thiếu âm |
-| 3 lần | Dương minh | Thái âm |
-| Từ 4 lần | Cách dương | Quan âm |
+| Lớn hơn | Nhân nghinh (cổ) lớn: bệnh ở | Thốn khẩu lớn: bệnh ở | Dẫn |
+|---|---|---|---|
+| 1 lần | Thiếu dương | Quyết âm | {15:1303}{15:1322} |
+| 2 lần | Thái dương | Thiếu âm | {15:1303}{15:1322} |
+| 3 lần | Dương minh | Thái âm | {15:1303}{15:1322} |
+| Từ 4 lần | Cách dương | Quan âm | {15:1303}{15:1322} |
 
 Cả hai cùng gấp bốn là quan cách, rất nguy. {15:1303}
 
 ## Khí của người theo tháng âm lịch
-| Tháng | 1, 2 | 3, 4 | 5, 6 | 7, 8 | 9, 10 | 11, 12 |
-|---|---|---|---|---|---|---|
-| Khí ở | Can | Tỳ | Đầu | Phế | Tâm | Thận |
+| Tháng | 1, 2 | 3, 4 | 5, 6 | 7, 8 | 9, 10 | 11, 12 | Dẫn |
+|---|---|---|---|---|---|---|---|
+| Khí ở | Can | Tỳ | Đầu | Phế | Tâm | Thận | {21:576}{21:658} |
 
-Theo thiên Chẩn Yếu Kinh Chung. {21:549}
+Theo thiên Chẩn Yếu Kinh Chung.
 
 ## Dấu hiệu kinh khí tuyệt
 | Kinh | Dấu hiệu | Dẫn |
