@@ -2,11 +2,11 @@
 > Ba âm ba dương, đường truyền bệnh và dấu hiệu kinh khí cạn.
 
 ## Khai, hợp, khu
-| Kinh | Vai trò | Ba kinh | Vai trò |
-|---|---|---|---|
-| Thái dương | Mở ra | Thái âm | Mở ra |
-| Dương minh | Đóng lại | Quyết âm | Đóng lại |
-| Thiếu dương | Bản lề | Thiếu âm | Bản lề |
+| Vai trò | Ba kinh dương | Ba kinh âm |
+|---|---|---|
+| Mở ra | Thái dương | Thái âm |
+| Đóng lại | Dương minh | Quyết âm |
+| Bản lề | Thiếu dương | Thiếu âm |
 
 - Ví như ngày sống: sáng mở mắt, ngày hoạt động, tối khép mắt. Mỗi bộ ba phối hợp thành một khối. {11:615}{11:765}
 - Khi bệnh: mở mắt không khép được là chuyện của dương minh, mở không ra là thái dương. Mồ hôi cũng đóng mở theo ba kinh này. {12:239}{18:480}

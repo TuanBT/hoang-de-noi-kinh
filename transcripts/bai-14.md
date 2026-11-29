@@ -7,7 +7,7 @@ Chức phận mười hai tạng phủ, rồi chu kỳ trời đất theo Lục 
 Video: https://www.youtube.com/watch?v=DY0wGGFGW3s
 Nguồn chữ: phụ đề tự động của YouTube
 
-> Chữ được chép tự động từ video và chưa hiệu đính, có thể sai tên huyệt, vị thuốc, liều lượng hoặc thuật ngữ. Nội dung chỉ để học tập, tham khảo, không thay thế việc thăm khám, chẩn đoán, kê đơn hay điều trị của người có chuyên môn.
+> Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
 
 ## Kết thiên trước: bệnh ôn
 

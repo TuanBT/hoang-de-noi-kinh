@@ -16,7 +16,6 @@ chuyển thành chữ và sắp thành trang web tra cứu.
 | `docs/` | Trang web tĩnh: mục lục, trang tổng hợp, trang từng bài kèm video, tìm kiếm có hoặc không dấu, bảng thuật ngữ |
 | `TONG-HOP.md` | Toàn bộ phần tổng hợp trong một file |
 | `transcripts/` | Bản chữ từng bài (Markdown, mỗi đoạn có liên kết tới đúng mốc video) |
-| `docs/text/` | Bản chữ thuần `.txt`, gồm cả file gộp `toan-bo.txt` |
 | `data/` | Dữ liệu gốc (phụ đề, kết quả Whisper) và phần biên soạn (mục lục, thiên, thuật ngữ, sửa lỗi) |
 | `scripts/` | Mã tải, chép lời và dựng web |
 

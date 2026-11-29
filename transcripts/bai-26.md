@@ -7,7 +7,7 @@ Bệnh mới hay cũ, thực hay hư, nhận ra qua vị trí và hình mạch.
 Video: https://www.youtube.com/watch?v=W8ZqKtJk1QM
 Nguồn chữ: phụ đề tự động của YouTube
 
-> Chữ được chép tự động từ video và chưa hiệu đính, có thể sai tên huyệt, vị thuốc, liều lượng hoặc thuật ngữ. Nội dung chỉ để học tập, tham khảo, không thay thế việc thăm khám, chẩn đoán, kê đơn hay điều trị của người có chuyên môn.
+> Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
 
 ## Tà ẩn theo mùa; chuyện dị ứng
 

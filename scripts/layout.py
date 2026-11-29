@@ -10,9 +10,8 @@ CHANNEL_URL = "https://www.youtube.com/@Coyky"
 SITE_NAME = "Hoàng Đế Nội Kinh"
 SITE_SUB = "Bản chép lời bài giảng của thầy Ni Hải Hạ"
 DISCLAIMER = (
-    "Chữ được chép tự động từ video và chưa hiệu đính, có thể sai tên huyệt, vị thuốc, "
-    "liều lượng hoặc thuật ngữ. Nội dung chỉ để học tập, tham khảo, không thay thế việc "
-    "thăm khám, chẩn đoán, kê đơn hay điều trị của người có chuyên môn."
+    "Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, "
+    "không thay thế việc khám và chữa bệnh."
 )
 SOURCE_LABEL = {"youtube": "phụ đề tự động của YouTube", "whisper": "Whisper large-v3-turbo"}
 # Nút đổi giao diện: hiện mặt trăng khi đang sáng, mặt trời khi đang tối.
@@ -66,7 +65,7 @@ def page(title, body, depth=0, active="", scripts=()):
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(title)}</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <script src="{base}assets/theme.js"></script>
@@ -83,8 +82,7 @@ def page(title, body, depth=0, active="", scripts=()):
 {body}
 </main>
 <footer>
-<p><strong>Lưu ý.</strong> {DISCLAIMER}</p>
-<p>Nguồn video: kênh <a href="{CHANNEL_URL}">Cổ Y Ký</a> trên YouTube.</p>
+<p>{DISCLAIMER} Nguồn video: <a href="{CHANNEL_URL}">kênh Cổ Y Ký</a>.</p>
 </footer>
 </body>
 </html>

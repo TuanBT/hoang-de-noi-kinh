@@ -7,7 +7,7 @@ Thanh dương, trọc âm, lẽ hàn nhiệt cực điểm đảo chiều và n�
 Video: https://www.youtube.com/watch?v=PuLwKal9wlg
 Nguồn chữ: Whisper large-v3-turbo
 
-> Chữ được chép tự động từ video và chưa hiệu đính, có thể sai tên huyệt, vị thuốc, liều lượng hoặc thuật ngữ. Nội dung chỉ để học tập, tham khảo, không thay thế việc thăm khám, chẩn đoán, kê đơn hay điều trị của người có chuyên môn.
+> Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
 
 ## Thanh dương bốc lên, trọc âm đi xuống
 

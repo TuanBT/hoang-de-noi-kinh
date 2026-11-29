@@ -12,8 +12,8 @@ from transcript import ROOT, clock
 
 DATA = ROOT / "data" / "tonghop"
 CITE = re.compile(r"\{(?:(\d+):)?(\d+)\}")
-NOTE = ("Phần tổng hợp do AI biên soạn từ bản chép lời, chưa được người có chuyên môn rà soát. "
-        "Nội dung ghi lại quan niệm Đông y cổ truyền và ý kiến của người giảng, không phải khuyến cáo y khoa.")
+NOTE = ("Phần tổng hợp do AI biên soạn từ lời giảng, chưa được người có chuyên môn rà soát, "
+        "không phải khuyến cáo y khoa.")
 SECTIONS = {"Ý chính": "y", "Chuyện lâm sàng và vị thuốc": "chuyen", "Cần thận trọng": "than_trong"}
 # Sơ đồ hệ thống: từng chặng và các chuyên đề thuộc chặng đó.
 MAP = (
@@ -111,21 +111,34 @@ def lesson_blocks(lesson):
         return "".join(
             f'<li>{esc(r["text"])} {"".join(_seek_link(*ref) for ref in r["refs"])}</li>' for r in rows)
 
-    out = []
+    warning, out = "", []
     if notes["than_trong"]:
-        warnings = "".join(_warning(r, "".join(_seek_link(*ref) for ref in r["refs"])) for r in notes["than_trong"])
-        out.append(f'<details class="warn" open><summary>Cần thận trọng ({len(notes["than_trong"])})</summary>'
-                   f'<ul>{warnings}</ul></details>')
+        rows = "".join(_warning(r, "".join(_seek_link(*ref) for ref in r["refs"])) for r in notes["than_trong"])
+        warning = (f'<details class="warn" open><summary>Cần thận trọng ({len(notes["than_trong"])})</summary>'
+                   f'<ul>{rows}</ul></details>')
     if notes["y"]:
-        out.append(f'<section class="summary" id="y-chinh"><h2>Ý chính của bài</h2><ul>{items(notes["y"])}</ul></section>')
+        out.append(f'<section class="summary" id="y-chinh"><ul>{items(notes["y"])}</ul></section>')
     if notes["chuyen"]:
         out.append(f'<section class="summary"><h2>Chuyện lâm sàng và vị thuốc</h2>'
-                   f'<p class="meta">Lời kể và cách làm của người giảng, không phải hướng dẫn điều trị.</p>'
+                   f'<p class="meta">Lời kể của người giảng, không phải hướng dẫn điều trị.</p>'
                    f'<ul>{items(notes["chuyen"])}</ul></section>')
-    return "\n".join(out)
+    return warning, "\n".join(out)
 
 
 # ---------- chuyên đề ----------
+
+def table_html(head, body, base):
+    """Bảng từ 4 cột trở lên được xếp thành thẻ trên điện thoại, nên mỗi ô mang tên cột."""
+    def cell(i, text):
+        empty = ' class="empty"' if not text else ""
+        return f'<td data-label="{esc(head[i])}"{empty}><span>{inline(text, base)}</span></td>'
+
+    cls = "table wide" if len(head) >= 4 else "table"
+    return (f'<div class="{cls}"><table><thead><tr>' +
+            "".join(f"<th>{inline(c, base)}</th>" for c in head) + "</tr></thead><tbody>" +
+            "".join("<tr>" + "".join(cell(i, c) for i, c in enumerate(r)) + "</tr>" for r in body) +
+            "</tbody></table></div>")
+
 
 def render(markdown, base):
     """Bộ chuyển Markdown tối giản: tiêu đề, đoạn, danh sách, bảng."""
@@ -140,10 +153,7 @@ def render(markdown, base):
             head, body = cells[0], cells[2:]
             if any(len(r) != len(head) for r in body):
                 raise SystemExit(f"Bảng lệch số cột: {rows[0]}")
-            out.append('<div class="table"><table><thead><tr>' +
-                       "".join(f"<th>{inline(c, base)}</th>" for c in head) + "</tr></thead><tbody>" +
-                       "".join("<tr>" + "".join(f"<td>{inline(c, base)}</td>" for c in r) + "</tr>" for r in body) +
-                       "</tbody></table></div>")
+            out.append(table_html(head, body, base))
             rows.clear()
 
     heading = 0
@@ -261,13 +271,10 @@ def build(lessons, chapters):
         cards = "".join(f'<a href="he-thong/{s}.html"><strong>{esc(by_slug[s]["ten"])}</strong>'
                         f'<span>{esc(by_slug[s]["mo_ta"])}</span></a>' for s in slugs)
         stages.append(f'<li><h3><span>{step}</span>{name}</h3><div>{cards}</div></li>')
-    ideas = sum(len(l["ghi_chu"]["y"]) for l in lessons)
     overview = (DATA / "tong-ket.md").read_text().replace(
         "trang **Cần thận trọng**", "trang **Cần thận trọng** bên dưới")
     _shell("Tổng hợp", f"""<article class="doc wide">
 <h1>Tổng hợp và hệ thống kiến thức</h1>
-<p class="lead">{len(lessons)} bài giảng, {ideas} ý chính, mỗi ý dẫn về đúng đoạn trong video.</p>
-<p><a href="text/tong-hop.md" download>Tải toàn bộ phần tổng hợp (.md)</a></p>
 <h2>Sơ đồ hệ thống</h2>
 <ol class="map">{''.join(stages)}</ol>
 <div class="shortcuts">
@@ -277,13 +284,13 @@ def build(lessons, chapters):
 </div>
 {render(overview, "")}
 <h2>Ý chính từng bài</h2>
-<ol class="lesson-list">{''.join(f'<li><a href="bai/{l["slug"]}.html#y-chinh">Bài {l["so"]}</a> {esc(l["tom_tat"])}</li>' for l in lessons)}</ol>
+<ol class="lesson-list">{''.join(f'<li><a href="bai/{l["slug"]}.html#y-chinh"><strong>Bài {l["so"]}</strong> {esc(l["tom_tat"])}</a></li>' for l in lessons)}</ol>
 </article>""", "tong-hop.html", depth=0)
 
     export(lessons, chapters, order)
 
 
-# ---------- một file Markdown để tải, in hoặc đọc trên GitHub ----------
+# ---------- một file Markdown để đọc trên GitHub ----------
 
 def export(lessons, chapters, order):
     def link(match, default=None):
@@ -317,5 +324,4 @@ def export(lessons, chapters, order):
                 out.append(f"- {r['text']} {cites}{tail}")
             out.append("")
     text = "\n".join(out) + "\n"
-    write(DOCS / "text" / "tong-hop.md", text)
     write(ROOT / "TONG-HOP.md", text)

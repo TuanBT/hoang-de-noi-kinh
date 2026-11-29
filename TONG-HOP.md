@@ -1,6 +1,6 @@
 # Hoàng Đế Nội Kinh: tổng hợp bài giảng
 
-> Phần tổng hợp do AI biên soạn từ bản chép lời, chưa được người có chuyên môn rà soát. Nội dung ghi lại quan niệm Đông y cổ truyền và ý kiến của người giảng, không phải khuyến cáo y khoa.
+> Phần tổng hợp do AI biên soạn từ lời giảng, chưa được người có chuyên môn rà soát, không phải khuyến cáo y khoa.
 
 # Tổng kết
 
@@ -189,11 +189,11 @@ Theo Nạn Kinh. [B1 10:40](https://www.youtube.com/watch?v=aMeQbD65qOI&t=640s) 
 > Ba âm ba dương, đường truyền bệnh và dấu hiệu kinh khí cạn.
 
 ## Khai, hợp, khu
-| Kinh | Vai trò | Ba kinh | Vai trò |
-|---|---|---|---|
-| Thái dương | Mở ra | Thái âm | Mở ra |
-| Dương minh | Đóng lại | Quyết âm | Đóng lại |
-| Thiếu dương | Bản lề | Thiếu âm | Bản lề |
+| Vai trò | Ba kinh dương | Ba kinh âm |
+|---|---|---|
+| Mở ra | Thái dương | Thái âm |
+| Đóng lại | Dương minh | Quyết âm |
+| Bản lề | Thiếu dương | Thiếu âm |
 
 - Ví như ngày sống: sáng mở mắt, ngày hoạt động, tối khép mắt. Mỗi bộ ba phối hợp thành một khối. [B11 10:15](https://www.youtube.com/watch?v=6pjxyU22e5M&t=615s) [B11 12:45](https://www.youtube.com/watch?v=6pjxyU22e5M&t=765s) 
 - Khi bệnh: mở mắt không khép được là chuyện của dương minh, mở không ra là thái dương. Mồ hôi cũng đóng mở theo ba kinh này. [B12 03:59](https://www.youtube.com/watch?v=EyjdQ5vOCCo&t=239s) [B18 08:00](https://www.youtube.com/watch?v=2znAXUz6QoE&t=480s) 
@@ -579,16 +579,26 @@ Chỗ sắc vàng, lời đọc trong video nghe như "đá từ thạch"; nguy�
 - Xuân hạ dưỡng dương, thu đông dưỡng âm. [B3 24:22](https://www.youtube.com/watch?v=jB5uBV_Qr28&t=1462s) 
 
 ## Chu kỳ đời người
-| Mốc nữ | Biến đổi | Mốc nam | Biến đổi |
-|---|---|---|---|
-| 7 | Thay răng, tóc dài | 8 | Thay răng |
-| 14 | Có kinh | 16 | Thiên quý đến |
-| 21 | Mọc răng khôn, hết cao | 24 | Hết cao, gân xương rắn |
-| 28 | Thịnh nhất | 32 | Gân cơ thịnh nhất |
-| 35 | Dương minh suy, mặt sạm, rụng tóc | 40 | Thận khí suy |
-| 42 | Ba kinh dương suy, tóc bạc | 48 | Dương khí trên cạn, tóc bạc |
-| 49 | Hết sinh đẻ | 56 | Can khí suy, gân cứng |
-| | | 64 | Răng tóc rụng |
+| Tuổi nữ | Biến đổi |
+|---|---|
+| 7 | Thay răng, tóc dài |
+| 14 | Có kinh |
+| 21 | Mọc răng khôn, hết cao |
+| 28 | Thịnh nhất |
+| 35 | Dương minh suy, mặt sạm, rụng tóc |
+| 42 | Ba kinh dương suy, tóc bạc |
+| 49 | Hết sinh đẻ |
+
+| Tuổi nam | Biến đổi |
+|---|---|
+| 8 | Thay răng |
+| 16 | Thiên quý đến |
+| 24 | Hết cao, gân xương rắn |
+| 32 | Gân cơ thịnh nhất |
+| 40 | Thận khí suy |
+| 48 | Dương khí trên cạn, tóc bạc |
+| 56 | Can khí suy, gân cứng |
+| 64 | Răng tóc rụng |
 
 [B2 00:00](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=0s) [B2 11:49](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=709s) [B2 14:50](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=890s) [B2 15:21](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=921s) [B2 16:36](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=996s) [B2 19:08](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1148s) [B2 21:57](https://www.youtube.com/watch?v=Sbo4U8Frpgs&t=1317s) 
 

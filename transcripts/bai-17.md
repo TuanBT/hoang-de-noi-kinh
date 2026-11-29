@@ -7,7 +7,7 @@ Huyết về can khi ngủ, chứng tý, đau đầu và phép hợp sắc với
 Video: https://www.youtube.com/watch?v=DEj-blPPX08
 Nguồn chữ: phụ đề tự động của YouTube
 
-> Chữ được chép tự động từ video và chưa hiệu đính, có thể sai tên huyệt, vị thuốc, liều lượng hoặc thuật ngữ. Nội dung chỉ để học tập, tham khảo, không thay thế việc thăm khám, chẩn đoán, kê đơn hay điều trị của người có chuyên môn.
+> Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
 
 ## Giấc ngủ và huyết quy về can
 

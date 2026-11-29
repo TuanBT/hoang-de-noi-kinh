@@ -20,16 +20,26 @@
 - Xuân hạ dưỡng dương, thu đông dưỡng âm. {3:1462}
 
 ## Chu kỳ đời người
-| Mốc nữ | Biến đổi | Mốc nam | Biến đổi |
-|---|---|---|---|
-| 7 | Thay răng, tóc dài | 8 | Thay răng |
-| 14 | Có kinh | 16 | Thiên quý đến |
-| 21 | Mọc răng khôn, hết cao | 24 | Hết cao, gân xương rắn |
-| 28 | Thịnh nhất | 32 | Gân cơ thịnh nhất |
-| 35 | Dương minh suy, mặt sạm, rụng tóc | 40 | Thận khí suy |
-| 42 | Ba kinh dương suy, tóc bạc | 48 | Dương khí trên cạn, tóc bạc |
-| 49 | Hết sinh đẻ | 56 | Can khí suy, gân cứng |
-| | | 64 | Răng tóc rụng |
+| Tuổi nữ | Biến đổi |
+|---|---|
+| 7 | Thay răng, tóc dài |
+| 14 | Có kinh |
+| 21 | Mọc răng khôn, hết cao |
+| 28 | Thịnh nhất |
+| 35 | Dương minh suy, mặt sạm, rụng tóc |
+| 42 | Ba kinh dương suy, tóc bạc |
+| 49 | Hết sinh đẻ |
+
+| Tuổi nam | Biến đổi |
+|---|---|
+| 8 | Thay răng |
+| 16 | Thiên quý đến |
+| 24 | Hết cao, gân xương rắn |
+| 32 | Gân cơ thịnh nhất |
+| 40 | Thận khí suy |
+| 48 | Dương khí trên cạn, tóc bạc |
+| 56 | Can khí suy, gân cứng |
+| 64 | Răng tóc rụng |
 
 {2:0}{2:709}{2:890}{2:921}{2:996}{2:1163}{2:1317}
 

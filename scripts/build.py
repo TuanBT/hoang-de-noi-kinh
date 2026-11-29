@@ -72,6 +72,11 @@ def build_lesson(lesson, prev, nxt, count):
         return f'<a class="{cls}" href="{other["slug"]}.html"><small>{label}</small>Bài {other["so"]}</a>'
 
     pager = f'<nav class="pager">{step(prev, "← Bài trước", "prev")}{step(nxt, "Bài sau →", "next")}</nav>'
+    warning, summary = synthesis.lesson_blocks(lesson)
+    names = ([("y", "Ý chính", "")] if summary else []) + [("chu", "Lời giảng", ""), ("muc", "Mục lục", "narrow")]
+    tabs = "".join(f'<button type="button" role="tab" class="{cls}" data-tab="{key}">{label}</button>'
+                   for key, label, cls in names)
+    summary_panel = f'<div data-panel="y">{summary}</div>' if summary else ""
     content = f"""
 <div class="lesson">
 <aside>
@@ -85,46 +90,35 @@ def build_lesson(lesson, prev, nxt, count):
 <h1>Hoàng Đế Nội Kinh, bài {n}</h1>
 <div class="chips">{chips}</div>
 <p class="lead">{esc(lesson['tom_tat'])}</p>
-<p class="meta">Nguồn chữ: {SOURCE_LABEL[lesson['nguon_loi']]} ·
-<a href="{watch_url(vid, 0)}">Xem trên YouTube</a> ·
-<a href="../text/bai-{lesson['slug']}.txt" download>Tải bản chữ (.txt)</a></p>
-{synthesis.lesson_blocks(lesson)}
-<p class="divider">Bản chép lời</p>
-<div class="transcript">
+{warning}
+<div class="tabbar" role="tablist" hidden>{tabs}</div>
+{summary_panel}
+<div class="transcript" data-panel="chu">
 {chr(10).join(body)}
 </div>
+<ol class="toc-list" data-panel="muc" hidden>{''.join(toc)}</ol>
 {pager}
 </article>
 </div>
 """
     write(DOCS / "bai" / f"{lesson['slug']}.html",
-          page(f"Bài {n} · {SITE_NAME}", content, depth=1, scripts=("lesson.js",)))
+          page(f"Bài {n} · {SITE_NAME}", content, depth=1, scripts=("lesson.js", "tabs.js")))
 
 
-def plain_text(lesson, markdown):
-    n = lesson["so"]
-    title = f"Hoàng Đế Nội Kinh, bài {n}"
+def transcript_markdown(lesson):
     link = watch_url(lesson["id"], 0).removesuffix("&t=0s")
-    out = [f"# {title}" if markdown else title.upper(), ""]
     chapters = "; ".join(f"Thiên {c['so']}: {c['ten']}" for c in lesson["thien"])
-    out += [chapters, "", lesson["tom_tat"], "", f"Video: {link}",
-            f"Nguồn chữ: {SOURCE_LABEL[lesson['nguon_loi']]}", "",
-            f"> {DISCLAIMER}" if markdown else f"Lưu ý: {DISCLAIMER}", ""]
+    out = [f"# Hoàng Đế Nội Kinh, bài {lesson['so']}", "", chapters, "", lesson["tom_tat"], "", f"Video: {link}",
+           f"Nguồn chữ: {SOURCE_LABEL[lesson['nguon_loi']]}", "", f"> {DISCLAIMER}", ""]
     for i, p in enumerate(lesson["paras"]):
         if i in lesson["heads"]:
-            name = lesson["heads"][i]
-            out += [f"## {name}" if markdown else f"--- {name} ---", ""]
-        stamp = clock(p["t"])
-        if markdown:
-            out += [f"[`{stamp}`]({watch_url(lesson['id'], p['t'])}) {p['text']}", ""]
-        else:
-            out += [f"[{stamp}] {p['text']}", ""]
+            out += [f"## {lesson['heads'][i]}", ""]
+        out += [f"[`{clock(p['t'])}`]({watch_url(lesson['id'], p['t'])}) {p['text']}", ""]
     return "\n".join(out)
 
 
 def build_home(lessons, chapters):
     total = sum(l["thoi_luong"] for l in lessons)
-    words = sum(l["so_tu"] for l in lessons)
     by_number = {l["so"]: l for l in lessons}
     blocks = []
     for c in chapters:
@@ -151,20 +145,19 @@ def build_home(lessons, chapters):
 <section class="hero">
 <h1>{SITE_NAME}</h1>
 <p class="lead">{SITE_SUB} về phần Tố Vấn, xếp theo từng thiên, kèm mốc thời gian để nghe lại đúng đoạn.</p>
-<p class="meta">{len(lessons)} bài · {hours(total)} · khoảng {round(words / 1000)} nghìn chữ</p>
+<p class="meta">{len(lessons)} bài · {hours(total)}</p>
 <form class="searchbar" action="tim-kiem.html">
-<input type="search" name="q" placeholder="Tìm trong toàn bộ bài giảng, ví dụ: âm dương, mạch huyền" aria-label="Từ cần tìm">
+<input type="search" name="q" placeholder="Tìm: âm dương, mạch huyền…" aria-label="Từ cần tìm">
 <button>Tìm</button>
 </form>
-<p class="meta"><a href="text/toan-bo.txt" download>Tải toàn bộ bản chữ (.txt)</a></p>
 </section>
 <a class="feature" href="tong-hop.html"><strong>Tổng hợp và hệ thống kiến thức →</strong>
-<span>Tổng kết khoá giảng, sơ đồ hệ thống, 9 chuyên đề kèm bảng tra, tóm tắt từng thiên, ý chính từng bài.</span></a>
-<div class="tabs" role="tablist"><a href="#theo-thien">Theo thiên</a><a href="#theo-bai">Theo bài giảng</a></div>
-<section id="theo-thien"><h2>Theo thiên trong sách Tố Vấn</h2><ol class="chapters">{''.join(blocks)}</ol></section>
-<section id="theo-bai"><h2>Theo bài giảng</h2><div class="cards">{''.join(cards)}</div></section>
+<span>Sơ đồ, 9 chuyên đề, bảng tra, tóm tắt từng thiên.</span></a>
+<div class="tabbar" role="tablist" hidden><button type="button" role="tab" data-tab="bai">Theo bài giảng</button><button type="button" role="tab" data-tab="thien">Theo thiên</button></div>
+<section data-panel="bai"><div class="cards">{''.join(cards)}</div></section>
+<section data-panel="thien"><ol class="chapters">{''.join(blocks)}</ol></section>
 """
-    write(DOCS / "index.html", page(f"{SITE_NAME} · {SITE_SUB}", content, active="home"))
+    write(DOCS / "index.html", page(f"{SITE_NAME} · {SITE_SUB}", content, active="home", scripts=("tabs.js",)))
 
 
 def build_search(lessons):
@@ -177,10 +170,9 @@ def build_search(lessons):
     content = """
 <h1>Tìm kiếm</h1>
 <form class="searchbar" id="form">
-<input type="search" id="q" name="q" placeholder="Gõ có dấu hoặc không dấu" aria-label="Từ cần tìm" autofocus>
+<input type="search" id="q" name="q" placeholder="Gõ có dấu hoặc không dấu" aria-label="Từ cần tìm">
 <button>Tìm</button>
 </form>
-<p class="meta">Gõ không dấu sẽ khớp mọi dấu. Gõ có dấu sẽ khớp đúng dấu. Dùng dấu <code>|</code> để tìm một trong nhiều cụm từ.</p>
 <p id="status" aria-live="polite"></p>
 <div id="results"></div>
 <noscript><p>Trang tìm kiếm cần bật JavaScript.</p></noscript>
@@ -221,9 +213,7 @@ def build_terms(lessons):
             )
         groups.append(f'<section><h2>{esc(group["nhom"])}</h2><ul class="terms">{"".join(rows)}</ul></section>')
     content = (
-        "<h1>Thuật ngữ</h1><p class=\"lead\">Mỗi thuật ngữ kèm những bài nhắc đến nhiều nhất. "
-        "Bấm tên thuật ngữ để xem mọi đoạn có nhắc.</p>"
-        "<p class=\"meta\">Số lần đếm trên chữ chép tự động nên chỉ gần đúng.</p>" + "".join(groups)
+        "<h1>Thuật ngữ</h1><p class=\"lead\">Bấm tên thuật ngữ để xem mọi đoạn có nhắc.</p>" + "".join(groups)
     )
     write(DOCS / "thuat-ngu.html", page(f"Thuật ngữ · {SITE_NAME}", content, active="terms"))
 
@@ -236,10 +226,7 @@ def main():
     for i, lesson in enumerate(lessons):
         build_lesson(lesson, lessons[i - 1] if i else None, lessons[i + 1] if i + 1 < len(lessons) else None,
                      len(lessons))
-        write(ROOT / "transcripts" / f"bai-{lesson['slug']}.md", plain_text(lesson, markdown=True))
-        write(DOCS / "text" / f"bai-{lesson['slug']}.txt", plain_text(lesson, markdown=False))
-    write(DOCS / "text" / "toan-bo.txt",
-          "\n\n".join(plain_text(l, markdown=False) for l in lessons))
+        write(ROOT / "transcripts" / f"bai-{lesson['slug']}.md", transcript_markdown(lesson))
     build_home(lessons, chapters)
     build_search(lessons)
     build_terms(lessons)

@@ -12,7 +12,8 @@
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+[hidden] { display: none !important; }
 body { margin: 0; background: var(--bg); color: var(--ink);
   font: 16.5px/1.75 var(--font-body); }
 /* Chữ sáng trên nền tối trông đậm hơn trên macOS, nên làm mịn cho thanh nét. */
@@ -35,7 +36,7 @@ h3 { font-size: 1.05rem; margin: 0 0 .3em; }
 .theme svg { width: 1.15rem; height: 1.15rem; }
 .theme .sun, :root[data-theme="dark"] .theme .moon { display: none; }
 :root[data-theme="dark"] .theme .sun { display: block; }
-.top nav a { color: var(--soft); text-decoration: none; }
+.top nav a { color: var(--soft); text-decoration: none; white-space: nowrap; }
 .top nav a[aria-current] { color: var(--accent); font-weight: 600; }
 main { max-width: 1180px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
 footer { max-width: 1180px; margin: 0 auto; padding: 1.2rem 1rem 3rem; border-top: 1px solid var(--line);
@@ -48,8 +49,14 @@ footer { max-width: 1180px; margin: 0 auto; padding: 1.2rem 1rem 3rem; border-to
   border: 1px solid var(--line); background: var(--panel); color: var(--ink); }
 .searchbar button { font: inherit; padding: .55rem 1.2rem; border: 0; border-radius: 8px;
   background: var(--accent); color: var(--panel); cursor: pointer; }
-.tabs { display: flex; gap: 1.2rem; border-bottom: 1px solid var(--line); padding-bottom: .5rem; }
-section { scroll-margin-top: 4rem; }
+/* Thanh tab bám dưới đầu trang (máy tính) hoặc dưới video (điện thoại): --stick là vị trí đó. */
+.tabbar { position: sticky; top: var(--stick, 3.45rem); z-index: 3; display: flex; margin: 1rem 0 1.2rem;
+  background: var(--bg); border-bottom: 1px solid var(--line); }
+.tabbar button { flex: 1; max-width: 13rem; padding: .7rem .5rem; font: inherit; font-size: .95rem; font-weight: 600;
+  background: none; border: 0; border-bottom: 3px solid transparent; color: var(--soft); cursor: pointer; }
+.tabbar button[aria-selected="true"] { color: var(--accent); border-bottom-color: var(--accent); }
+.tabbar .narrow { display: none; }
+[data-panel], [data-panel] [id] { scroll-margin-top: calc(var(--stick, 3.45rem) + 4rem); }
 .chips { display: flex; flex-wrap: wrap; gap: .4rem; }
 .chip { display: inline-block; padding: .1rem .65rem; border-radius: 99px; font-size: .85rem;
   background: var(--accent-soft); text-decoration: none; }
@@ -78,12 +85,13 @@ section { scroll-margin-top: 4rem; }
 .toc { overflow: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: .6rem 1rem; }
 .toc summary { cursor: pointer; font-weight: 600; }
 .toc ol { list-style: none; padding: 0; margin: .5rem 0 0; font-size: .9rem; line-height: 1.45; }
-.toc li a { display: flex; gap: .7rem; padding: .35rem 0; color: var(--ink); text-decoration: none; }
+.toc li a, .toc-list a { display: flex; gap: .7rem; padding: .35rem 0; color: var(--ink); text-decoration: none; }
 .toc li a:hover { color: var(--accent); }
+.toc-list { list-style: none; margin: 0; padding: 0; }
+.toc-list li { border-bottom: 1px solid var(--line); }
 time, .ts { font-family: ui-monospace, Menlo, monospace; font-size: .75rem; color: var(--accent); }
-.toc time { flex: 0 0 3rem; padding-top: .15rem; }
+.toc time, .toc-list time { flex: 0 0 3rem; padding-top: .15rem; }
 .transcript h2 { border-bottom: 1px solid var(--line); padding-bottom: .3rem; }
-.transcript h2, .transcript p { scroll-margin-top: 4.5rem; }
 .transcript p { margin: 0 0 1.1em; }
 .transcript p:target { background: var(--accent-soft); box-shadow: 0 0 0 .5rem var(--accent-soft); border-radius: 4px; }
 .ts { display: inline-block; margin-right: .6rem; text-decoration: none; }
@@ -100,16 +108,6 @@ mark { background: var(--mark); color: var(--mark-ink); border-radius: 2px; }
 #results h2 { margin: 1.5em 0 .6em; font-size: 1.1rem; }
 .more { font: inherit; font-size: .9rem; background: none; border: 1px solid var(--line); border-radius: 8px;
   color: var(--accent); padding: .3rem .9rem; cursor: pointer; }
-
-@media (max-width: 900px) {
-  .lesson { display: block; }
-  /* Trên màn hình hẹp, chỉ khung video bám theo khi cuộn. */
-  .lesson aside { display: contents; }
-  .player { position: sticky; top: 3.4rem; z-index: 4; margin-bottom: .8rem; }
-  .transcript h2, .transcript p { scroll-margin-top: calc(56.25vw + 4rem); }
-  .top { position: static; }
-  .player { top: 0; }
-}
 
 /* ---------- phần tổng hợp ---------- */
 .cite { display: inline-block; margin-left: .2rem; padding: 0 .4rem; border: 1px solid var(--line); border-radius: 5px;
@@ -149,10 +147,12 @@ td:first-child { font-weight: 600; }
 .shortcuts .danger { border-color: var(--accent); background: var(--accent-soft); }
 .lesson-list { padding-left: 0; list-style: none; columns: 2 24rem; column-gap: 2rem; font-size: .93rem; }
 .lesson-list li { break-inside: avoid; }
-.lesson-list a { font-weight: 600; margin-right: .3rem; }
+.lesson-list a { display: block; padding: .35rem 0; color: var(--ink); text-decoration: none; }
+.lesson-list strong { color: var(--accent); margin-right: .3rem; }
 .summary h2 { font-size: 1.2rem; }
 .summary { margin-bottom: 1.5rem; }
-.summary, .transcript { scroll-margin-top: 4.5rem; }
+.summary ul { padding-left: 1.2rem; margin-top: 0; }
+.summary .cite::before { content: "▶ "; font-size: .6rem; }
 .warn { margin: 1.2rem 0; padding: .7rem 1rem; border: 1px solid var(--accent); border-radius: 10px; background: var(--accent-soft); }
 .warn summary { cursor: pointer; font-weight: 600; color: var(--accent); }
 .warn ul, .warnings ul { padding-left: 1.1rem; }
@@ -160,10 +160,64 @@ td:first-child { font-weight: 600; }
 .warn li, .warnings li { margin-bottom: .9rem; font-size: .93rem; }
 .said { color: var(--soft); }
 .note { font-weight: 700; color: var(--accent); }
-.divider { margin: 2.5rem 0 0; padding-top: 1rem; border-top: 2px solid var(--line); font-family: var(--font-head);
-  font-size: 1.5rem; font-weight: 700; }
 @media (max-width: 1000px) {
   .map { grid-template-columns: 1fr; gap: 1.6rem; }
   .map li:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -1.5rem; }
   .shortcuts { grid-template-columns: 1fr; }
+}
+
+/* ---------- điện thoại và máy tính bảng ---------- */
+@media (max-width: 900px) {
+  :root { --stick: 0px; }
+  .top { position: static; }
+  .lesson { display: block; --stick: 56.25vw; }
+  /* Chỉ khung video bám theo khi cuộn, tràn hết bề ngang. */
+  .lesson aside { display: contents; }
+  .lesson .toc { display: none; }
+  .player { position: sticky; top: 0; z-index: 4; margin: -1.5rem -1rem 1rem; border-radius: 0; }
+  .tabbar .narrow { display: block; }
+  /* Vùng bấm đủ lớn cho ngón tay. */
+  .cite { font-size: .76rem; padding: .4rem .65rem; margin: .2rem .2rem .2rem 0; }
+  .ts { font-size: .8rem; padding: .3rem .7rem; border-radius: 6px; background: var(--accent-soft); }
+  .chip { padding: .3rem .8rem; }
+  .more-link { padding: .4rem 0; }
+  .toc-list a { padding: .75rem 0; }
+  .terms h3 a { display: inline-block; padding: .4rem 0; }
+  .warn summary { padding: .2rem 0; }
+}
+@media (max-width: 700px) {
+  body { padding-bottom: calc(3.4rem + env(safe-area-inset-bottom)); }
+  main { padding-left: 1rem; padding-right: 1rem; }
+  /* Menu chuyển xuống đáy màn hình, luôn trong tầm ngón cái. */
+  .top { padding: .5rem 1rem; }
+  .top nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: grid; gap: 0;
+    grid-template-columns: repeat(4, 1fr); background: var(--panel); border-top: 1px solid var(--line);
+    padding-bottom: env(safe-area-inset-bottom); }
+  .top nav a { text-align: center; padding: .85rem .1rem; font-size: .82rem; line-height: 1.5; }
+  .top nav a[aria-current] { box-shadow: inset 0 3px 0 var(--accent); }
+  .lead { font-size: 1rem; }
+  .chapters li, .card { gap: .5rem; padding: .8rem .9rem; }
+  .terms li { padding: .8rem .9rem; }
+  .num { flex-basis: 1.8rem; font-size: 1.2rem; }
+  .card .sections { display: none; }
+  .note-box { font-size: .8rem; margin-bottom: 1rem; }
+  .han { display: inline-block; }
+  th, td { min-width: 0; padding: .45rem .55rem; }
+  table { font-size: .85rem; }
+  /* Bảng nhiều cột: mỗi hàng thành một thẻ, không phải vuốt ngang. */
+  .table.wide { border: 0; background: none; overflow: visible; }
+  .table.wide table, .table.wide tbody, .table.wide tr { display: block; }
+  .table.wide thead { display: none; }
+  .table.wide tr { margin-bottom: .6rem; padding: .35rem .85rem .5rem; background: var(--panel);
+    border: 1px solid var(--line); border-radius: 10px; }
+  .table.wide td { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: .6rem; padding: .3rem 0; border: 0; }
+  .table.wide td::before { content: attr(data-label); color: var(--soft); font-weight: 400; font-size: .8rem; }
+  .table.wide td:first-child { display: block; color: var(--accent); font-size: .98rem; }
+  .table.wide td:first-child::before { content: none; }
+  .table.wide td.empty { display: none; }
+}
+/* Điện thoại xoay ngang: video không bám, nếu không sẽ che hết chữ. */
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 520px) {
+  .lesson { --stick: 0px; }
+  .player { position: static; }
 }

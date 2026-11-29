@@ -7,7 +7,7 @@ Khí của tiết trời, năm khí năm vị, biểu hiện của năm tạng v
 Video: https://www.youtube.com/watch?v=Jy-Mh719N0M
 Nguồn chữ: Whisper large-v3-turbo
 
-> Chữ được chép tự động từ video và chưa hiệu đính, có thể sai tên huyệt, vị thuốc, liều lượng hoặc thuật ngữ. Nội dung chỉ để học tập, tham khảo, không thay thế việc thăm khám, chẩn đoán, kê đơn hay điều trị của người có chuyên môn.
+> Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
 
 ## Tiết khí đến sớm hay muộn
 
